@@ -1,0 +1,378 @@
+{
+ "execucoes": [
+  {
+   "data": "2026-12-10 13:37",
+   "finep": "indisponivel",
+   "inpi": "sem_mudanca",
+   "tesouro": "atualizado"
+  },
+  {
+   "data": "2026-12-10 13:41",
+   "finep": "indisponivel",
+   "inpi": "sem_mudanca",
+   "tesouro": "atualizado"
+  },
+  {
+   "data": "2026-12-13 10:11",
+   "finep": "indisponivel",
+   "inpi": "sem_mudanca",
+   "tesouro": "atualizado"
+  },
+  {
+   "data": "2026-12-13 10:13",
+   "finep": "indisponivel",
+   "inpi": "sem_mudanca",
+   "tesouro": "atualizado"
+  },
+  {
+   "data": "2026-12-15 03:27",
+   "finep": "indisponivel",
+   "inpi": "sem_mudanca",
+   "tesouro": "atualizado"
+  },
+  {
+   "data": "2026-12-21 15:47",
+   "finep": "indisponivel",
+   "inpi": "sem_mudanca",
+   "tesouro": "atualizado"
+  },
+  {
+   "data": "2026-12-24 12:55",
+   "finep": "indisponivel",
+   "inpi": "sem_mudanca",
+   "tesouro": "sem_mudanca"
+  },
+  {
+   "data": "2026-12-24 13:07",
+   "finep": "indisponivel",
+   "inpi": "sem_mudanca",
+   "tesouro": "sem_mudanca"
+  },
+  {
+   "data": "2026-12-24 13:53",
+   "finep": "indisponivel",
+   "inpi": "sem_mudanca",
+   "tesouro": "sem_mudanca"
+  },
+  {
+   "data": "2026-12-24 14:06",
+   "finep": "indisponivel",
+   "inpi": "sem_mudanca",
+   "tesouro": "sem_mudanca"
+  }
+ ],
+ "tesouro_dias": {
+  "2026-10-26": {
+   "n": 10,
+   "valor": 29492443.41,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-10-27": {
+   "n": 8,
+   "valor": 20526186.13,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-10-28": {
+   "n": 8,
+   "valor": 25244465.28,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-10-29": {
+   "n": 7,
+   "valor": 347435491.87,
+   "n_finep": 1,
+   "valor_finep": 300000000.0
+  },
+  "2026-10-30": {
+   "n": 3,
+   "valor": 17445961.82,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-10-31": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-01": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-02": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-03": {
+   "n": 4,
+   "valor": 404509696.14,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-04": {
+   "n": 23,
+   "valor": 118152133.32,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-05": {
+   "n": 7,
+   "valor": 580582627.27,
+   "n_finep": 2,
+   "valor_finep": 560737560.45
+  },
+  "2026-11-06": {
+   "n": 10,
+   "valor": 29888054.37,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-07": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-08": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-09": {
+   "n": 2,
+   "valor": 9999852.38,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-10": {
+   "n": 8,
+   "valor": 71886429.86,
+   "n_finep": 2,
+   "valor_finep": 17294654.88
+  },
+  "2026-11-11": {
+   "n": 6,
+   "valor": 9697817.34,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-12": {
+   "n": 1,
+   "valor": 10360897.58,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-13": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-14": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-15": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-16": {
+   "n": 3,
+   "valor": 2510515.47,
+   "n_finep": 1,
+   "valor_finep": 158605.11
+  },
+  "2026-11-17": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-18": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-19": {
+   "n": 2,
+   "valor": 12162153.52,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-20": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-26": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-27": {
+   "n": 1,
+   "valor": 19986071.02,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-28": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-29": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-30": {
+   "n": 1,
+   "valor": 9749436.46,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-21": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-22": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-23": {
+   "n": 3,
+   "valor": 1402181446.45,
+   "n_finep": 2,
+   "valor_finep": 1400000000.0
+  },
+  "2026-11-24": {
+   "n": 1,
+   "valor": 4101222.23,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-11-25": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-01": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-02": {
+   "n": 24,
+   "valor": 1092564789.11,
+   "n_finep": 2,
+   "valor_finep": 1004313796.37
+  },
+  "2026-12-03": {
+   "n": 27,
+   "valor": 125592847.58,
+   "n_finep": 1,
+   "valor_finep": 14879490.66
+  },
+  "2026-12-04": {
+   "n": 15,
+   "valor": 103102076.55,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-05": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-06": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-07": {
+   "n": 4,
+   "valor": 20895241.75,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-08": {
+   "n": 10,
+   "valor": 41008004.89,
+   "n_finep": 1,
+   "valor_finep": 16638790.09
+  },
+  "2026-12-09": {
+   "n": 1,
+   "valor": 173563.23,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-10": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-11": {
+   "n": 9,
+   "valor": 18069394.2,
+   "n_finep": 1,
+   "valor_finep": 4183590.98
+  },
+  "2026-12-12": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-13": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-14": {
+   "n": 5,
+   "valor": 15586998.31,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-15": {
+   "n": 7,
+   "valor": 23349760.56,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-16": {
+   "n": 7,
+   "valor": 11054115.84,
+   "n_finep": 1,
+   "valor_finep": 240000.0
+  }
+ }
+}

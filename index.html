@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contraprova Fomento | Avaliação aberta do fomento à inovação</title>
+<meta property="og:title" content="Contraprova Fomento"><meta property="og:description" content="O fomento da Finep mudou a inovação das empresas? Avaliação aberta, com dados públicos e atualização automática."><meta property="og:type" content="website"><meta property="og:url" content="https://contraprova-fomento.github.io/"><meta property="og:image" content="https://contraprova-fomento.github.io/capa.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="pt_BR"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b5394">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5394'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<meta name="description" content="Avaliação aberta do fomento à inovação da Finep/FNDCT, com dados públicos e coleta automática semanal.">
+<link rel="alternate" hreflang="pt-BR" href="https://contraprova-fomento.github.io/"><link rel="alternate" hreflang="en" href="https://contraprova-fomento.github.io/?lang=en">
+<script>const INGLES = new URLSearchParams(location.search).get('lang') === 'en'; if (INGLES) { document.documentElement.lang = 'en'; document.documentElement.classList.add('espera'); }</script>
+<style>
+:root{color-scheme:light;--bg:#f7f7f4;--card:#fff;--fg:#1b1e22;--mu:#5b6168;--bd:#e3e3dd;--ac:#0b5394;--ac2:#e9f1f9;
+--s1:#257de0;--s2:#f47230;--pre:#9aa0a6;--band:rgba(37,125,224,.12);
+--ok:#1e6b2f;--okb:#e2f1e4;--wa:#7a5600;--wab:#fdf1cf;--er:#9b1c1c;--erb:#fbe2e2;--ne:#4a5058;--neb:#eceeef}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121416;--card:#1a1d20;--fg:#ebebe8;--mu:#a2a8ae;--bd:#2f3439;--ac:#7fb2e5;--ac2:#1c2834;
+--s1:#338ced;--s2:#e76624;--pre:#7d838a;--band:rgba(51,140,237,.18);--ok:#a9dcb2;--okb:#1d3322;--wa:#f2d27a;--wab:#3a2f10;--er:#f3a5a5;--erb:#3d1c1c;--ne:#c4c9ce;--neb:#2a2f34}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 Arial,Helvetica,sans-serif;background:var(--bg);color:var(--fg)}
+a{color:var(--ac)}button{font:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:6px;z-index:9}
+header{background:var(--ac);color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+@media(prefers-color-scheme:dark){header{background:#0d2a45}}
+.hin{max-width:1100px;margin:0 auto;padding:10px 20px 0;display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 24px}
+.brand{font-weight:700;font-size:1.15rem;padding-bottom:10px}.brand small{display:block;font-weight:400;font-size:.8rem;opacity:.85}
+nav{display:flex;flex-wrap:wrap;gap:2px}nav a{color:#fff;text-decoration:none;padding:9px 12px;border-radius:6px 6px 0 0;font-size:.93rem;opacity:.85}
+nav a:hover,nav a:focus-visible{opacity:1;background:rgba(255,255,255,.14);outline:none}
+nav a[aria-current=page]{background:var(--bg);color:var(--fg);opacity:1;font-weight:700}
+main{max-width:1100px;margin:0 auto;padding:6px 20px 48px}
+.sec{display:none}.sec.on{display:block}.espera body{visibility:hidden}
+#lang{position:absolute;right:max(20px,calc(50% - 530px));top:10px;color:#fff;font-size:.85rem;padding:3px 9px;border:1px solid rgba(255,255,255,.55);border-radius:6px;text-decoration:none}#lang:hover,#lang:focus-visible{background:rgba(255,255,255,.16)}
+h1{font-size:1.65rem;margin:22px 0 6px;line-height:1.25}h2{font-size:1.18rem;margin:32px 0 10px}h3{font-size:1rem;margin:0 0 6px}
+.lead{font-size:1.07rem;color:var(--mu);max-width:860px;margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:16px 18px}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}.g4{grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
+.hero{border-left:6px solid var(--ac)}.hero .big{font-size:1.22rem;font-weight:700;margin-bottom:6px}
+.kpi .v{font-size:1.7rem;font-weight:700;color:var(--ac);line-height:1.15}.kpi .l{font-size:.86rem;color:var(--mu);margin-top:4px}
+.mu{color:var(--mu);font-size:.87rem}
+.note{background:var(--ac2);border-radius:10px;padding:12px 16px;font-size:.94rem}
+/* faixa de atualização */
+.upd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 14px;margin:16px 0 4px;font-size:.9rem}
+.upd b{white-space:nowrap}.upd .sp{flex:1}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-size:.83rem;font-weight:700;white-space:nowrap}
+.chip i{font-style:normal}.c-ok{background:var(--okb);color:var(--ok)}.c-wa{background:var(--wab);color:var(--wa)}.c-er{background:var(--erb);color:var(--er)}.c-ne{background:var(--neb);color:var(--ne)}
+/* controles */
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:8px 0 14px}
+.seg{display:inline-flex;border:1px solid var(--bd);border-radius:8px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:none;color:var(--fg);padding:7px 13px;cursor:pointer;font-size:.9rem}
+.seg button[aria-pressed=true]{background:var(--ac);color:#fff}
+@media(prefers-color-scheme:dark){.seg button[aria-pressed=true]{color:#0b1a28}}
+.seg button:focus-visible{outline:2px solid var(--ac);outline-offset:-2px}
+label.sm{font-size:.86rem;color:var(--mu)}
+select{font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--fg)}
+.cp{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.92rem;margin:8px 0}.cp input{font:inherit;width:96px;text-align:right;padding:6px 8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--fg)}
+.bt{border:1px solid var(--ac);background:none;color:var(--ac);border-radius:8px;padding:8px 14px;cursor:pointer;font-size:.92rem}.bt:hover{background:var(--ac2)}.bt:focus-visible,.cp input:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+.cod{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:12px 16px;overflow-x:auto;font-size:.85rem}
+/* tabelas */
+.wrap{overflow-x:auto;border:1px solid var(--bd);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{padding:8px 10px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}
+th{background:var(--ac2);font-weight:700}td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}td:first-child{min-width:170px}tbody tr.cl{cursor:pointer}tbody tr.cl:hover,tbody tr.cl.sel{background:var(--ac2)}
+.tag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.78rem;font-weight:700;white-space:nowrap}
+/* gráficos */
+.chart{position:relative}.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{fill:var(--mu);font-size:11px}.chart .ttl{fill:var(--fg);font-size:12px}
+.tip{position:absolute;pointer-events:none;background:var(--fg);color:var(--bg);font-size:.82rem;line-height:1.35;padding:7px 9px;border-radius:6px;max-width:270px;opacity:0;transition:opacity .08s;z-index:4}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.85rem;color:var(--mu);margin:6px 0}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+details{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 16px;margin:10px 0}
+details summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:8px}
+abbr[title]{text-decoration:underline dotted;cursor:help}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;position:relative;padding:0 0 12px 40px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--ac);color:#fff;font-weight:700;display:grid;place-items:center;font-size:.9rem}
+@media(prefers-color-scheme:dark){.steps li::before{color:#0b1a28}}
+.funnel div{height:30px;border-radius:4px;background:var(--s1);margin:6px 0;display:flex;align-items:center;padding:0 10px;color:#fff;font-size:.86rem;font-weight:700;white-space:nowrap}
+footer{border-top:1px solid var(--bd);margin-top:44px;padding-top:12px;font-size:.84rem;color:var(--mu)}
+@media(max-width:640px){h1{font-size:1.35rem}header{position:static}.hin{padding:8px 0 0 12px}.brand{padding-bottom:4px}.brand small{display:none}#lang{right:12px;top:7px}nav{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none}nav a{padding:8px 10px;font-size:.88rem;white-space:nowrap}main{padding:4px 12px 40px}.hm{display:none}.upd{font-size:.85rem}.upd b{white-space:normal}.funnel div{height:auto;min-height:30px;padding:5px 10px;white-space:normal}.g2>*,.g3>*,.g4>*{min-width:0}#calc-r table{font-size:.84rem}#calc-r td{padding:7px 4px}#calc-r td:first-child{min-width:0}#calc-r td.n{white-space:normal}}
+/* leitura em cada 100 empresas */
+.cem{display:grid;grid-template-columns:auto 1fr;gap:10px 26px;align-items:center}.pts{display:grid;grid-template-columns:repeat(10,16px);gap:5px}.pts i{width:16px;height:16px;border-radius:50%;background:var(--neb);border:1px solid var(--bd)}.pts i.a{background:var(--s1);border-color:var(--s1)}.pts i.b{background:var(--band);border:2px dashed var(--s1)}
+.cem p{margin:0 0 8px}
+/* anterior e próximo */
+.prox{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}.prox a{flex:1 1 200px;border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:11px 16px;text-decoration:none;font-weight:700}.prox a:hover,.prox a:focus-visible{background:var(--ac2);outline:none;border-color:var(--ac)}.prox a small{display:block;font-weight:400;color:var(--mu)}.prox a.d{text-align:right}
+/* termos com explicação */
+.gl{border:0;background:none;padding:0;color:inherit;font:inherit;font-weight:inherit;text-align:inherit;cursor:help;text-decoration:underline dotted;text-underline-offset:3px}.gl:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+#pop{position:absolute;z-index:8;max-width:300px;background:var(--card);color:var(--fg);border:1px solid var(--ac);border-radius:10px;padding:10px 14px;font-size:.88rem;line-height:1.4;box-shadow:0 6px 22px rgba(0,0,0,.2)}#pop[hidden],.upd[hidden]{display:none}
+.lin{fill:transparent}.lin.sel{fill:var(--ac2)}#detalhe{outline:none}#s-resultados .card{scroll-margin-top:104px}.legend .duv::before{border:2px dashed var(--s1)}.upd{font-size:.86rem;gap:8px 12px}.upd .chip{padding:3px 8px}.topo{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:12px}.topo select{flex:0 1 340px}select{max-width:100%;min-width:0}
+.cita{background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:10px 12px;font-size:.9rem;margin:0 0 10px;overflow-wrap:anywhere}
+@media(max-width:640px){.cem{grid-template-columns:1fr}nav{mask-image:linear-gradient(90deg,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:36px}
+.fichas thead{display:none}.fichas tr{display:block;padding:9px 4px;border-bottom:1px solid var(--bd)}.fichas tr:last-child{border-bottom:0}.fichas td,.fichas td.n{display:flex;justify-content:space-between;gap:14px;border:0;padding:3px 10px;text-align:right;white-space:normal}.fichas td::before{content:attr(data-l);color:var(--mu);text-align:left}.fichas td:first-child{font-weight:700;text-align:left}.fichas td:first-child::before{display:none}}
+@media print{.prox,#pop{display:none!important}header,nav,.upd,.ctl{display:none}.sec{display:block!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="hin">
+ <div class="brand">Contraprova Fomento<small>Avaliação aberta do fomento à inovação (Finep/FNDCT), com dados públicos</small></div>
+ <a id="lang" href="?lang=en" hreflang="en" lang="en">English</a>
+ <nav aria-label="Seções">
+  <a href="#inicio">Início</a><a href="#resultados">Resultados</a><a href="#robustez">Robustez</a><a href="#custo">Custo</a><a href="#dinheiro">Dinheiro público</a><a href="#dados">Dados e atualização</a><a href="#ferramentas">Ferramentas</a><a href="#kit">Kit aberto</a><a href="#metodo">Método</a>
+ </nav>
+</div></header>
+<main id="conteudo">
+<noscript><p class="note">Este site precisa de JavaScript para mostrar os resultados. Os mesmos números estão em arquivos abertos no <a href="https://github.com/contraprova-fomento/contraprova-fomento.github.io/tree/main/dados">repositório do projeto</a>.</p></noscript>
+<div class="upd" id="upd" role="status" aria-live="polite">Carregando a situação das bases...</div>
+
+<!-- INÍCIO -->
+<section class="sec" id="s-inicio">
+ <h1>O fomento da Finep mudou a inovação das empresas?</h1>
+ <p class="lead">Comparamos empresas que receberam apoio da Finep com empresas que pediram, na mesma época, e foram rejeitadas. Tudo com dados públicos, e as bases são verificadas automaticamente toda semana.</p>
+ <div class="card hero"><div class="big" id="hero-t">Resposta curta: ainda não dá para afirmar.</div>
+  <p style="margin:0" id="hero-p">Em patentes e marcas, as empresas apoiadas tendem a registrar mais, mas a diferença é pequena diante da imprecisão dos dados públicos. Nenhum dos 10 resultados passa no teste estatístico corrigido. <b>"Ainda não dá para afirmar" não quer dizer que o fomento não funciona</b>: quer dizer que, com os dados abertos de hoje, não se distingue um efeito pequeno de nenhum efeito.</p></div>
+ <div class="grid g4" style="margin-top:14px" id="kpis"></div>
+ <h2>O que isso quer dizer, em cada 100 empresas</h2>
+ <div class="card"><div class="ctl" style="margin-top:0"><label class="sm" for="f-cem">Tipo de registro no INPI</label><select id="f-cem"></select></div>
+  <div class="cem"><div class="pts" id="cem-p" role="img"></div><div id="cem-t" aria-live="polite"></div></div></div>
+ <h2>Como funciona, em quatro passos</h2>
+ <ol class="steps">
+  <li><b>Toda segunda-feira, um robô verifica as bases públicas</b> da Finep, do INPI e do Tesouro e registra o que mudou.</li>
+  <li><b>Comparamos aprovadas com rejeitadas</b> da mesma chamada, alinhadas no ano da decisão, antes e depois do apoio.</li>
+  <li><b>Testamos se o resultado se sustenta</b> com 60 formas diferentes de fazer a conta, placebos e correção para testes múltiplos.</li>
+  <li><b>Publicamos tudo aqui</b>, inclusive o que não deu certo e o que ainda é incerto.</li>
+ </ol>
+ <h2>Por onde começar</h2>
+ <div class="grid g4">
+  <a class="card" href="#ferramentas" style="text-decoration:none;color:inherit"><h3>Decido sobre programas</h3><p class="mu" style="margin:0">Calculadora e quatro perguntas para ler qualquer avaliação sem cair em conclusão apressada.</p></a>
+  <a class="card" href="#resultados" style="text-decoration:none;color:inherit"><h3>Faço pesquisa</h3><p class="mu" style="margin:0">Os 10 resultados, as 60 formas de fazer a conta, o método e os dados para baixar.</p></a>
+  <a class="card" href="#kit" style="text-decoration:none;color:inherit"><h3>Dou aula</h3><p class="mu" style="margin:0">Dois cadernos prontos, um caso de ensino e o guia do professor.</p></a>
+  <a class="card" href="#dinheiro" style="text-decoration:none;color:inherit"><h3>Acompanho o dinheiro público</h3><p class="mu" style="margin:0">Pagamentos do FNDCT, atualizados toda semana, e até onde dá para segui-los.</p></a>
+ </div>
+ <div class="note" style="margin-top:18px">O TCU recomendou à Finep avaliar grupos de comparação, <b>inclusive projetos indeferidos</b> (Acórdão 2.642/2024-Plenário, item 1.6.1.5). É exatamente o que este site faz, de forma aberta e repetível.</div>
+</section>
+
+<!-- RESULTADOS -->
+<section class="sec" id="s-resultados">
+ <h1>Os 10 resultados</h1>
+ <p class="lead">Diferença média entre aprovadas e rejeitadas nos quatro primeiros anos após a decisão. A faixa sombreada é o limite de relevância (15% da taxa das rejeitadas): um resultado só é "sem efeito relevante" se o intervalo inteiro ficar dentro dela.</p>
+ <div class="ctl"><span class="sm" id="lbl-ins">Instrumento</span><div class="seg" role="group" aria-labelledby="lbl-ins" id="f-ins">
+  <button aria-pressed="true" data-v="todos">Ambos</button><button aria-pressed="false" data-v="Subvencao">Subvenção</button><button aria-pressed="false" data-v="Credito">Crédito</button></div></div>
+ <div class="card"><div class="chart" id="forest"></div>
+  <div class="legend"><span style="--c:var(--s1)">efeito estimado e intervalo de 95%</span><span style="--c:var(--band)">faixa de efeito irrelevante (±15% da taxa-base)</span></div>
+  <p class="mu" style="margin:4px 0 0">Escala em % da taxa-base das rejeitadas, para comparar desfechos de tamanhos diferentes. Clique numa linha do gráfico ou da tabela para ver a evolução ano a ano.</p></div>
+ <h2>Evolução ano a ano</h2>
+ <div class="card"><div class="topo"><label class="sm" for="f-cel">Resultado</label><select id="f-cel"></select><button class="bt" type="button" id="link-cel">Copiar o link deste resultado</button></div><div id="detalhe" tabindex="-1"></div></div>
+ <div id="reest"></div>
+ <h2 id="ttl-tab">Tabela</h2>
+ <div class="wrap"><table id="tab-res" class="fichas"><thead><tr><th>Desfecho</th><th>Instrumento</th><th class="n"><button type="button" class="gl" data-g="base">Taxa-base</button></th><th class="n">Efeito</th><th class="n"><button type="button" class="gl" data-g="ic">Intervalo 95%</button></th><th class="n">Sinal positivo em</th><th>Leitura</th></tr></thead><tbody></tbody></table></div>
+ <p class="mu" style="margin:6px 0 0">* Equivale a zero apenas com o limite mais frouxo (30% da taxa-base), usado só como sensibilidade.</p>
+</section>
+
+<!-- ROBUSTEZ -->
+<section class="sec" id="s-robustez">
+ <h1>O resultado se sustenta?</h1>
+ <p class="lead">Uma avaliação só merece confiança se não depender de escolhas convenientes. Refizemos a conta de 60 formas razoáveis.</p>
+ <div class="grid g4" id="kpi-rob"></div>
+ <h2>Curva de especificações</h2>
+ <div class="ctl"><label class="sm" for="f-des">Desfecho</label><select id="f-des"><option value="todos">Todos</option></select></div>
+ <div class="card"><div class="chart" id="curva"></div>
+  <div class="legend"><span style="--c:var(--s1)">intervalo inclui zero</span><span style="--c:var(--s2)">intervalo exclui zero</span></div>
+  <p class="mu" style="margin:4px 0 0">Cada ponto é uma especificação, ordenada pelo efeito (em % da taxa-base). Passe o mouse para ver qual é. Eixo cortado em ±150% para leitura; contratos de tecnologia com Subvenção passam desse limite (taxa-base muito baixa).</p></div>
+ <h2>Estimador alternativo e placebo</h2>
+ <p>Um estimador de aprendizado de máquina (DML) encontra efeito positivo em patentes e marcas. Mas o <b>placebo</b>, que finge uma decisão antes da decisão real, encontra quase o mesmo "efeito" em patentes com Subvenção: o estimador está captando quem já vinha crescendo, e não o apoio. Nas outras três estimativas positivas, o placebo passa por pouco; mas, em marcas com Subvenção, os grupos já tinham tendências diferentes antes da decisão. Como esse estimador entrou depois do plano, ele fica como checagem, não como resultado.</p>
+ <div class="wrap"><table id="tab-dml" class="fichas"><thead><tr><th>Desfecho</th><th>Instrumento</th><th class="n">Principal</th><th class="n">DML (IC 95%)</th><th class="n"><button type="button" class="gl" data-g="placebo">Placebo antes da decisão (IC 95%)</button></th><th class="n"><button type="button" class="gl" data-g="holm">p corrigido (Holm)</button></th></tr></thead><tbody></tbody></table></div>
+ <details><summary>Tendências antes da decisão</summary><p class="mu">Diferença de inclinação entre aprovadas e rejeitadas nos anos anteriores à decisão (p.p. por ano). Só patentes e marcas com Subvenção diferem a 5%.</p><div class="wrap"><table id="tab-pre"><thead><tr><th>Desfecho</th><th>Instrumento</th><th class="n">Diferença</th><th class="n">p</th></tr></thead><tbody></tbody></table></div></details>
+ <details><summary>As 6 variantes</summary><div class="wrap"><table id="tab-var"><thead><tr><th>Variante</th><th class="n">Células</th><th class="n">Intervalo exclui zero</th><th class="n">Estimativa positiva</th></tr></thead><tbody></tbody></table></div></details>
+ <details><summary>Quanto dado faltaria para uma resposta firme?</summary><p>Para distinguir um efeito de 15% com boa segurança (80% de poder), Marcas precisaria de uma amostra 2 a 3 vezes maior; patentes, de 12 a 125 vezes; contratos de tecnologia, de 30 a 690 vezes. O "ainda não dá para afirmar" vem da raridade dos eventos, não de um teste viciado.</p></details>
+</section>
+
+<!-- CUSTO -->
+<section class="sec" id="s-custo">
+ <h1>Quanto custa cada resultado?</h1>
+ <p class="lead">Usamos o maior efeito que os dados admitem (o limite superior do intervalo). Mesmo nesse cenário, favorável ao programa, cada resultado adicional custaria pelo menos o valor abaixo.</p>
+ <div class="grid g3" id="kpi-custo"></div>
+ <div class="ctl"><span class="sm" id="lbl-fr">Custo do crédito considerado</span><div class="seg" role="group" aria-labelledby="lbl-fr" id="f-fr">
+  <button aria-pressed="true" data-v="100">100% do valor</button><button aria-pressed="false" data-v="25">25%</button><button aria-pressed="false" data-v="10">10%</button></div></div>
+ <div class="wrap"><table id="tab-custo" class="fichas"><thead><tr><th>Desfecho</th><th>Instrumento</th><th class="n">Custo por empresa</th><th class="n">Custo mínimo por resultado adicional</th></tr></thead><tbody></tbody></table></div>
+ <p class="note" style="margin-top:14px">O custo fiscal real do crédito não aparece nas bases públicas; por isso você escolhe a parcela. É uma referência, separada do critério estatístico, e não mede outros benefícios (emprego, produtividade, aprendizado).</p>
+</section>
+
+<!-- DINHEIRO -->
+<section class="sec" id="s-dinheiro">
+ <h1>O dinheiro público do FNDCT</h1>
+ <p class="lead">Pagamentos do fundo (unidade gestora 240901), baixados automaticamente toda semana do Portal da Transparência.</p>
+ <div class="grid g4" id="kpi-tes"></div>
+ <div class="card" style="margin-top:14px"><h3 id="tes-ttl">Valor pago por semana</h3><div class="chart" id="tesouro"></div>
+  <div class="legend"><span style="--c:var(--s1)">pago direto a beneficiários</span><span style="--c:var(--s2)">repassado em bloco à Finep</span></div>
+  <p class="mu" style="margin:4px 0 0">O Portal publica cada dia com cerca de 10 dias de atraso. A série começa na primeira coleta automática e cresce a cada semana.</p></div>
+ <h2>Dá para seguir o dinheiro até o contrato?</h2>
+ <p>Para 2025, casamos cada pagamento direto do Tesouro com um contrato da Finep:</p>
+ <div class="card funnel" id="funil"></div>
+ <p class="mu">O que sobra (cerca de 5%) tem causa identificada: o favorecido é outro (executor, interveniente ou fundação) ou o pagamento veio sem número de contrato.</p>
+</section>
+
+<!-- DADOS -->
+<section class="sec" id="s-dados">
+ <h1>Dados e atualização</h1>
+ <p class="lead">O robô roda toda segunda-feira às 6h (Brasília) no GitHub. Aqui está o que ele encontrou, base por base. Nenhum dado bruto é republicado: guardamos só datas, tamanhos, impressões digitais dos arquivos e números agregados.</p>
+ <div class="wrap"><table id="tab-fontes"><thead><tr><th>Base</th><th class="hm">Para que serve</th><th>Situação</th><th>Detalhe</th></tr></thead><tbody></tbody></table></div>
+ <h2>O que acontece quando uma base muda</h2>
+ <div class="grid g3">
+  <div class="card"><h3>Tesouro (toda semana)</h3><p class="mu" style="margin:0">Os dias novos entram na série de pagamentos e o gráfico de Dinheiro público é atualizado sozinho.</p></div>
+  <div class="card"><h3>Finep (nova versão)</h3><p class="mu" style="margin:0">A nuvem baixa as planilhas, confere o formato, refaz os 10 resultados e as 60 especificações do plano pré-registrado e publica aqui, sem intervenção. Se a base vier quebrada, nada é publicado e o motivo aparece acima.</p></div>
+  <div class="card"><h3>INPI (nova BADEPI)</h3><p class="mu" style="margin:0">Traz novos anos de patentes e marcas. O robô avisa quando sai uma versão, e ela entra na conta junto com a próxima versão da Finep, como manda o plano.</p></div>
+ </div>
+ <h2>Últimas execuções</h2>
+ <div class="wrap"><table id="tab-exec"><thead><tr><th>Data</th><th>Finep</th><th>INPI</th><th>Tesouro</th></tr></thead><tbody></tbody></table></div>
+ <h2>Problemas encontrados nas bases</h2>
+ <div class="grid g2">
+  <div class="card"><h3>Revisões silenciosas</h3><p class="mu" style="margin:0 0 8px">Comparação linha a linha entre as versões de 18/09 e 02/10/2026:</p><div class="wrap"><table id="tab-rev"><thead><tr><th>Base</th><th class="n">Novas</th><th class="n">Sumiram</th><th class="n">Alteradas</th></tr></thead><tbody></tbody></table></div><p class="mu" style="margin:8px 0 0">Mudam Status e Valor Pago; a data de assinatura não muda.</p></div>
+  <div class="card"><h3>Outros achados</h3><ul style="margin:0;padding-left:18px">
+   <li>O número do contrato troca de sufixo entre versões (".00" para ".01").</li>
+   <li>Datas negativas entre entrada e indeferimento; datas em 2027.</li>
+   <li>Repasses em bloco do Tesouro à Finep, sem beneficiário final.</li>
+   <li>Desde dezembro de 2026, o site de transparência da Finep está em manutenção, e o site novo informa que a Finep não possui política de dados abertos.</li></ul></div>
+ </div>
+</section>
+
+<!-- FERRAMENTAS -->
+<section class="sec" id="s-ferramentas">
+ <h1>Um resultado sem significância diz alguma coisa?</h1>
+ <p class="lead">Depende. Use a calculadora com o resultado de qualquer avaliação para saber se ele mostra ausência de efeito relevante ou só falta de precisão.</p>
+ <div class="grid g2">
+  <form class="card" id="calc" autocomplete="off">
+   <h3>Dados do estudo</h3>
+   <label class="cp">Efeito estimado<input id="c-e" inputmode="decimal" value="1,0"></label>
+   <label class="cp">Intervalo de 95%: limite inferior<input id="c-l" inputmode="decimal" value="-1,1"></label>
+   <label class="cp">Intervalo de 95%: limite superior<input id="c-u" inputmode="decimal" value="3,2"></label>
+   <label class="cp">Taxa-base do grupo de comparação<input id="c-b" inputmode="decimal" value="4,2"></label>
+   <label class="cp">Menor efeito que importa (% da taxa-base)<input id="c-r" inputmode="decimal" value="15"></label>
+   <p class="mu" style="margin:8px 0 0">Todos na mesma unidade (por exemplo, pontos percentuais). O exemplo é o nosso resultado de patentes com Subvenção.</p>
+  </form>
+  <div class="card" id="calc-r" role="status" aria-live="polite"></div>
+ </div>
+ <h2>Quatro perguntas antes de aceitar um "não houve efeito"</h2>
+ <ol class="steps">
+  <li><b>O estudo informa a taxa-base e o intervalo?</b> Sem os dois, não dá para saber o que o resultado exclui.</li>
+  <li><b>O limite de relevância foi dito e justificado?</b> Quem decide precisa saber qual efeito seria pequeno demais para importar.</li>
+  <li><b>O intervalo de 90% cabe inteiro nesse limite?</b> Só assim se pode dizer "sem efeito relevante".</li>
+  <li><b>A comparação passa num placebo?</b> Uma decisão fictícia, antes da real, não pode mostrar diferença do tamanho do efeito.</li>
+ </ol>
+ <h2>Baixar os resultados</h2>
+ <div class="ctl"><button class="bt" data-csv="resultados">Os 10 resultados (CSV)</button><button class="bt" data-csv="especificacoes">As 60 especificações (CSV)</button><button class="bt" data-csv="tesouro">Pagamentos do FNDCT por dia (CSV)</button></div>
+ <p class="mu" style="margin:0">Arquivos abertos no Excel, com ponto e vírgula e vírgula decimal. São montados na hora, com os números que estão no site.</p>
+ <h2>Refazer a conta</h2>
+ <p>Todo o código está no <a href="https://github.com/contraprova-fomento/contraprova-fomento.github.io">repositório do projeto</a>. Em Python, sem programa pago:</p>
+ <pre class="cod"><code>pip install -r requirements.txt
+python -c "from contraprova import classe; print(classe(efeito=1.04, se=1.097, taxa_base=4.18))"
+# inconclusivo</code></pre>
+ <h2 id="glossario">Glossário</h2>
+ <div class="wrap"><table><tbody>
+  <tr id="g-base"><td><b>Taxa-base</b></td><td>Quanto as rejeitadas já registravam no ano anterior à decisão. Exemplo: 4,2 em cada 100 pediam patente.</td></tr>
+  <tr id="g-ic"><td><b>Intervalo de 95%</b></td><td>A faixa de efeitos compatíveis com os dados. Se inclui zero, "nenhum efeito" ainda é possível.</td></tr>
+  <tr id="g-limite"><td><b>Limite de relevância</b></td><td>O menor efeito que faria diferença para quem decide. Aqui, 15% da taxa-base; mostramos também 10% e 30%.</td></tr>
+  <tr id="g-placebo"><td><b>Placebo</b></td><td>Refazer a conta com uma decisão que não existiu. Se aparece "efeito", o método está captando outra coisa.</td></tr>
+  <tr id="g-holm"><td><b>Correção para testes múltiplos</b></td><td>Quem testa 10 resultados acha algum por acaso. A correção de Holm sobe a exigência para descontar isso.</td></tr>
+  <tr><td><b>Diferenças em diferenças</b></td><td>Compara a mudança das aprovadas com a mudança das rejeitadas, antes e depois da decisão.</td></tr>
+  <tr><td><b>Exploratório e confirmatório</b></td><td>Exploratório: feito olhando os dados. Confirmatório: feito com dados novos, seguindo um plano registrado antes.</td></tr>
+ </tbody></table></div>
+</section>
+
+<!-- KIT -->
+<section class="sec" id="s-kit">
+ <h1>Kit aberto: dados, código e ensino</h1>
+ <p class="lead">Tudo o que é preciso para conferir, refazer ou ensinar esta avaliação. Gratuito e sem cadastro no site. Os materiais de ensino estão em português e em inglês: o botão de idioma, no topo, troca também os arquivos.</p>
+ <h2>Para a sala de aula</h2>
+ <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr))">
+  <div class="card"><h3>Caderno 1: como saber se o fomento funcionou?</h3><p class="mu">Antes e depois, com e sem, diferenças em diferenças e placebo, com empresas simuladas e resposta conhecida. Não exige programação.</p><a href="https://colab.research.google.com/github/contraprova-fomento/contraprova-fomento.github.io/blob/main/ensino/caderno_1_o_fomento_funcionou.ipynb" data-en="https://colab.research.google.com/github/contraprova-fomento/contraprova-fomento.github.io/blob/main/ensino/notebook_1_did_the_funding_work.ipynb">Abrir no Google Colab</a> · <a href="ensino/caderno_1_o_fomento_funcionou.ipynb" data-en="ensino/notebook_1_did_the_funding_work.ipynb" download>baixar</a></div>
+  <div class="card"><h3>Caderno 2: "não significativo" quer dizer que não funciona?</h3><p class="mu">Limite de relevância, amostra necessária e correção para vários testes, com os resultados reais deste site.</p><a href="https://colab.research.google.com/github/contraprova-fomento/contraprova-fomento.github.io/blob/main/ensino/caderno_2_ler_nao_significativo.ipynb" data-en="https://colab.research.google.com/github/contraprova-fomento/contraprova-fomento.github.io/blob/main/ensino/notebook_2_reading_not_significant.ipynb">Abrir no Google Colab</a> · <a href="ensino/caderno_2_ler_nao_significativo.ipynb" data-en="ensino/notebook_2_reading_not_significant.ipynb" download>baixar</a></div>
+  <div class="card"><h3>Caso de ensino: a reunião de quinta-feira</h3><p class="mu">Uma diretora precisa decidir o futuro de um programa com um resultado inconclusivo na mesa. Personagens fictícios, números reais.</p><a href="ensino/caso_de_ensino.docx" data-en="ensino/teaching_case.docx" download>Baixar em Word</a></div>
+  <div class="card"><h3>Guia do professor</h3><p class="mu">Objetivos, roteiro de duas aulas de 50 minutos, respostas comentadas e critérios de avaliação.</p><a href="ensino/guia_do_professor.docx" data-en="ensino/instructor_guide.docx" download>Baixar em Word</a></div>
+ </div>
+ <h2>Dados abertos</h2>
+ <p>Arquivos CSV para programas (UTF-8, vírgula, ponto decimal), refeitos toda semana pelo robô. Para abrir no Excel, prefira os botões de <a href="#ferramentas">Ferramentas</a>.</p>
+ <div class="wrap"><table><thead><tr><th>Arquivo</th><th>Conteúdo</th></tr></thead><tbody>
+  <tr><td><a href="dados/resultados.csv" download>resultados.csv</a></td><td>Os 10 resultados, com intervalos, taxa-base e valores p</td></tr>
+  <tr><td><a href="dados/trajetorias.csv" download>trajetorias.csv</a></td><td>Diferença entre aprovadas e rejeitadas, ano a ano</td></tr>
+  <tr><td><a href="dados/medias_por_grupo.csv" download>medias_por_grupo.csv</a></td><td>Médias de cada grupo por ano relativo à decisão (bases de 02/10/2026)</td></tr>
+  <tr><td><a href="dados/especificacoes.csv" download>especificacoes.csv</a></td><td>As 60 formas de fazer a conta</td></tr>
+  <tr><td><a href="dados/pagamentos_fndct.csv" download>pagamentos_fndct.csv</a></td><td>Pagamentos do FNDCT por dia</td></tr>
+  <tr><td><a href="dados/dicionario.csv" download>dicionario.csv</a></td><td>O significado de cada coluna</td></tr>
+ </tbody></table></div>
+ <p class="mu">Cite o Contraprova Fomento e os órgãos de origem: Finep, INPI e Portal da Transparência. A referência pronta está em <a href="#metodo">Método</a>.</p>
+ <h2>Código</h2>
+ <div class="grid g3">
+  <div class="card"><h3>Pacote contraprova</h3><p class="mu">Estimador, placebo, regra de leitura e simulador, em Python. Licença MIT.</p><a href="https://github.com/contraprova-fomento/contraprova-fomento.github.io/tree/main/contraprova">Ver o código</a></div>
+  <div class="card"><h3>Monte o banco por empresa</h3><p class="mu">Baixe as planilhas da Finep e do INPI e rode um comando: o banco nasce no seu computador. Ele não é distribuído aqui porque a licença das bases de origem não está confirmada.</p><a href="https://github.com/contraprova-fomento/contraprova-fomento.github.io/blob/main/monta_banco.py">monta_banco.py</a></div>
+  <div class="card"><h3>Testes automáticos</h3><p class="mu">A cada mudança no código, a nuvem confere se o pacote acerta respostas conhecidas e executa os dois cadernos.</p><a href="https://github.com/contraprova-fomento/contraprova-fomento.github.io/actions">Ver as execuções</a></div>
+ </div>
+</section>
+
+<!-- MÉTODO -->
+<section class="sec" id="s-metodo">
+ <h1>Método e transparência</h1>
+ <p class="lead">Como a avaliação é feita, o que conta como evidência e quais são os limites.</p>
+ <div class="card" id="citar" style="margin-bottom:14px"><h3>Como citar</h3><p class="cita" id="cita-t"></p><button class="bt" type="button" id="cita-b">Copiar a citação</button> <button class="bt" type="button" id="cita-x">Copiar em BibTeX</button></div>
+ <details open><summary>Quem é comparado com quem</summary><p>Empresas aprovadas pela primeira vez num ano, contra empresas rejeitadas no mesmo ano e no mesmo instrumento (Subvenção ou Crédito). As duas tiveram a iniciativa de pedir apoio, o que deixa os grupos mais parecidos. Técnica: diferenças em diferenças empilhado, alinhado no ano da decisão, com erros agrupados por empresa e <i>wild bootstrap</i>.</p></details>
+ <details><summary>Como ler um resultado</summary><ul><li><b>Com efeito</b>: o intervalo de 95% exclui zero, o resultado resiste à correção para testes múltiplos e o placebo é aprovado (inclui zero e exclui um hiato do tamanho do efeito).</li><li><b>Sem efeito relevante</b>: o intervalo de 90% fica inteiro dentro de ±15% da taxa-base.</li><li><b>Os dois ao mesmo tempo</b>: efeito real, mas pequeno.</li><li><b>Nenhum dos dois</b>: ainda não dá para afirmar (inconclusivo).</li></ul></details>
+ <details><summary>Exploratório e confirmatório</summary><p>Os resultados atuais usam as bases da Finep de 02/10/2026 e são exploratórios. O plano de análise foi pré-registrado no OSF em 30/10/2026 (sob embargo): a primeira versão das bases publicada depois dessa data será analisada exatamente como registrado, como teste confirmatório.</p></details>
+ <details><summary>Atualização automática</summary><p>Toda segunda-feira, às 6h, um processo no GitHub Actions verifica as bases da Finep, a página da BADEPI do INPI e os pagamentos diários do FNDCT no Portal da Transparência; grava a situação de cada uma e atualiza este site. O código da coleta é aberto (<a href="coleta.py">coleta.py</a>). Quando a Finep publica versão nova, o mesmo processo refaz a conta (<a href="reestima.py">reestima.py</a>): diferenças em diferenças empilhado, <i>wild bootstrap</i> por empresa e por coorte, correções de Holm e de Benjamini-Hochberg, 6 variantes e placebo. O programa foi testado com as bases de 02/10/2026 e reproduz os resultados desta página. Em seguida roda a checagem HonestDiD (<a href="sensibilidade.R">sensibilidade.R</a>), com o critério do plano registrado: o intervalo ainda precisa excluir zero se o desvio de tendência depois da decisão chegar à metade do maior desvio visto antes dela. Um sinal que não passa aparece como "sinal frágil"; enquanto a checagem não roda, como "sinal a confirmar".</p></details>
+ <details><summary>Limites</summary><ul><li>Registros de propriedade intelectual medem só uma parte da inovação.</li><li>Eventos raros (contratos de tecnologia, nº de pedidos) dão pouca precisão.</li><li>A nota de mérito das propostas não é pública.</li><li>Rejeitadas podem ter obtido apoio em outra fonte; testamos controles nunca apoiados.</li><li>Os resultados atuais usam a BADEPI 11, com patentes até 2022 (pedidos ficam 18 meses em sigilo), contratos até 2023 e marcas e programas até 2024. A BADEPI 12 entra na próxima reestimação, com um ano a mais em cada desfecho; essa regra foi fixada em 24/12/2026, antes de qualquer análise com ela.</li></ul></details>
+ <details><summary>Uso de inteligência artificial</summary><p>Código, conferências e redação tiveram apoio de IA generativa (modelos Claude, da Anthropic, via Claude Code). Desenho, escolhas de análise, interpretação e responsabilidade pelo conteúdo são humanos.</p></details>
+ <details><summary>Fontes e licenças</summary><p>Finep (Contratação, Liberação e Não Aprovados), INPI (BADEPI) e Portal da Transparência. Este site publica só números agregados e código próprio (licença MIT); os dados de cada empresa não são republicados. Para refazer a conta, baixe as bases nas fontes oficiais e use o código em <a href="#ferramentas">Ferramentas</a>.</p></details>
+</section>
+
+<footer id="rodape">Resultados de pesquisa em andamento, sujeitos a revisão; não são posição oficial de nenhum órgão. Só dados públicos. <a href="https://github.com/contraprova-fomento/contraprova-fomento.github.io/issues">Encontrou um erro? Avise no GitHub</a>.</footer>
+</main>
+<div id="pop" role="tooltip" hidden></div>
+
+<script>
+'use strict';
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const br = (v, d = 1) => v == null ? (INGLES ? 'n/a' : 'n/d') : Number(v).toLocaleString(INGLES ? 'en-US' : 'pt-BR', {minimumFractionDigits: d, maximumFractionDigits: d});
+const sg = (v, d = 2) => (v > 0 ? '+' : '') + br(v, d);
+const mi = v => v >= 1e9 ? 'R$ ' + br(v / 1e9, 2) + (INGLES ? ' billion' : ' bi') : 'R$ ' + br(v / 1e6, 1) + (INGLES ? ' million' : ' mi');
+const MES = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '), diaEN = s => +s.slice(8, 10) + ' ' + MES[s.slice(5, 7) - 1];
+const dataBR = s => !s ? (INGLES ? 'n/a' : 'n/d') : INGLES ? diaEN(s) + ' ' + s.slice(0, 4) + (s.length > 10 ? ' ' + s.slice(11) : '') : s.slice(0, 10).split('-').reverse().join('/') + (s.length > 10 ? ' ' + s.slice(11) : '');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const LEIT = {inconclusivo: ['Ainda não dá para afirmar', 'c-wa'], inconclusivo_eq30: ['Ainda não dá para afirmar*', 'c-wa'],
+  instavel: ['Ainda não dá para afirmar; sinal instável', 'c-wa'], equivalencia: ['Sem efeito relevante', 'c-ok'], efeito: ['Com efeito', 'c-ok']};
+const SIT = {indisponivel: ['✕', 'Fora do ar', 'c-er'], sem_mudanca: ['●', 'Sem mudança', 'c-ne'], nova_versao: ['▲', 'Nova versão', 'c-ok'], atualizado: ['✓', 'Atualizado', 'c-ok']};
+const chip = s => { const [i, t, c] = SIT[s] || ['?', s || 'n/d', 'c-ne']; return `<span class="chip ${c}"><i aria-hidden="true">${i}</i>${t}</span>`; };
+let R, ST, HI, RE;
+
+async function carrega(arq, padrao) { try { const r = await fetch(arq + '?v=' + Date.now()); return r.ok ? await r.json() : padrao; } catch (e) { return padrao; } }
+
+/* ---------- tooltip ---------- */
+function tip(box) {
+  const t = document.createElement('div'); t.className = 'tip'; t.setAttribute('role', 'tooltip'); box.appendChild(t);
+  return {show(html, ev) { t.innerHTML = html; t.style.opacity = 1; const b = box.getBoundingClientRect(); let x = ev.clientX - b.left + 12, y = ev.clientY - b.top + 12;
+    if (x + 280 > b.width) x = Math.max(0, x - 290); t.style.left = x + 'px'; t.style.top = y + 'px'; }, hide() { t.style.opacity = 0; }};
+}
+const NS = 'http://www.w3.org/2000/svg';
+function nice(lo, hi, n = 5) { const st0 = (hi - lo) / n, p = Math.pow(10, Math.floor(Math.log10(st0))), f = st0 / p, st = (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p;
+  const a = Math.floor(lo / st) * st, b = Math.ceil(hi / st) * st, t = []; for (let v = a; v <= b + st / 2; v += st) t.push(+v.toFixed(10)); return {lo: a, hi: b, t, st}; }
+function el(tag, at, par) { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (par) par.appendChild(e); return e; }
+
+/* ---------- faixa de atualização ---------- */
+function faixa() {
+  const u = $('#upd');
+  if (!ST || !ST.verificado_em) { u.innerHTML = '<b>Atualização automática semanal</b><span>Primeira coleta agendada para a próxima segunda-feira, 6h.</span>'; return; }
+  const t = ST.tesouro || {};
+  u.innerHTML = `<b>Coleta automática toda segunda-feira</b><span>Última: ${dataBR(ST.verificado_em)}</span><span class="sp"></span>
+   <span>Finep ${chip(ST.finep && ST.finep.situacao)}</span><span>INPI ${chip(ST.inpi && ST.inpi.situacao)}</span>
+   <span>Tesouro ${chip(t.situacao)}</span>
+   <a href="#dados">detalhes</a>`;
+}
+
+/* ---------- início ---------- */
+/* última reestimação automática, ou nulo enquanto só existe a versão exploratória */
+const ULT = () => Array.isArray(RE) && RE.length ? RE[RE.length - 1] : null;
+function inicio() {
+  const u = ULT(), cs = u ? u.celulas : R.celulas, rb = u || R.robustez, mx = (i, q) => Math.max(...cs.filter(c => c.instr === i).map(c => c[q] || 0));
+  const n = u ? {Subvencao: {tratadas: mx('Subvencao', 'n_trat'), controles: mx('Subvencao', 'n_ctrl')}, Credito: {tratadas: mx('Credito', 'n_trat'), controles: mx('Credito', 'n_ctrl')}} : R.n;
+  $('#kpis').innerHTML = [
+    [br(n.Subvencao.tratadas, 0) + ' e ' + br(n.Credito.tratadas, 0), 'empresas apoiadas na Subvenção e no Crédito (uma empresa pode estar nos dois)'],
+    [br(n.Subvencao.controles, 0) + ' e ' + br(n.Credito.controles, 0), 'empresas rejeitadas usadas como comparação, por instrumento'],
+    [cs.filter(c => c.p_holm < .05).length + ' de ' + cs.length, 'resultados significativos após a correção para testes múltiplos (menor p corrigido: ' + br(Math.min(...cs.map(c => c.p_holm)), 2) + ')'],
+    [rb.positivas + ' de ' + rb.n_specs, 'formas de fazer a conta com efeito positivo, mas só ' + rb.exclui_zero + ' excluem zero']
+  ].map(([v, l]) => `<div class="card kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+}
+
+/* ---------- resultados ---------- */
+let fIns = 'todos', selCel = null;
+function rel(c, v) { return c.taxa_base ? v / c.taxa_base * 100 : 0; }
+function forest() {
+  const box = $('#forest'); box.innerHTML = ''; const T = tip(box);
+  const cs = R.celulas.filter(c => fIns === 'todos' || c.instr === fIns);
+  const nar = innerWidth < 640, W = nar ? 340 : 760, rowH = nar ? 46 : 34, top = 26, left = nar ? 12 : 250, right = nar ? 12 : 24, H = top + cs.length * rowH + 30;
+  const lim = 150, X = v => left + (Math.max(-lim, Math.min(lim, v)) + lim) / (2 * lim) * (W - left - right);
+  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Efeito estimado por desfecho e instrumento, em % da taxa-base, com intervalo de 95%'}, box);
+  const faixaR = el('rect', {x: X(-15), y: top - 6, width: X(15) - X(-15), height: cs.length * rowH + 4, fill: 'var(--band)', rx: 3}, svg);
+  [-150, -100, -50, 0, 50, 100, 150].forEach(t => { el('line', {x1: X(t), x2: X(t), y1: top - 6, y2: H - 26, stroke: 'currentColor', 'stroke-opacity': t ? .08 : .45}, svg);
+    el('text', {x: X(t), y: H - 10, 'text-anchor': 'middle'}, svg).textContent = (t > 0 ? '+' : '') + t + '%'; });
+  el('text', {x: X(0), y: 12, 'text-anchor': 'middle', class: 'ttl'}, svg).textContent = '% da taxa-base das rejeitadas';
+  cs.forEach((c, i) => {
+    el('rect', {x: 0, y: top - 5 + i * rowH, width: W, height: rowH - 1, rx: 4, class: 'lin'}, svg);
+    const y = top + i * rowH + rowH / 2 + (nar ? 6 : -4), lo = rel(c, c.ic95[0]), hi = rel(c, c.ic95[1]), pt = rel(c, c.efeito);
+    el('text', nar ? {x: left, y: y - 12, class: 'ttl'} : {x: 0, y: y + 4, class: 'ttl'}, svg).textContent = c.nome + ' · ' + c.instr_nome;
+    el('line', {x1: X(lo), x2: X(hi), y1: y, y2: y, stroke: 'var(--s1)', 'stroke-width': 2, 'stroke-linecap': 'round'}, svg);
+    if (lo < -lim) el('text', {x: X(-lim) - 2, y: y + 4, 'text-anchor': 'end'}, svg).textContent = '◀';
+    const fora = Math.abs(pt) > lim;
+    el('circle', {cx: X(pt), cy: y, r: 5.5, fill: fora ? 'var(--card)' : 'var(--s1)', stroke: fora ? 'var(--s1)' : 'var(--card)', 'stroke-width': 2}, svg);
+    if (fora) el('text', {x: X(pt) + 10, y: nar ? y + 15 : y - 7}, svg).textContent = 'ponto em ' + sg(pt, 0) + '% (fora da escala)';
+    const hit = el('rect', {x: 0, y: y - rowH / 2, width: W, height: rowH, fill: 'transparent', style: 'cursor:pointer'}, svg);
+    hit.addEventListener('mousemove', ev => T.show(`<b>${esc(c.nome)} · ${c.instr_nome}</b><br>Efeito: ${sg(c.efeito)} ${c.unidade} (${sg(pt, 0)}% da base)<br>IC 95%: ${br(c.ic95[0], 2)} a ${br(c.ic95[1], 2)}<br>Taxa-base: ${br(c.taxa_base, c.unidade === 'pedidos' ? 2 : 1)}`, ev));
+    hit.addEventListener('mouseleave', T.hide); hit.addEventListener('click', () => detalhe(c));
+  });
+  $$('#forest .lin').reverse().forEach(x => svg.prepend(x)); faixaR.style.pointerEvents = 'none';
+  $('#f-cel').innerHTML = cs.map(c => `<option value="${idC(c)}">${esc(c.nome)} · ${c.instr_nome}</option>`).join('');
+  const tb = $('#tab-res tbody'); tb.innerHTML = '';
+  cs.forEach(c => { const [lt, lc] = LEIT[c.leitura]; const tr = document.createElement('tr'); tr.className = 'cl' + (c === selCel ? ' sel' : ''); tr.tabIndex = 0;
+    tr.innerHTML = `<td>${esc(c.nome)}</td><td>${c.instr_nome}</td><td class="n">${br(c.taxa_base, c.unidade === 'pedidos' ? 2 : 1)}</td><td class="n">${sg(c.efeito)} ${c.unidade}</td><td class="n">${br(c.ic95[0], 2)} a ${br(c.ic95[1], 2)}</td><td class="n">${c.curva.n_pos} de 6</td><td><span class="tag ${lc}">${lt}</span></td>`;
+    tr.addEventListener('click', () => detalhe(c)); tr.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); detalhe(c); } }); tb.appendChild(tr); });
+  fichas('#tab-res'); if (!selCel || !cs.includes(selCel)) detalhe(cs[0], true); else detalhe(selCel, true);
+}
+const idC = c => c.desfecho + '-' + c.instr;
+function detalhe(c, quieto) {
+  const vis = R.celulas.filter(x => fIns === 'todos' || x.instr === fIns); selCel = c;
+  for (const q of ['#tab-res tbody tr', '#forest .lin']) $$(q).forEach((x, i) => x.classList.toggle('sel', vis[i] === c));
+  $('#f-cel').value = idC(c); if (quieto !== true || /^#resultados\/./.test(location.hash)) history.replaceState(null, '', '#resultados/' + idC(c));
+  const d = $('#detalhe'), [lt, lc] = LEIT[c.leitura];
+  const frase = c.leitura === 'instavel' ? 'O sinal muda conforme o método: negativo na especificação principal e positivo no estimador alternativo. Célula não confiável.'
+    : `A diferença estimada é de ${sg(c.efeito)} ${c.unidade}, mas o intervalo vai de ${br(c.ic95[0], 2)} a ${br(c.ic95[1], 2)}: inclui zero e também efeitos acima do limite de relevância (±${br(c.sesoi15, 2)} ${c.unidade}).`;
+  d.innerHTML = `<h3>${esc(c.nome)} · ${c.instr_nome} <span class="tag ${lc}" style="margin-left:6px">${lt}</span></h3><p style="margin:4px 0 10px">${frase}</p><div class="chart" id="evento"></div>
+   <div class="legend"><span style="--c:var(--pre)">antes da decisão (deveria ficar perto de zero)</span><span style="--c:var(--s1)">depois da decisão</span></div>
+   <p class="mu" style="margin:0">Diferença entre aprovadas e rejeitadas a cada ano em relação ao ano anterior à decisão (k = -1), em ${c.unidade}. Barras: intervalo de 95%.</p>`;
+  evento(c);
+  if (quieto !== true && quieto !== 'lista') { d.focus({preventScroll: true}); d.parentElement.scrollIntoView({block: 'start'}); }
+}
+function evento(c) {
+  const box = $('#evento'), T = tip(box), ev = c.evento, W = innerWidth < 640 ? 340 : 760, H = 230, l = 46, r = 14, t = 14, b = 30;
+  const nk = nice(Math.min(0, ...ev.map(e => e.lb)), Math.max(0, ...ev.map(e => e.ub)), 4), lo = nk.lo, hi = nk.hi, dd = nk.st < 1 ? (nk.st < .1 ? 2 : 1) : 0;
+  const X = k => l + (k + 5) / 9 * (W - l - r), Y = v => t + (hi - v) / (hi - lo) * (H - t - b);
+  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Efeito ano a ano em relação à decisão'}, box);
+  nk.t.forEach(v => { el('line', {x1: l, x2: W - r, y1: Y(v), y2: Y(v), stroke: 'currentColor', 'stroke-opacity': .07}, svg);
+    el('text', {x: l - 6, y: Y(v) + 4, 'text-anchor': 'end'}, svg).textContent = (v > 0 ? '+' : '') + br(v, dd); });
+  el('line', {x1: l, x2: W - r, y1: Y(0), y2: Y(0), stroke: 'currentColor', 'stroke-opacity': .5}, svg);
+  el('line', {x1: X(-.5), x2: X(-.5), y1: t, y2: H - b, stroke: 'currentColor', 'stroke-opacity': .25, 'stroke-dasharray': '4 4'}, svg);
+  el('text', {x: X(-.5) + 6, y: t + 10}, svg).textContent = 'decisão';
+  for (let k = -5; k <= 4; k++) el('text', {x: X(k), y: H - 10, 'text-anchor': 'middle'}, svg).textContent = k === -1 ? '-1 (ref.)' : k;
+  ev.forEach(e => { const cor = e.k < 0 ? 'var(--pre)' : 'var(--s1)';
+    el('line', {x1: X(e.k), x2: X(e.k), y1: Y(e.lb), y2: Y(e.ub), stroke: cor, 'stroke-width': 2, 'stroke-linecap': 'round'}, svg);
+    el('circle', {cx: X(e.k), cy: Y(e.att), r: 5, fill: cor, stroke: 'var(--card)', 'stroke-width': 2}, svg);
+    const h = el('rect', {x: X(e.k) - 30, y: t, width: 60, height: H - t - b, fill: 'transparent'}, svg);
+    h.addEventListener('mousemove', m => T.show(`<b>${e.k >= 0 ? e.k + ' ano(s) depois' : -e.k + ' ano(s) antes'}</b><br>${sg(e.att)} ${c.unidade}<br>IC 95%: ${br(e.lb, 2)} a ${br(e.ub, 2)}`, m)); h.addEventListener('mouseleave', T.hide); });
+  el('circle', {cx: X(-1), cy: Y(0), r: 4, fill: 'none', stroke: 'var(--pre)', 'stroke-width': 2}, svg);
+}
+
+/* ---------- robustez ---------- */
+/* tabelas viram fichas no celular: cada célula leva o nome da coluna */
+function fichas(q) { const t = $(q); if (!t) return; const l = [...t.tHead.rows[0].cells].map(x => x.textContent); [...t.tBodies[0].rows].forEach(r => [...r.cells].forEach((c, i) => { c.dataset.l = l[i] || ''; if (i && !(c.children.length === 1 && c.childNodes.length === 1)) c.innerHTML = '<span>' + c.innerHTML + '</span>'; })); }
+
+/* ---------- em cada 100 empresas ---------- */
+const CEM = {pat: ['pediram patente', 'filed for a patent'], sw: ['registraram programa de computador', 'registered a computer program'], mrc: ['pediram registro de marca', 'filed for a trademark']};
+function cem() {
+  const s = $('#f-cem'), cs = (ULT() || R).celulas.filter(c => CEM[c.desfecho]);
+  s.innerHTML = cs.map(c => `<option value="${idC(c)}">${esc(c.nome)} · ${c.instr_nome}</option>`).join('');
+  const roda = () => { const c = cs.find(x => idC(x) === s.value), v = CEM[c.desfecho][INGLES ? 1 : 0], b = c.taxa_base, [l, u] = c.ic95, lo = Math.max(0, Math.round(b + l)), hi = Math.round(b + u), n1 = x => (x > 0 ? '+' : '') + br(x, 1);
+    $('#cem-p').innerHTML = Array.from({length: 100}, (_, i) => `<i class="${i < lo ? 'a' : i < hi ? 'b' : ''}"></i>`).join('');
+    $('#cem-p').setAttribute('aria-label', INGLES ? `Between ${lo} and ${hi} in every 100 firms` : `Entre ${lo} e ${hi} em cada 100 empresas`);
+    const zero = l <= 0 && u >= 0;
+    $('#cem-t').innerHTML = INGLES
+      ? `<p>In every 100 <b>rejected</b> firms, about <b>${br(b, 1)}</b> ${v} in the year before the decision.</p><p>Starting from that same rate, the data are compatible with <b>${lo} to ${hi}</b> <b>supported</b> firms in every 100, per year. The best estimate of the change is ${n1(c.efeito)}.</p><p>${zero ? 'Since "no change" is within this range, we cannot tell yet.' : '"No change" is outside this range.'}</p>`
+      : `<p>De cada 100 empresas <b>rejeitadas</b>, cerca de <b>${br(b, 1)}</b> ${v} no ano anterior à decisão.</p><p>Partindo dessa mesma taxa, os dados são compatíveis com <b>${lo} a ${hi}</b> empresas <b>apoiadas</b> em cada 100, por ano. A melhor estimativa da mudança é ${n1(c.efeito)}.</p><p>${zero ? 'Como "nenhuma mudança" está dentro dessa faixa, ainda não dá para afirmar.' : '"Nenhuma mudança" está fora dessa faixa.'}</p>`;
+    $('#cem-t').insertAdjacentHTML('beforeend', `<div class="legend"><span style="--c:var(--s1)">${INGLES ? 'the least the data allow' : 'o mínimo que os dados admitem'}</span><span class="duv" style="--c:var(--band)">${INGLES ? 'range of doubt' : 'faixa de dúvida'}</span></div><a href="#resultados${ULT() ? '' : '/' + s.value}">${INGLES ? 'See this result in detail' : 'Ver este resultado em detalhe'}</a>`); };
+  s.addEventListener('change', roda); s.value = 'mrc-Subvencao'; roda();
+}
+
+/* ---------- copiar, citar e explicar termos ---------- */
+async function copia(b, txt) { const t0 = b.dataset.t0 = b.dataset.t0 || b.textContent; let ok = true;
+  try { await navigator.clipboard.writeText(txt); } catch (e) { const a = document.createElement('textarea'); a.value = txt; document.body.appendChild(a); a.select(); ok = document.execCommand('copy'); a.remove(); }
+  b.textContent = ok ? (INGLES ? 'Copied' : 'Copiado') : (INGLES ? 'Could not copy' : 'Não foi possível copiar'); setTimeout(() => { b.textContent = t0; }, 1800); }
+function citar() {
+  const u = 'https://contraprova-fomento.github.io/', h = new Date(), a = R.gerado_em.slice(0, 4), m = 'jan. fev. mar. abr. maio jun. jul. ago. set. out. nov. dez.'.split(' ')[h.getMonth()];
+  const iso = h.getFullYear() + '-' + String(h.getMonth() + 1).padStart(2, '0') + '-' + String(h.getDate()).padStart(2, '0');
+  const t = INGLES ? `Contraprova Fomento (${a}). Contraprova Fomento: open evaluation of innovation funding by Finep/FNDCT. ${u}. Accessed ${dataBR(iso)}.`
+    : `CONTRAPROVA FOMENTO. Contraprova Fomento: avaliação aberta do fomento à inovação da Finep/FNDCT. ${a}. Disponível em: ${u}. Acesso em: ${h.getDate()} ${m} ${h.getFullYear()}.`;
+  $('#cita-t').textContent = t; $('#cita-b').addEventListener('click', e => copia(e.currentTarget, t));
+  $('#cita-x').addEventListener('click', e => copia(e.currentTarget, `@misc{contraprova${a},\n  author = {{Contraprova Fomento}},\n  title = {Contraprova Fomento: avaliação aberta do fomento à inovação da Finep/FNDCT},\n  year = {${a}},\n  url = {${u}},\n  urldate = {${iso}}\n}`));
+  $('#link-cel').addEventListener('click', e => copia(e.currentTarget, location.origin + location.pathname + (INGLES ? '?lang=en' : '') + '#resultados/' + idC(selCel)));
+}
+function termos() {
+  const p = $('#pop'); let dono = null; const fecha = () => { p.hidden = true; if (dono) dono.setAttribute('aria-expanded', 'false'); dono = null; };
+  document.addEventListener('click', ev => { const b = ev.target.closest('.gl'); if (!b) { if (!p.contains(ev.target)) fecha(); return; }
+    if (b === dono) { fecha(); return; } fecha(); dono = b; b.setAttribute('aria-expanded', 'true'); b.setAttribute('aria-describedby', 'pop'); p.textContent = $('#g-' + b.dataset.g).cells[1].textContent; p.hidden = false;
+    const r = b.getBoundingClientRect(); p.style.left = Math.max(10, Math.min(r.left + scrollX, document.documentElement.clientWidth - p.offsetWidth - 10)) + 'px'; p.style.top = r.bottom + scrollY + 6 + 'px'; });
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape') fecha(); }); addEventListener('hashchange', fecha);
+}
+function vizinhos() {
+  const nm = s => $(`header nav a[href="#${s}"]`).textContent;
+  SECS.forEach((s, i) => { const a = SECS[i - 1], d = SECS[i + 1], x = document.createElement('div'); x.className = 'prox';
+    x.innerHTML = (a ? `<a href="#${a}"><small>${INGLES ? 'Previous' : 'Anterior'}</small>${nm(a)}</a>` : '') + (d ? `<a class="d" href="#${d}"><small>${INGLES ? 'Next' : 'Próximo'}</small>${nm(d)}</a>` : ''); $('#s-' + s).appendChild(x); });
+}
+
+function robustez() {
+  const rb = R.robustez;
+  $('#kpi-rob').innerHTML = [[rb.n_specs, 'especificações (10 células x 6 variantes)'], [rb.positivas + ' de ' + rb.n_specs, 'com estimativa positiva'],
+    [rb.exclui_zero + ' de ' + rb.n_specs, 'com intervalo que exclui zero; nenhuma resiste à checagem HonestDiD'], [rb.dentro_15 + ' de ' + rb.n_specs, 'com intervalo inteiro dentro de ±15%: nenhum "zero" demonstrado']]
+    .map(([v, l]) => `<div class="card kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+  const sel = $('#f-des'); [...new Set(R.celulas.map(c => c.nome))].forEach(n => { const o = document.createElement('option'); o.value = n; o.textContent = n; sel.appendChild(o); });
+  sel.addEventListener('change', curva); curva();
+  $('#tab-dml tbody').innerHTML = R.celulas.map(c => `<tr><td>${esc(c.nome)}</td><td>${c.instr_nome}</td><td class="n">${sg(c.efeito)}</td><td class="n">${sg(c.dml.efeito)} (${br(c.dml.ic95[0], 2)} a ${br(c.dml.ic95[1], 2)})</td><td class="n">${sg(c.placebo.efeito)} (${br(c.placebo.ic95[0], 2)} a ${br(c.placebo.ic95[1], 2)})</td><td class="n">${br(c.p_holm, 2)}</td></tr>`).join('');
+  fichas('#tab-dml');
+  $('#tab-pre tbody').innerHTML = rb.pretendencias.map(x => `<tr><td>${esc(x.nome)}</td><td>${x.instr}</td><td class="n">${sg(x.dif)}</td><td class="n">${br(x.p, 3)}</td></tr>`).join('');
+  $('#tab-var tbody').innerHTML = rb.variantes.map(x => `<tr><td>${esc(x.variante)}</td><td class="n">${x.celulas}</td><td class="n">${x.exclui_zero}</td><td class="n">${x.positivas}</td></tr>`).join('');
+}
+function curva() {
+  const f = $('#f-des').value, box = $('#curva'); box.innerHTML = ''; const T = tip(box);
+  const nm = {pat: 'Patentes (algum depósito)', pat_n: 'Patentes (nº de pedidos)', sw: 'Programas de computador', mrc: 'Marcas', ctt: 'Contratos de tecnologia'};
+  const d = R.robustez.curva.filter(s => f === 'todos' || nm[s.desfecho] === f);
+  const W = innerWidth < 640 ? 340 : 760, H = 300, l = 52, r = 12, t = 16, b = 24, lim = 150;
+  const X = i => l + (i + .5) / d.length * (W - l - r), cl = v => Math.max(-lim, Math.min(lim, v)), Y = v => t + (lim - cl(v)) / (2 * lim) * (H - t - b);
+  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Curva de especificações'}, box);
+  el('rect', {x: l, y: Y(15), width: W - l - r, height: Y(-15) - Y(15), fill: 'var(--band)'}, svg);
+  [-150, -100, -50, 0, 50, 100, 150].forEach(v => { el('line', {x1: l, x2: W - r, y1: Y(v), y2: Y(v), stroke: 'currentColor', 'stroke-opacity': v ? .07 : .45}, svg);
+    el('text', {x: l - 6, y: Y(v) + 4, 'text-anchor': 'end'}, svg).textContent = (v > 0 ? '+' : '') + v + '%'; });
+  const w = Math.max(6, (W - l - r) / d.length);
+  d.forEach((s, i) => { const cor = s.exclui_zero ? 'var(--s2)' : 'var(--s1)';
+    el('line', {x1: X(i), x2: X(i), y1: Y(s.lb), y2: Y(s.ub), stroke: cor, 'stroke-opacity': .45, 'stroke-width': 1.5}, svg);
+    const fo = Math.abs(s.rel) > lim; el('circle', {cx: X(i), cy: Y(s.rel), r: d.length > 20 ? 3.5 : 5, fill: fo ? 'var(--card)' : cor, stroke: fo ? cor : 'var(--card)', 'stroke-width': 1.5}, svg);
+    const h = el('rect', {x: X(i) - w / 2, y: t, width: w, height: H - t - b, fill: 'transparent'}, svg);
+    h.addEventListener('mousemove', m => T.show(`<b>${esc(s.celula)}</b><br>${esc(s.variante)}<br>${sg(s.rel, 0)}% da base (IC ${br(s.lb, 0)}% a ${br(s.ub, 0)}%)`, m)); h.addEventListener('mouseleave', T.hide); });
+}
+
+/* ---------- custo ---------- */
+let fFr = '100';
+function custo() {
+  const sub = R.custo.find(c => c.instr === 'Subvenção'), cre = R.custo.find(c => c.instr === 'Crédito' && c.parcela === 100);
+  $('#kpi-custo').innerHTML = `<div class="card kpi"><div class="v">${mi(sub.custo_firma)}</div><div class="l">custo médio por empresa na Subvenção</div></div><div class="card kpi"><div class="v">${mi(cre.custo_firma)}</div><div class="l">valor médio por empresa no Crédito</div></div>`;
+  const rows = R.custo.filter(c => c.instr === 'Subvenção' || c.parcela === +fFr);
+  $('#tab-custo tbody').innerHTML = rows.map(c => `<tr><td>${esc(c.nome)}</td><td>${c.instr}${c.instr === 'Crédito' ? ' <span class="mu">(' + c.parcela + '%)</span>' : ''}</td><td class="n">${mi(c.custo_firma)}</td><td class="n"><b>${mi(c.custo_min_unidade)}</b></td></tr>`).join(''); fichas('#tab-custo');
+}
+
+/* ---------- dinheiro ---------- */
+function semanas(dias) {
+  const S = {}; Object.entries(dias || {}).forEach(([d, a]) => { const dt = new Date(d + 'T12:00:00'); const seg = new Date(dt); seg.setDate(dt.getDate() - ((dt.getDay() + 6) % 7));
+    const k = seg.toISOString().slice(0, 10); S[k] = S[k] || {valor: 0, finep: 0, n: 0, dias: 0}; S[k].valor += a.valor; S[k].finep += a.valor_finep; S[k].n += a.n; S[k].dias++; });
+  return Object.keys(S).sort().map(k => ({semana: k, ...S[k], direto: S[k].valor - S[k].finep}));
+}
+function dinheiro() {
+  const v = R.rastro;
+  $('#funil').innerHTML = [[100, 'Pagamentos diretos de 2025: ' + br(v.pagamentos, 0)], [v.exato, br(v.exato, 1) + '% do valor casa pelo número exato do contrato'],
+    [v.validado, br(v.validado, 1) + '% casa e tem o CNPJ do favorecido conferido']].map(([p, t]) => `<div style="width:${Math.max(30, p)}%">${t}</div>`).join('');
+  const S = semanas(HI && HI.tesouro_dias), tot = S.reduce((a, s) => a + s.valor, 0), tf = S.reduce((a, s) => a + s.finep, 0), n = S.reduce((a, s) => a + s.n, 0);
+  $('#kpi-tes').innerHTML = S.length ? [[mi(tot), 'pagos na série coletada'], [br(n, 0), 'pagamentos'], [br(tot ? (tot - tf) / tot * 100 : 0, 0) + '%', 'pago direto a beneficiários (o resto vai em bloco à Finep)'], [dataBR(Object.keys(HI.tesouro_dias).sort().pop()), 'último dia publicado pelo Portal']]
+    .map(([a, b]) => `<div class="card kpi"><div class="v">${a}</div><div class="l">${b}</div></div>`).join('') : '<div class="card">A série começa na primeira coleta automática.</div>';
+  const box = $('#tesouro'); box.innerHTML = ''; if (!S.length) { box.innerHTML = '<p class="mu">Sem dados coletados ainda.</p>'; return; }
+  const T = tip(box), W = innerWidth < 640 ? 340 : 760, H = 240, l = 72, r = 12, t = 12, b = 30, nkT = nice(0, Math.max(...S.map(s => s.valor)) || 1, 4), mx = nkT.hi;
+  const bw = Math.min(46, (W - l - r) / S.length - 6), X = i => l + (i + .5) * (W - l - r) / S.length, Y = vv => t + (1 - vv / mx) * (H - t - b);
+  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Valor pago pelo FNDCT por semana'}, box);
+  for (const vv of nkT.t) { el('line', {x1: l, x2: W - r, y1: Y(vv), y2: Y(vv), stroke: 'currentColor', 'stroke-opacity': vv ? .07 : .45}, svg); el('text', {x: l - 6, y: Y(vv) + 4, 'text-anchor': 'end'}, svg).textContent = mi(vv); }
+  S.forEach((s, i) => { const x = X(i) - bw / 2;
+    if (s.direto > 0) el('rect', {x, y: Y(s.direto), width: bw, height: Y(0) - Y(s.direto), fill: 'var(--s1)', rx: 3}, svg);
+    if (s.finep > 0) el('rect', {x, y: Y(s.valor), width: bw, height: Math.max(0, Y(s.direto) - Y(s.valor) - 2), fill: 'var(--s2)', rx: 3}, svg);
+    el('text', {x: X(i), y: H - 10, 'text-anchor': 'middle'}, svg).textContent = INGLES ? diaEN(s.semana) : dataBR(s.semana).slice(0, 5);
+    const h = el('rect', {x: X(i) - (W - l - r) / S.length / 2, y: t, width: (W - l - r) / S.length, height: H - t - b, fill: 'transparent'}, svg);
+    h.addEventListener('mousemove', m => T.show(`<b>Semana de ${dataBR(s.semana)}</b><br>Total: ${mi(s.valor)} (${s.n} pagamentos)<br>Direto: ${mi(s.direto)}<br>À Finep: ${mi(s.finep)}<br><span style="opacity:.8">${s.dias} dia(s) publicados</span>`, m)); h.addEventListener('mouseleave', T.hide); });
+}
+
+/* ---------- dados ---------- */
+function dados() {
+  const f = ST || {}, F = f.finep || {}, I = f.inpi || {}, Te = f.tesouro || {};
+  const arqs = F.arquivos ? Object.entries(F.arquivos).map(([k, a]) => `${k}: ${a.situacao}${a.bytes ? ' (' + br(a.bytes / 1e6, 1) + ' MB)' : ''}`).join('; ') : '';
+  $('#tab-fontes tbody').innerHTML = [
+    ['Finep: Contratação, Liberação e Não Aprovados', 'Quem foi aprovado, quem foi rejeitado e quanto foi pago', F.situacao, (F.detalhe || '') + (arqs ? ' ' + arqs : '') + (F.reestimacao ? ' · ' + F.reestimacao : F.reestimar ? ' · Reestimação pendente.' : '')],
+    ['INPI: BADEPI', 'Patentes, programas, marcas e contratos de tecnologia (resultados)', I.situacao, I.detalhe || ''],
+    ['Portal da Transparência: pagamentos do FNDCT', 'Dinheiro pago pelo fundo, dia a dia', Te.situacao, (Te.detalhe || '') + (Te.ultimo_dia ? ' · Série até ' + dataBR(Te.ultimo_dia) : '')]
+  ].map(([a, b, s, d]) => `<tr><td><b>${a}</b></td><td class="hm">${b}</td><td>${chip(s)}</td><td class="mu">${esc(d)}</td></tr>`).join('') +
+  `<tr><td colspan="4" class="mu">Última verificação: ${dataBR(f.verificado_em)} · Próxima: ${dataBR(f.proxima_verificacao)} (segunda-feira, 6h). Resultados causais atuais: bases da Finep de ${dataBR(R.versao_bases_finep)} (${R.tipo}).</td></tr>`;
+  const ex = (HI && HI.execucoes || []).slice().reverse().slice(0, 12);
+  $('#tab-exec tbody').innerHTML = ex.length ? ex.map(e => `<tr><td>${dataBR(e.data)}</td><td>${chip(e.finep)}</td><td>${chip(e.inpi)}</td><td>${chip(e.tesouro)}</td></tr>`).join('') : '<tr><td colspan="4" class="mu">Nenhuma execução ainda.</td></tr>';
+  $('#tab-rev tbody').innerHTML = R.revisoes.map(x => `<tr><td>${x.base}</td><td class="n">${br(x.novas, 0)}</td><td class="n">${br(x.sumiram, 0)}</td><td class="n">${br(x.alteradas_pct, 2)}%</td></tr>`).join('');
+}
+
+/* ---------- reestimação automática ---------- */
+const SINAL = {'com efeito': ['Sinal a confirmar', 'c-ok'], 'efeito pequeno': ['Sinal pequeno, a confirmar', 'c-ok'], 'sem efeito relevante': ['Sem efeito relevante', 'c-ok'], 'inconclusivo': ['Ainda não dá para afirmar', 'c-wa']};
+const situ = c => { const s = SINAL[c.leitura] || [c.leitura, 'c-ne'], h = c.sensibilidade; return !h || !/^(com efeito|efeito pequeno)$/.test(c.leitura) ? s : h.resiste ? [c.leitura === 'com efeito' ? 'Com efeito' : 'Efeito pequeno', 'c-ok'] : ['Sinal frágil: não resiste à checagem', 'c-wa']; };
+function reestimacao() {
+  const u = Array.isArray(RE) && RE.length ? RE[RE.length - 1] : null; if (!u) return;
+  const cs = u.celulas, sin = cs.filter(c => /efeito$|pequeno/.test(c.leitura) && c.leitura !== 'sem efeito relevante'), nulo = cs.filter(c => c.leitura === 'sem efeito relevante');
+  const nm = l => l.map(c => c.nome.toLowerCase() + ' (' + c.instr_nome + ')').join('; ');
+  const falta = sin.filter(c => !c.sensibilidade), firme = sin.filter(c => c.sensibilidade && c.sensibilidade.resiste), sg0 = firme.map(c => c.nome.toLowerCase() + ' (' + c.instr_nome + ', ' + (c.efeito > 0 ? 'aumento' : 'queda') + ')').join('; ');
+  if (falta.length) { $('#hero-t').textContent = 'Resposta curta: há sinal, a confirmar.'; $('#hero-p').textContent = `Com as bases novas da Finep, a reestimação automática encontrou sinal em ${nm(falta)}. Falta a última checagem de sensibilidade antes de concluir.`; }
+  else if (firme.length) { $('#hero-t').textContent = 'Resposta curta: há efeito em parte dos registros.'; $('#hero-p').textContent = `Com as bases novas da Finep, o efeito passou em todas as checagens do plano registrado em ${sg0}.${firme.length < cs.length ? ' Nos demais, veja a leitura de cada um na tabela.' : ''}`; if (firme.length === cs.length) $('#hero-t').textContent = 'Resposta curta: há efeito nestes registros.'; }
+  else if (sin.length) { $('#hero-t').textContent = 'Resposta curta: ainda não dá para afirmar; há sinal frágil.'; $('#hero-p').textContent = `Com as bases novas da Finep, apareceu sinal em ${nm(sin)}, mas ele não resiste a desvios de tendência entre aprovadas e rejeitadas.`; }
+  else if (nulo.length) { $('#hero-t').textContent = nulo.length === cs.length ? 'Resposta curta: sem efeito relevante nestes registros.' : 'Resposta curta: ainda não dá para afirmar, com uma novidade.'; $('#hero-p').textContent = `Com as bases novas da Finep, os dados já excluem um efeito relevante em ${nm(nulo)}.${nulo.length < cs.length ? ' Nos demais, a imprecisão ainda não permite conclusão.' : ''}`; }
+  else $('#hero-p').insertAdjacentHTML('beforeend', ` <b>A reestimação automática de ${dataBR(u.feito_em.slice(0, 10))}, com as bases novas da Finep, chegou à mesma conclusão.</b>`);
+  $('#ttl-tab').textContent = 'Tabela da versão exploratória, de ' + dataBR(R.versao_bases_finep);
+  $('#reest').innerHTML = `<h2>Reestimação automática de ${dataBR(u.feito_em)}</h2><p class="mu" style="margin:0 0 8px">Teste confirmatório, com o plano registrado antes: planilhas novas da Finep e BADEPI ${u.badepi}. ${u.positivas} de ${u.n_specs} especificações com sinal positivo; ${u.exclui_zero} excluem zero. O gráfico acima e a tabela seguinte mostram a versão exploratória de ${dataBR(R.versao_bases_finep)}, para comparação.${RE.length > 1 ? ' Esta é a ' + RE.length + 'ª versão; cada uma é lida isoladamente.' : ''} O intervalo robusto (HonestDiD) admite que a tendência das aprovadas se desvie da tendência das rejeitadas.</p>
+   <div class="wrap"><table class="fichas" id="tab-novo"><thead><tr><th>Desfecho</th><th>Instrumento</th><th class="n"><button type="button" class="gl" data-g="base">Taxa-base</button></th><th class="n">Efeito novo</th><th class="n"><button type="button" class="gl" data-g="ic">Intervalo 95%</button></th><th class="n"><button type="button" class="gl" data-g="holm">p corrigido</button></th><th class="n">Intervalo robusto</th><th>Leitura</th></tr></thead><tbody>` +
+   cs.map(c => { const [lt, lc] = situ(c), hs = c.sensibilidade, d = c.unidade === 'pedidos' ? 2 : 1;
+     return `<tr><td>${esc(c.nome)}</td><td>${c.instr_nome}</td><td class="n">${br(c.taxa_base, d)}</td><td class="n">${sg(c.efeito)} ${c.unidade}</td><td class="n">${br(c.ic95[0], 2)} a ${br(c.ic95[1], 2)}</td><td class="n">${br(c.p_holm, 2)}</td><td class="n">${hs ? br(hs.ic95[0], 2) + ' a ' + br(hs.ic95[1], 2) : 'pendente'}</td><td><span class="tag ${lc}" style="white-space:normal">${esc(lt)}</span></td></tr>`; }).join('') + '</tbody></table></div>' +
+   `<details><summary>Todas as checagens do plano</summary><p class="mu">O placebo finge uma decisão antes da real (k = -2 e -1). Benjamini-Hochberg é a correção complementar à de Holm. O p por coorte agrupa os erros pelo ano da decisão, com pesos de Webb. As três últimas colunas refazem a leitura com outro limite de relevância ou com a taxa-base das aprovadas.</p><div class="wrap"><table><thead><tr><th>Desfecho</th><th>Instrumento</th><th class="n">Placebo (IC 95%)</th><th class="n">p simples</th><th class="n">p Benjamini-Hochberg</th><th class="n">p por coorte</th><th>Limite de 10%</th><th>Limite de 30%</th><th>Base das aprovadas</th></tr></thead><tbody>` +
+   cs.map(c => { const q = l => esc((situ({...c, leitura: l}) || [l])[0]); return `<tr><td>${esc(c.nome)}</td><td>${c.instr_nome}</td><td class="n">${sg(c.placebo)} (${br(c.placebo_ic95[0], 2)} a ${br(c.placebo_ic95[1], 2)})</td><td class="n">${br(c.p_wild, 3)}</td><td class="n">${br(c.q_bh, 2)}</td><td class="n">${br(c.p_coorte, 3)}</td><td>${q(c.leitura10)}</td><td>${q(c.leitura30)}</td><td>${q(c.leitura_tratadas)}</td></tr>`; }).join('') + '</tbody></table></div></details>'; fichas('#tab-novo');
+}
+
+/* ---------- calculadora ---------- */
+function leituraCalc(e, l, u, b, r) {
+  if (![e, l, u, b, r].every(Number.isFinite)) return {erro: 'Preencha os cinco campos com números.'};
+  if (l >= u || e < l || e > u) return {erro: 'O efeito precisa estar entre o limite inferior e o superior.'};
+  if (b <= 0) return {erro: 'Sem a taxa-base, o resultado não pode ser classificado. Peça esse número aos autores do estudo.'};
+  if (r <= 0) return {erro: 'O menor efeito que importa precisa ser maior que zero.'};
+  const se = (u - l) / (2 * 1.959964), lim = r / 100 * b, a = e - 1.6448536 * se, z = e + 1.6448536 * se;
+  return {se, lim, a, z, zero: l > 0 || u < 0, dentro: a > -lim && z < lim, mde: 2.8015852 * se, vezes: Math.max(1, (2.9264054 * se / lim) ** 2)};
+}
+function calculadora() {
+  const v = id => { const s = $(id).value.trim().replace(/\s|%/g, ''); return s === '' ? NaN : INGLES ? Number(s.replace(/,/g, '')) : Number(s.includes(',') ? s.replace(/\./g, '').replace(',', '.') : s); };
+  const roda = () => { const b = v('#c-b'), k = leituraCalc(v('#c-e'), v('#c-l'), v('#c-u'), b, v('#c-r')), o = $('#calc-r');
+    if (k.erro) { o.innerHTML = `<h3>Leitura</h3><p style="margin:0">${k.erro}</p>`; return; }
+    const [t, c, x] = k.zero && k.dentro ? ['Efeito pequeno', 'c-ok', 'O intervalo exclui zero, mas todo o efeito provável fica abaixo do que importa. Vale se o placebo e a correção para testes múltiplos também passarem.']
+      : k.zero ? ['Sinal de efeito', 'c-ok', 'O intervalo exclui zero. Para chamar de efeito, falta passar no placebo e, se houver vários testes, na correção.']
+      : k.dentro ? ['Sem efeito relevante', 'c-ok', 'O estudo é preciso o bastante para excluir efeitos que importam. Este "não significativo" é informativo.']
+      : ['Inconclusivo', 'c-wa', 'O intervalo inclui zero e também efeitos que importam. Não autoriza dizer que o programa não funciona.'];
+    const d = Math.max(Math.abs(k.a), Math.abs(k.z), k.lim) < 1 ? 3 : 2;
+    o.innerHTML = `<h3>Leitura: <span class="tag ${c}">${t}</span></h3><p>${x}</p><table><tbody><tr><td>Limite de relevância</td><td class="n">±${br(k.lim, d)}</td></tr><tr><td>Intervalo de 90%</td><td class="n">${br(k.a, d)} a ${br(k.z, d)}</td></tr><tr><td>Menor efeito que o estudo detectaria (80% de poder)</td><td class="n">${br(k.mde, d)} (${br(100 * k.mde / b, 0)}% da base)</td></tr>${k.dentro || k.zero ? '' : `<tr><td>Amostra necessária para mostrar "sem efeito relevante", se o efeito for zero</td><td class="n">${k.vezes < 1.05 ? 'a atual bastaria' : 'cerca de ' + br(k.vezes, k.vezes < 10 ? 1 : 0) + ' vezes a atual'}</td></tr>`}</tbody></table>`; };
+  $('#calc').addEventListener('input', roda); $('#calc').addEventListener('submit', e => e.preventDefault()); roda();
+}
+
+/* ---------- downloads ---------- */
+function baixar() {
+  const n = v => v == null ? '' : typeof v === 'number' ? String(v).replace('.', INGLES ? '.' : ',') : '"' + String(v).replace(/"/g, '""') + '"';
+  const G = {resultados: () => [['desfecho', 'instrumento', 'unidade', 'taxa_base', 'efeito', 'ic95_inf', 'ic95_sup', 'ic90_inf', 'ic90_sup', 'limite_15', 'p_wild', 'p_holm'], ...R.celulas.map(c => [c.nome, c.instr_nome, c.unidade, c.taxa_base, c.efeito, ...c.ic95, ...c.ic90, c.sesoi15, c.p_wild, c.p_holm])],
+    especificacoes: () => [['resultado', 'variante', 'efeito_pct_da_base', 'ic95_inf', 'ic95_sup', 'exclui_zero'], ...R.robustez.curva.map(c => [c.celula, c.variante, c.rel, c.lb, c.ub, c.exclui_zero ? 'sim' : 'não'])],
+    tesouro: () => [['dia', 'pagamentos', 'valor_total', 'pagamentos_a_finep', 'valor_a_finep'], ...Object.entries(HI && HI.tesouro_dias || {}).sort().map(([d, a]) => [d, a.n, a.valor, a.n_finep, a.valor_finep])]};
+  $$('[data-csv]').forEach(b => b.addEventListener('click', () => { const k = b.dataset.csv, a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob(['\ufeff' + G[k]().map(l => l.map(n).join(INGLES ? ',' : ';')).join('\r\n')], {type: 'text/csv;charset=utf-8'})); a.download = `contraprova_${k}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }));
+}
+
+/* ---------- navegação ---------- */
+const SECS = ['inicio', 'resultados', 'robustez', 'custo', 'dinheiro', 'dados', 'ferramentas', 'kit', 'metodo'];
+function rota() {
+  const [h, cel] = (location.hash || '#inicio').slice(1).split('/'), s = SECS.includes(h) ? h : 'inicio';
+  SECS.forEach(x => $('#s-' + x).classList.toggle('on', x === s));
+  $('#upd').hidden = s !== 'inicio' && s !== 'dados';
+  $$('nav a').forEach(a => a.toggleAttribute('aria-current', a.getAttribute('href') === '#' + s)); $$('nav a[aria-current]').forEach(a => a.setAttribute('aria-current', 'page'));
+  document.title = ($('#s-' + s + ' h1').textContent) + ' | Contraprova Fomento';
+  const nv = $('nav'), at = $('nav a[aria-current]'); if (at) nv.scrollLeft = at.offsetLeft - nv.offsetLeft - 40;
+  if (SECS.includes(h)) window.scrollTo({top: 0, behavior: 'instant'}); if (cel && R) abre(cel);
+}
+function abre(id) { const c = R.celulas.find(x => idC(x) === id); if (!c) return; if (fIns !== 'todos' && fIns !== c.instr) $('#f-ins button').click(); detalhe(c); }
+function segmento(id, cb) { $$('#' + id + ' button').forEach(b => b.addEventListener('click', () => { $$('#' + id + ' button').forEach(x => x.setAttribute('aria-pressed', x === b)); cb(b.dataset.v); })); }
+
+async function idioma() {
+  const a = $('#lang'); a.addEventListener('click', () => { a.href = (INGLES ? './' : '?lang=en') + location.hash; });
+  if (!INGLES) return;
+  $$('[data-en]').forEach(x => x.setAttribute('href', x.dataset.en));
+  try { await new Promise((ok, erro) => { const s = document.createElement('script'); s.src = 'en.js?v=' + Date.now(); s.onload = ok; s.onerror = erro; document.head.appendChild(s); });
+    a.textContent = 'Português'; a.lang = a.hreflang = 'pt-BR'; a.href = './'; $$('#calc input').forEach(i => { i.value = i.value.replace(',', '.'); }); EN.liga(); } catch (e) { console.error('sem tradução', e); }
+  document.documentElement.classList.remove('espera');
+}
+
+(async function () {
+  await idioma();
+  [R, ST, HI, RE] = await Promise.all([carrega('resultados.json', null), carrega('status.json', null), carrega('historico.json', null), carrega('reestimacoes.json', [])]);
+  vizinhos(); window.addEventListener('hashchange', rota); rota(); faixa();
+  if (!R) { $('#s-inicio').insertAdjacentHTML('afterbegin', '<p class="note">Não foi possível carregar os resultados. Recarregue a página.</p>'); return; }
+  inicio(); cem(); reestimacao(); calculadora(); baixar(); forest(); robustez(); custo(); dinheiro(); dados(); citar(); termos();
+  $('#f-cel').addEventListener('change', e => detalhe(R.celulas.find(c => idC(c) === e.target.value), 'lista'));
+  segmento('f-ins', v => { fIns = v; forest(); }); segmento('f-fr', v => { fFr = v; custo(); });
+  const alvo = location.hash.split('/')[1]; if (alvo) abre(alvo);
+  let lw = innerWidth; addEventListener('resize', () => { if ((lw < 640) !== (innerWidth < 640)) { lw = innerWidth; forest(); curva(); dinheiro(); } });
+  $('#rodape').insertAdjacentHTML('beforeend', ` Resultados causais com as bases da Finep de ${dataBR(R.versao_bases_finep)}; página atualizada automaticamente pela coleta semanal.`);
+})();
+</script>
+</body>
+</html>

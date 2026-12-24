@@ -1,0 +1,45 @@
+name: Testes do pacote e dos cadernos
+
+on:
+  push:
+    paths: ['contraprova/**', 'ensino/**', 'testes/**', 'exporta.py', 'sensibilidade.*', 'index.html', 'en.js', 'requirements.txt', '.github/workflows/testes.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet -r requirements.txt matplotlib nbclient nbformat ipykernel
+      - name: Pacote com dados simulados
+        run: python testes/testa.py
+      - name: Site em inglês completo
+        run: python testes/testa_traducao.py
+      - name: Cadernos de ensino do começo ao fim
+        run: python testes/roda_cadernos.py
+
+  sensibilidade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          packages: cran::HonestDiD@0.2.8
+      - name: HonestDiD contra o gabarito
+        run: |
+          Rscript sensibilidade.R testes/sensibilidade_entrada.csv "$RUNNER_TEMP/saida.csv"
+          python testes/testa_sensibilidade.py "$RUNNER_TEMP/saida.csv"

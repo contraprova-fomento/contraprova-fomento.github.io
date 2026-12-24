@@ -1,0 +1,69 @@
+name: Coleta semanal das bases
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'   # toda segunda-feira, 06:00 em Brasília
+  workflow_dispatch:       # botão "Run workflow" para rodar à mão
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verificar e baixar as bases (Finep, INPI, Tesouro)
+        run: python coleta.py
+      - name: Reestimar os resultados (só quando a Finep publica versão nova)
+        id: reestima
+        continue-on-error: true   # se falhar, o site mostra o motivo e tenta de novo na semana seguinte
+        run: |
+          if grep -q '"reestimar": true' status.json; then
+            pip install --quiet -r requirements.txt
+            python reestima.py
+          fi
+      - name: Há checagem HonestDiD na fila?
+        id: fila
+        if: always()
+        run: if [ -f sensibilidade_entrada.csv ]; then echo "tem=sim" >> "$GITHUB_OUTPUT"; fi
+      - uses: r-lib/actions/setup-r@v2
+        if: always() && steps.fila.outputs.tem == 'sim'
+        continue-on-error: true
+        with:
+          use-public-rspm: true
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        if: always() && steps.fila.outputs.tem == 'sim'
+        continue-on-error: true
+        with:
+          packages: cran::HonestDiD@0.2.8
+      - name: Checagem HonestDiD dos resultados novos
+        if: always() && steps.fila.outputs.tem == 'sim'
+        continue-on-error: true   # se falhar, continua na fila e o site segue dizendo "a confirmar"
+        run: |
+          Rscript sensibilidade.R sensibilidade_entrada.csv "$RUNNER_TEMP/saida.csv"
+          python sensibilidade.py "$RUNNER_TEMP/saida.csv"
+      - name: Atualizar os dados abertos (pasta dados/)
+        if: always()
+        run: python exporta.py
+      - name: Publicar o resultado no site
+        if: always()
+        run: |
+          git config user.name "coleta-semanal"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add status.json historico.json dados
+          [ -f reestimacoes.json ] && git add reestimacoes.json
+          git add -A -- sensibilidade_entrada.csv 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Coleta semanal $(date -u +%Y-%m-%d)"
+          git pull --rebase --quiet && git push
+      - name: Avisar por e-mail se a reestimacao ou a checagem falhou
+        if: always()
+        run: if [ "${{ steps.reestima.outcome }}" = "failure" ] || [ -f sensibilidade_entrada.csv ]; then exit 1; fi

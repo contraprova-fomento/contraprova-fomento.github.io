@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://contraprova-fomento.github.io/sitemap.xml

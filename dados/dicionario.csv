@@ -1,0 +1,46 @@
+arquivo,coluna,significado
+resultados.csv,versao,Origem da conta: exploratoria (bases de 02/10/2026) ou confirmatoria com a data da reestimação
+resultados.csv,desfecho,Tipo de registro no INPI
+resultados.csv,instrumento,Subvenção ou Crédito
+resultados.csv,unidade,p.p. = pontos percentuais; pedidos = número médio por empresa
+resultados.csv,taxa_base,Média das rejeitadas no ano anterior à decisão
+resultados.csv,efeito,Diferença média entre aprovadas e rejeitadas nos quatro primeiros anos (k = 0 a 3)
+resultados.csv,ic95_inf,Limite inferior do intervalo de 95%
+resultados.csv,ic95_sup,Limite superior do intervalo de 95%
+resultados.csv,ic90_inf,Limite inferior do intervalo de 90%
+resultados.csv,ic90_sup,Limite superior do intervalo de 90%
+resultados.csv,limite_relevancia,15% da taxa-base
+resultados.csv,p_wild,Valor p do wild bootstrap por empresa
+resultados.csv,p_holm,Valor p corrigido para 10 testes (Holm)
+resultados.csv,honest_inf,"Limite inferior do intervalo de 95% robusto a desvios de tendência (HonestDiD, Mbar = 0,5); vazio na versão exploratória ou se a checagem ainda não rodou"
+resultados.csv,honest_sup,Limite superior do mesmo intervalo
+resultados.csv,q_bh,Valor p corrigido por Benjamini-Hochberg (complementar)
+resultados.csv,p_coorte,"Valor p do wild bootstrap por coorte da decisão, com pesos de Webb; vazio na versão exploratória"
+resultados.csv,leitura_10,"Com efeito, sem efeito relevante ou inconclusivo, com limite de 10% da taxa-base; vazio na versão exploratória"
+resultados.csv,leitura_30,"Com efeito, sem efeito relevante ou inconclusivo, com limite de 30% da taxa-base; vazio na versão exploratória"
+resultados.csv,leitura_base_tratadas,Leitura com 15% da taxa-base das aprovadas; vazio na versão exploratória
+trajetorias.csv,versao,Como em resultados.csv
+trajetorias.csv,desfecho,Tipo de registro no INPI
+trajetorias.csv,instrumento,Subvenção ou Crédito
+trajetorias.csv,k,Anos desde a decisão (0 = ano da decisão; -1 é a referência)
+trajetorias.csv,efeito,Diferença entre aprovadas e rejeitadas em relação a k = -1
+trajetorias.csv,ic95_inf,Limite inferior do intervalo de 95%
+trajetorias.csv,ic95_sup,Limite superior do intervalo de 95%
+especificacoes.csv,resultado,Desfecho e instrumento
+especificacoes.csv,variante,Forma de fazer a conta
+especificacoes.csv,efeito_pct_da_base,Efeito em % da taxa-base
+especificacoes.csv,ic95_inf,"Limite inferior, em % da taxa-base"
+especificacoes.csv,ic95_sup,"Limite superior, em % da taxa-base"
+especificacoes.csv,exclui_zero,1 = o intervalo de 95% exclui zero
+pagamentos_fndct.csv,dia,Data do arquivo do Portal da Transparência
+pagamentos_fndct.csv,pagamentos,Número de pagamentos da unidade gestora 240901
+pagamentos_fndct.csv,valor_total,"Valor pago, em R$"
+pagamentos_fndct.csv,pagamentos_a_finep,Pagamentos feitos à própria Finep
+pagamentos_fndct.csv,valor_a_finep,"Valor repassado em bloco à Finep, em R$"
+medias_por_grupo.csv,instrumento,Subvenção ou Crédito
+medias_por_grupo.csv,desfecho,Tipo de registro no INPI
+medias_por_grupo.csv,grupo,aprovadas ou rejeitadas
+medias_por_grupo.csv,k,Anos desde a decisão
+medias_por_grupo.csv,empresas_ano,Número de observações empresa x ano x decisão
+medias_por_grupo.csv,media,Média ponderada (p.p. ou pedidos); pesos que equilibram as coortes
+medias_por_grupo.csv,versao,Data das bases da Finep

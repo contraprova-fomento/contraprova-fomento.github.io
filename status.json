@@ -1,0 +1,24 @@
+{
+ "verificado_em": "2026-12-24 14:06",
+ "finep": {
+  "situacao": "indisponivel",
+  "detalhe": "Site de transparência da Finep em manutenção",
+  "pagina": "https://legacy.finep.gov.br/transparencia-finep/dados-abertos-finep"
+ },
+ "inpi": {
+  "situacao": "sem_mudanca",
+  "sha256": "2952b2726932f0bbe1a0fe8e06c8e4b6bd7a375f0d0fcf1b8c27517eb2877c67",
+  "n_arquivos": 8,
+  "versao": 12,
+  "detalhe": "Mesma lista de arquivos da última verificação"
+ },
+ "tesouro": {
+  "situacao": "sem_mudanca",
+  "dias_novos": 0,
+  "falhas": 0,
+  "ultimo_dia": "2026-12-16",
+  "dias_na_serie": 52,
+  "detalhe": "0 dia(s) novo(s) processado(s); 0 falha(s); 6 dia(s) ainda sem arquivo"
+ },
+ "proxima_verificacao": "2026-12-28"
+}

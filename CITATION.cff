@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Ao usar este material, cite o Contraprova Fomento e os órgãos de origem dos dados: Finep, INPI e Portal da Transparência."
+title: "Contraprova Fomento: avaliação aberta do fomento à inovação da Finep/FNDCT"
+type: software
+authors:
+  - name: "Contraprova Fomento"
+url: "https://contraprova-fomento.github.io/"
+repository-code: "https://github.com/contraprova-fomento/contraprova-fomento.github.io"
+license: MIT
+date-released: 2026-12-24

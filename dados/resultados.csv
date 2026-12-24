@@ -1,0 +1,11 @@
+versao,desfecho,instrumento,unidade,taxa_base,efeito,ic95_inf,ic95_sup,ic90_inf,ic90_sup,limite_relevancia,p_wild,p_holm,honest_inf,honest_sup,q_bh,p_coorte,leitura_10,leitura_30,leitura_base_tratadas
+exploratoria 2026-10-02,Patentes (algum depósito),Subvenção,p.p.,4.18,1.04,-1.11,3.19,-0.76,2.84,0.627,0.349,1.0,,,0.582,,,,
+exploratoria 2026-10-02,Patentes (algum depósito),Crédito,p.p.,7.98,2.13,-0.65,4.9,-0.2,4.46,1.197,0.123,0.984,,,0.348,,,,
+exploratoria 2026-10-02,Patentes (nº de pedidos),Subvenção,pedidos,0.13,-0.01,-0.16,0.14,-0.14,0.12,0.02,0.893,1.0,,,0.985,,,,
+exploratoria 2026-10-02,Patentes (nº de pedidos),Crédito,pedidos,0.24,-0.01,-0.16,0.13,-0.13,0.11,0.036,0.872,1.0,,,0.985,,,,
+exploratoria 2026-10-02,Programas de computador,Subvenção,p.p.,1.84,-0.01,-1.17,1.15,-0.98,0.96,0.275,0.985,1.0,,,0.985,,,,
+exploratoria 2026-10-02,Programas de computador,Crédito,p.p.,2.04,0.59,-0.43,1.61,-0.27,1.45,0.306,0.269,1.0,,,0.538,,,,
+exploratoria 2026-10-02,Marcas,Subvenção,p.p.,16.37,2.71,-0.22,5.65,0.25,5.17,2.456,0.083,0.747,,,0.348,,,,
+exploratoria 2026-10-02,Marcas,Crédito,p.p.,25.93,2.97,-1.1,7.03,-0.44,6.38,3.89,0.139,0.984,,,0.348,,,,
+exploratoria 2026-10-02,Contratos de tecnologia,Subvenção,p.p.,0.48,-1.17,-2.43,0.09,-2.23,-0.11,0.072,0.059,0.59,,,0.348,,,,
+exploratoria 2026-10-02,Contratos de tecnologia,Crédito,p.p.,3.12,-0.51,-2.23,1.22,-1.96,0.94,0.468,0.579,1.0,,,0.827,,,,

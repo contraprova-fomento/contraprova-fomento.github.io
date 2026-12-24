@@ -1,0 +1,61 @@
+resultado,variante,efeito_pct_da_base,ic95_inf,ic95_sup,exclui_zero
+Contratos de tecnologia · Subvenção,Nunca apoiados + balanceada,-306.2,-706.2,91.7,0
+Contratos de tecnologia · Subvenção,Janela balanceada,-297.9,-685.4,89.6,0
+Contratos de tecnologia · Subvenção,Só controles nunca apoiados,-245.8,-514.6,20.8,0
+Contratos de tecnologia · Subvenção,Principal,-243.8,-506.2,18.8,0
+Contratos de tecnologia · Subvenção,Controles sem nova aprovação,-243.8,-506.2,18.8,0
+Contratos de tecnologia · Subvenção,Datação deslocada,-91.7,-227.1,45.8,0
+Contratos de tecnologia · Crédito,Controles sem nova aprovação,-23.4,-75.6,28.8,0
+Contratos de tecnologia · Crédito,Só controles nunca apoiados,-20.8,-72.1,30.8,0
+Patentes (nº de pedidos) · Crédito,Nunca apoiados + balanceada,-16.7,-75.0,37.5,0
+Patentes (nº de pedidos) · Crédito,Só controles nunca apoiados,-16.7,-83.3,50.0,0
+Contratos de tecnologia · Crédito,Principal,-16.4,-71.5,39.1,0
+Patentes (nº de pedidos) · Crédito,Janela balanceada,-12.5,-70.8,41.7,0
+Patentes (nº de pedidos) · Crédito,Controles sem nova aprovação,-8.3,-75.0,54.2,0
+Patentes (nº de pedidos) · Subvenção,Controles sem nova aprovação,-7.7,-123.1,115.4,0
+Patentes (nº de pedidos) · Subvenção,Só controles nunca apoiados,-7.7,-123.1,115.4,0
+Patentes (nº de pedidos) · Subvenção,Principal,-7.7,-123.1,107.7,0
+Contratos de tecnologia · Crédito,Nunca apoiados + balanceada,-4.8,-68.0,58.7,0
+Patentes (nº de pedidos) · Crédito,Principal,-4.2,-66.7,54.2,0
+Contratos de tecnologia · Crédito,Janela balanceada,-2.9,-67.6,62.2,0
+Programas de computador · Subvenção,Principal,-0.5,-63.6,62.5,0
+Programas de computador · Crédito,Datação deslocada,1.0,-50.5,52.4,0
+Marcas · Subvenção,Janela balanceada,3.4,-21.8,28.6,0
+Patentes (nº de pedidos) · Crédito,Datação deslocada,4.2,-45.8,54.2,0
+Programas de computador · Subvenção,Controles sem nova aprovação,5.4,-57.1,68.5,0
+Marcas · Subvenção,Datação deslocada,7.0,-11.3,25.4,0
+Marcas · Subvenção,Nunca apoiados + balanceada,8.2,-17.7,34.2,0
+Contratos de tecnologia · Crédito,Datação deslocada,9.6,-35.9,55.5,0
+Programas de computador · Subvenção,Só controles nunca apoiados,9.8,-53.8,72.8,0
+Marcas · Crédito,Janela balanceada,10.1,-8.1,28.3,0
+Marcas · Crédito,Nunca apoiados + balanceada,10.4,-8.0,28.9,0
+Programas de computador · Subvenção,Datação deslocada,11.4,-51.6,74.5,0
+Marcas · Crédito,Principal,11.5,-4.2,27.1,0
+Marcas · Crédito,Só controles nunca apoiados,11.8,-4.6,28.2,0
+Marcas · Crédito,Controles sem nova aprovação,12.8,-3.4,29.1,0
+Marcas · Subvenção,Principal,16.6,-1.3,34.5,0
+Patentes (algum depósito) · Subvenção,Janela balanceada,16.8,-46.7,79.9,0
+Marcas · Subvenção,Controles sem nova aprovação,17.2,-0.8,35.2,0
+Marcas · Crédito,Datação deslocada,17.8,3.8,31.7,1
+Patentes (algum depósito) · Crédito,Só controles nunca apoiados,19.7,-14.2,53.5,0
+Marcas · Subvenção,Só controles nunca apoiados,20.0,1.8,38.1,1
+Patentes (algum depósito) · Crédito,Controles sem nova aprovação,20.8,-13.4,54.9,0
+Programas de computador · Crédito,Só controles nunca apoiados,22.1,-29.4,73.5,0
+Patentes (nº de pedidos) · Subvenção,Datação deslocada,23.1,-53.8,107.7,0
+Programas de computador · Crédito,Controles sem nova aprovação,24.5,-26.5,75.5,0
+Patentes (algum depósito) · Subvenção,Principal,24.9,-26.6,76.3,0
+Patentes (algum depósito) · Crédito,Principal,26.7,-8.2,61.4,0
+Patentes (algum depósito) · Crédito,Nunca apoiados + balanceada,27.1,-12.0,66.2,0
+Programas de computador · Crédito,Principal,28.9,-21.1,78.9,0
+Patentes (algum depósito) · Subvenção,Nunca apoiados + balanceada,31.6,-32.5,95.7,0
+Patentes (algum depósito) · Crédito,Janela balanceada,31.9,-7.0,70.9,0
+Programas de computador · Subvenção,Janela balanceada,32.1,-41.3,105.4,0
+Patentes (algum depósito) · Subvenção,Controles sem nova aprovação,33.0,-18.4,84.5,0
+Programas de computador · Subvenção,Nunca apoiados + balanceada,35.3,-40.8,111.4,0
+Patentes (algum depósito) · Subvenção,Só controles nunca apoiados,37.8,-13.9,89.5,0
+Patentes (nº de pedidos) · Subvenção,Janela balanceada,38.5,-76.9,153.8,0
+Patentes (algum depósito) · Crédito,Datação deslocada,39.7,7.6,71.8,1
+Patentes (algum depósito) · Subvenção,Datação deslocada,43.5,-22.5,109.8,0
+Patentes (nº de pedidos) · Subvenção,Nunca apoiados + balanceada,46.2,-61.5,161.5,0
+Programas de computador · Crédito,Nunca apoiados + balanceada,55.9,-14.7,127.0,0
+Programas de computador · Crédito,Janela balanceada,64.7,-5.4,134.8,0
