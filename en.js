@@ -147,7 +147,7 @@ const EN = {T: {
 "O número do contrato troca de sufixo entre versões (\".00\" para \".01\").": "The contract number changes suffix between versions (\".00\" to \".01\").",
 "Datas negativas entre entrada e indeferimento; datas em 2027.": "Negative time between submission and rejection; dates in 2027.",
 "Repasses em bloco do Tesouro à Finep, sem beneficiário final.": "Bulk transfers from the Treasury to Finep, with no final beneficiary.",
-"Em dezembro de 2026, a Finep mudou as planilhas para uma página nova do seu site. A coleta automática lê o endereço novo desde 28/12/2026.": "In December 2026, Finep moved the spreadsheets to a new page on its site. The automatic collection has read the new address since 28 December 2026.",
+"Em dezembro de 2026, a Finep mudou as planilhas para uma página nova do seu site. A coleta automática lê o endereço novo desde 27/12/2026.": "In December 2026, Finep moved the spreadsheets to a new page on its site. The automatic collection has read the new address since 27 December 2026.",
 "Um resultado sem significância diz alguma coisa?": "Does a non-significant result tell us anything?",
 "Depende. Use a calculadora com o resultado de qualquer avaliação para saber se ele mostra ausência de efeito relevante ou só falta de precisão.": "It depends. Use the calculator with the result of any evaluation to find out whether it shows the absence of a relevant effect or only a lack of precision.",
 "Dados do estudo": "Study data",
