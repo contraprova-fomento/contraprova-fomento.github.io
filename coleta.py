@@ -1,4 +1,4 @@
-"""Coleta semanal do Contraprova Fomento (roda no GitHub Actions toda segunda-feira; também roda à mão).
+"""Coleta diária do Contraprova Fomento (roda no GitHub Actions todo dia, às 6h; também roda à mão).
 
 Para cada fonte pública, verifica se está no ar, baixa o que houver de novo e registra o resultado em
 status.json (situação atual) e historico.json (uma linha por execução + série semanal do Tesouro).
@@ -178,11 +178,11 @@ def main():
     st, hist = le(ST, {}), le(HI, {'execucoes': []})
     agora = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3))).strftime('%Y-%m-%d %H:%M')
     novo = dict(verificado_em=agora, finep=finep(st.get('finep', {})), inpi=inpi(st.get('inpi', {})), tesouro=tesouro(hist))
-    prox = HOJE + dt.timedelta(days=(7 - HOJE.weekday()) % 7 or 7)
+    prox = HOJE + dt.timedelta(days=1)
     novo['proxima_verificacao'] = prox.isoformat()
     ST.write_text(json.dumps(novo, ensure_ascii=False, indent=1), encoding='utf-8')
     hist['execucoes'].append({'data': agora, **{f: novo[f]['situacao'] for f in ('finep', 'inpi', 'tesouro')}})
-    hist['execucoes'] = hist['execucoes'][-104:]
+    hist['execucoes'] = hist['execucoes'][-400:]
     HI.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding='utf-8')
     print(json.dumps({f: novo[f]['situacao'] for f in ('finep', 'inpi', 'tesouro')}, ensure_ascii=False))
     return 0

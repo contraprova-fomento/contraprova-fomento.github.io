@@ -6,7 +6,7 @@ Site: https://contraprova-fomento.github.io/ (in English: https://contraprova-fo
 **Pergunta:** o apoio da Finep mudou o registro de patentes, marcas, programas de computador e contratos de tecnologia das empresas?
 **Comparação:** empresas aprovadas contra empresas rejeitadas no mesmo ano e no mesmo instrumento (subvenção ou crédito).
 
-## O que roda sozinho, toda segunda-feira às 6h (Brasília)
+## O que roda sozinho, todo dia às 6h (Brasília)
 1. `coleta.py` verifica as bases da Finep, a lista da BADEPI no INPI e os pagamentos do FNDCT no Portal da Transparência.
 2. Se a Finep publicou planilhas novas, `reestima.py` baixa a BADEPI em vigor e refaz os 10 resultados e as 60 especificações; `sensibilidade.R` roda a checagem HonestDiD (Rambachan e Roth, 2023; Mbar = 0,5, como no plano registrado).
 3. `exporta.py` refaz os arquivos abertos da pasta `dados/`.

@@ -6,7 +6,7 @@
 <title>Contraprova Fomento | Avaliação aberta do fomento à inovação</title>
 <meta property="og:title" content="Contraprova Fomento"><meta property="og:description" content="O fomento da Finep mudou a inovação das empresas? Avaliação aberta, com dados públicos e atualização automática."><meta property="og:type" content="website"><meta property="og:url" content="https://contraprova-fomento.github.io/"><meta property="og:image" content="https://contraprova-fomento.github.io/capa.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="pt_BR"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b5394">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5394'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
-<meta name="description" content="Avaliação aberta do fomento à inovação da Finep/FNDCT, com dados públicos e coleta automática semanal.">
+<meta name="description" content="Avaliação aberta do fomento à inovação da Finep/FNDCT, com dados públicos e coleta automática diária.">
 <link rel="alternate" hreflang="pt-BR" href="https://contraprova-fomento.github.io/"><link rel="alternate" hreflang="en" href="https://contraprova-fomento.github.io/?lang=en">
 <script>const INGLES = new URLSearchParams(location.search).get('lang') === 'en'; if (INGLES) { document.documentElement.lang = 'en'; document.documentElement.classList.add('espera'); }</script>
 <style>
@@ -106,7 +106,7 @@ footer{border-top:1px solid var(--bd);margin-top:44px;padding-top:12px;font-size
 <!-- INÍCIO -->
 <section class="sec" id="s-inicio">
  <h1>O fomento da Finep mudou a inovação das empresas?</h1>
- <p class="lead">Comparamos empresas que receberam apoio da Finep com empresas que pediram, na mesma época, e foram rejeitadas. Tudo com dados públicos, e as bases são verificadas automaticamente toda semana.</p>
+ <p class="lead">Comparamos empresas que receberam apoio da Finep com empresas que pediram, na mesma época, e foram rejeitadas. Tudo com dados públicos, e as bases são verificadas automaticamente todo dia.</p>
  <div class="card hero"><div class="big" id="hero-t">Resposta curta: ainda não dá para afirmar.</div>
   <p style="margin:0" id="hero-p">Em patentes e marcas, as empresas apoiadas tendem a registrar mais, mas a diferença é pequena diante da imprecisão dos dados públicos. Nenhum dos 10 resultados passa no teste estatístico corrigido. <b>"Ainda não dá para afirmar" não quer dizer que o fomento não funciona</b>: quer dizer que, com os dados abertos de hoje, não se distingue um efeito pequeno de nenhum efeito.</p></div>
  <div class="grid g4" style="margin-top:14px" id="kpis"></div>
@@ -115,7 +115,7 @@ footer{border-top:1px solid var(--bd);margin-top:44px;padding-top:12px;font-size
   <div class="cem"><div class="pts" id="cem-p" role="img"></div><div id="cem-t" aria-live="polite"></div></div></div>
  <h2>Como funciona, em quatro passos</h2>
  <ol class="steps">
-  <li><b>Toda segunda-feira, um robô verifica as bases públicas</b> da Finep, do INPI e do Tesouro e registra o que mudou.</li>
+  <li><b>Todo dia, um robô verifica as bases públicas</b> da Finep, do INPI e do Tesouro e registra o que mudou.</li>
   <li><b>Comparamos aprovadas com rejeitadas</b> da mesma chamada, alinhadas no ano da decisão, antes e depois do apoio.</li>
   <li><b>Testamos se o resultado se sustenta</b> com 60 formas diferentes de fazer a conta, placebos e correção para testes múltiplos.</li>
   <li><b>Publicamos tudo aqui</b>, inclusive o que não deu certo e o que ainda é incerto.</li>
@@ -125,7 +125,7 @@ footer{border-top:1px solid var(--bd);margin-top:44px;padding-top:12px;font-size
   <a class="card" href="#ferramentas" style="text-decoration:none;color:inherit"><h3>Decido sobre programas</h3><p class="mu" style="margin:0">Calculadora e quatro perguntas para ler qualquer avaliação sem cair em conclusão apressada.</p></a>
   <a class="card" href="#resultados" style="text-decoration:none;color:inherit"><h3>Faço pesquisa</h3><p class="mu" style="margin:0">Os 10 resultados, as 60 formas de fazer a conta, o método e os dados para baixar.</p></a>
   <a class="card" href="#kit" style="text-decoration:none;color:inherit"><h3>Dou aula</h3><p class="mu" style="margin:0">Dois cadernos prontos, um caso de ensino e o guia do professor.</p></a>
-  <a class="card" href="#dinheiro" style="text-decoration:none;color:inherit"><h3>Acompanho o dinheiro público</h3><p class="mu" style="margin:0">Pagamentos do FNDCT, atualizados toda semana, e até onde dá para segui-los.</p></a>
+  <a class="card" href="#dinheiro" style="text-decoration:none;color:inherit"><h3>Acompanho o dinheiro público</h3><p class="mu" style="margin:0">Pagamentos do FNDCT, atualizados todo dia, e até onde dá para segui-los.</p></a>
  </div>
  <div class="note" style="margin-top:18px">O TCU recomendou à Finep avaliar grupos de comparação, <b>inclusive projetos indeferidos</b> (Acórdão 2.642/2024-Plenário, item 1.6.1.5). É exatamente o que este site faz, de forma aberta e repetível.</div>
 </section>
@@ -179,11 +179,11 @@ footer{border-top:1px solid var(--bd);margin-top:44px;padding-top:12px;font-size
 <!-- DINHEIRO -->
 <section class="sec" id="s-dinheiro">
  <h1>O dinheiro público do FNDCT</h1>
- <p class="lead">Pagamentos do fundo (unidade gestora 240901), baixados automaticamente toda semana do Portal da Transparência.</p>
+ <p class="lead">Pagamentos do fundo (unidade gestora 240901), baixados automaticamente todo dia do Portal da Transparência.</p>
  <div class="grid g4" id="kpi-tes"></div>
  <div class="card" style="margin-top:14px"><h3 id="tes-ttl">Valor pago por semana</h3><div class="chart" id="tesouro"></div>
   <div class="legend"><span style="--c:var(--s1)">pago direto a beneficiários</span><span style="--c:var(--s2)">repassado em bloco à Finep</span></div>
-  <p class="mu" style="margin:4px 0 0">O Portal publica cada dia com cerca de 10 dias de atraso. A série começa na primeira coleta automática e cresce a cada semana.</p></div>
+  <p class="mu" style="margin:4px 0 0">O Portal publica cada dia com cerca de 10 dias de atraso. A série começa na primeira coleta automática e cresce a cada coleta.</p></div>
  <h2>Dá para seguir o dinheiro até o contrato?</h2>
  <p>Para 2025, casamos cada pagamento direto do Tesouro com um contrato da Finep:</p>
  <div class="card funnel" id="funil"></div>
@@ -193,11 +193,11 @@ footer{border-top:1px solid var(--bd);margin-top:44px;padding-top:12px;font-size
 <!-- DADOS -->
 <section class="sec" id="s-dados">
  <h1>Dados e atualização</h1>
- <p class="lead">O robô roda toda segunda-feira às 6h (Brasília) no GitHub. Aqui está o que ele encontrou, base por base. Nenhum dado bruto é republicado: guardamos só datas, tamanhos, impressões digitais dos arquivos e números agregados.</p>
+ <p class="lead">O robô roda todo dia às 6h (Brasília) no GitHub. Aqui está o que ele encontrou, base por base. Nenhum dado bruto é republicado: guardamos só datas, tamanhos, impressões digitais dos arquivos e números agregados.</p>
  <div class="wrap"><table id="tab-fontes"><thead><tr><th>Base</th><th class="hm">Para que serve</th><th>Situação</th><th>Detalhe</th></tr></thead><tbody></tbody></table></div>
  <h2>O que acontece quando uma base muda</h2>
  <div class="grid g3">
-  <div class="card"><h3>Tesouro (toda semana)</h3><p class="mu" style="margin:0">Os dias novos entram na série de pagamentos e o gráfico de Dinheiro público é atualizado sozinho.</p></div>
+  <div class="card"><h3>Tesouro (todo dia)</h3><p class="mu" style="margin:0">Os dias novos entram na série de pagamentos e o gráfico de Dinheiro público é atualizado sozinho.</p></div>
   <div class="card"><h3>Finep (nova versão)</h3><p class="mu" style="margin:0">A nuvem baixa as planilhas, confere o formato, refaz os 10 resultados e as 60 especificações do plano pré-registrado e publica aqui, sem intervenção. Se a base vier quebrada, nada é publicado e o motivo aparece acima.</p></div>
   <div class="card"><h3>INPI (nova BADEPI)</h3><p class="mu" style="margin:0">Traz novos anos de patentes e marcas. O robô avisa quando sai uma versão, e ela entra na conta junto com a próxima versão da Finep, como manda o plano.</p></div>
  </div>
@@ -269,7 +269,7 @@ python -c "from contraprova import classe; print(classe(efeito=1.04, se=1.097, t
   <div class="card"><h3>Guia do professor</h3><p class="mu">Objetivos, roteiro de duas aulas de 50 minutos, respostas comentadas e critérios de avaliação.</p><a href="ensino/guia_do_professor.docx" data-en="ensino/instructor_guide.docx" download>Baixar em Word</a></div>
  </div>
  <h2>Dados abertos</h2>
- <p>Arquivos CSV para programas (UTF-8, vírgula, ponto decimal), refeitos toda semana pelo robô. Para abrir no Excel, prefira os botões de <a href="#ferramentas">Ferramentas</a>.</p>
+ <p>Arquivos CSV para programas (UTF-8, vírgula, ponto decimal), refeitos todo dia pelo robô. Para abrir no Excel, prefira os botões de <a href="#ferramentas">Ferramentas</a>.</p>
  <div class="wrap"><table><thead><tr><th>Arquivo</th><th>Conteúdo</th></tr></thead><tbody>
   <tr><td><a href="dados/resultados.csv" download>resultados.csv</a></td><td>Os 10 resultados, com intervalos, taxa-base e valores p</td></tr>
   <tr><td><a href="dados/trajetorias.csv" download>trajetorias.csv</a></td><td>Diferença entre aprovadas e rejeitadas, ano a ano</td></tr>
@@ -295,7 +295,7 @@ python -c "from contraprova import classe; print(classe(efeito=1.04, se=1.097, t
  <details open><summary>Quem é comparado com quem</summary><p>Empresas aprovadas pela primeira vez num ano, contra empresas rejeitadas no mesmo ano e no mesmo instrumento (Subvenção ou Crédito). As duas tiveram a iniciativa de pedir apoio, o que deixa os grupos mais parecidos. Técnica: diferenças em diferenças empilhado, alinhado no ano da decisão, com erros agrupados por empresa e <i>wild bootstrap</i>.</p></details>
  <details><summary>Como ler um resultado</summary><ul><li><b>Com efeito</b>: o intervalo de 95% exclui zero, o resultado resiste à correção para testes múltiplos e o placebo é aprovado (inclui zero e exclui um hiato do tamanho do efeito).</li><li><b>Sem efeito relevante</b>: o intervalo de 90% fica inteiro dentro de ±15% da taxa-base.</li><li><b>Os dois ao mesmo tempo</b>: efeito real, mas pequeno.</li><li><b>Nenhum dos dois</b>: ainda não dá para afirmar (inconclusivo).</li></ul></details>
  <details><summary>Exploratório e confirmatório</summary><p>A versão inicial usa as bases da Finep de 02/10/2026 e é exploratória. O plano de análise foi pré-registrado no OSF em 30/10/2026 (sob embargo): a primeira versão das bases publicada depois dessa data será analisada exatamente como registrado, como teste confirmatório.</p></details>
- <details><summary>Atualização automática</summary><p>Toda segunda-feira, às 6h, um processo no GitHub Actions verifica as bases da Finep, a página da BADEPI do INPI e os pagamentos diários do FNDCT no Portal da Transparência; grava a situação de cada uma e atualiza este site. O código da coleta é aberto (<a href="coleta.py">coleta.py</a>). Quando a Finep publica versão nova, o mesmo processo refaz a conta (<a href="reestima.py">reestima.py</a>): diferenças em diferenças empilhado, <i>wild bootstrap</i> por empresa e por coorte, correções de Holm e de Benjamini-Hochberg, 6 variantes e placebo. O programa foi testado com as bases de 02/10/2026 e reproduz os resultados desta página. Em seguida roda a checagem HonestDiD (<a href="sensibilidade.R">sensibilidade.R</a>), com o critério do plano registrado: o intervalo ainda precisa excluir zero se o desvio de tendência depois da decisão chegar à metade do maior desvio visto antes dela. Um sinal que não passa aparece como "sinal frágil"; enquanto a checagem não roda, como "sinal a confirmar".</p></details>
+ <details><summary>Atualização automática</summary><p>Todo dia, às 6h, um processo no GitHub Actions verifica as bases da Finep, a página da BADEPI do INPI e os pagamentos diários do FNDCT no Portal da Transparência; grava a situação de cada uma e atualiza este site. O código da coleta é aberto (<a href="coleta.py">coleta.py</a>). Quando a Finep publica versão nova, o mesmo processo refaz a conta (<a href="reestima.py">reestima.py</a>): diferenças em diferenças empilhado, <i>wild bootstrap</i> por empresa e por coorte, correções de Holm e de Benjamini-Hochberg, 6 variantes e placebo. O programa foi testado com as bases de 02/10/2026 e reproduz os resultados desta página. Em seguida roda a checagem HonestDiD (<a href="sensibilidade.R">sensibilidade.R</a>), com o critério do plano registrado: o intervalo ainda precisa excluir zero se o desvio de tendência depois da decisão chegar à metade do maior desvio visto antes dela. Um sinal que não passa aparece como "sinal frágil"; enquanto a checagem não roda, como "sinal a confirmar".</p></details>
  <details><summary>Limites</summary><ul><li>Registros de propriedade intelectual medem só uma parte da inovação.</li><li>Eventos raros (contratos de tecnologia, nº de pedidos) dão pouca precisão.</li><li>A nota de mérito das propostas não é pública.</li><li>Rejeitadas podem ter obtido apoio em outra fonte; testamos controles nunca apoiados.</li><li>Os resultados atuais usam a BADEPI 11, com patentes até 2022 (pedidos ficam 18 meses em sigilo), contratos até 2023 e marcas e programas até 2024. A BADEPI 12 entra na próxima reestimação, com um ano a mais em cada desfecho; essa regra foi fixada em 24/12/2026, antes de qualquer análise com ela.</li></ul></details>
  <details><summary>Uso de inteligência artificial</summary><p>Código, conferências e redação tiveram apoio de IA generativa (modelos Claude, da Anthropic, via Claude Code). Desenho, escolhas de análise, interpretação e responsabilidade pelo conteúdo são humanos.</p></details>
  <details><summary>Fontes e licenças</summary><p>Finep (Contratação, Liberação e Não Aprovados), INPI (BADEPI) e Portal da Transparência. Este site publica só números agregados e código próprio (licença MIT); os dados de cada empresa não são republicados. Para refazer a conta, baixe as bases nas fontes oficiais e use o código em <a href="#ferramentas">Ferramentas</a>.</p></details>
@@ -336,9 +336,9 @@ function el(tag, at, par) { const e = document.createElementNS(NS, tag); for (co
 /* ---------- faixa de atualização ---------- */
 function faixa() {
   const u = $('#upd');
-  if (!ST || !ST.verificado_em) { u.innerHTML = '<b>Atualização automática semanal</b><span>Primeira coleta agendada para a próxima segunda-feira, 6h.</span>'; return; }
+  if (!ST || !ST.verificado_em) { u.innerHTML = '<b>Atualização automática diária</b><span>Primeira coleta agendada para a próxima manhã, 6h.</span>'; return; }
   const t = ST.tesouro || {};
-  u.innerHTML = `<b>Coleta automática toda segunda-feira</b><span>Última: ${dataBR(ST.verificado_em)}</span><span class="sp"></span>
+  u.innerHTML = `<b>Coleta automática todo dia</b><span>Última: ${dataBR(ST.verificado_em)}</span><span class="sp"></span>
    <span>Finep ${chip(ST.finep && ST.finep.situacao)}</span><span>INPI ${chip(ST.inpi && ST.inpi.situacao)}</span>
    <span>Tesouro ${chip(t.situacao)}</span>
    <a href="#dados">detalhes</a>`;
@@ -545,7 +545,7 @@ function dados() {
     ['INPI: BADEPI', 'Patentes, programas, marcas e contratos de tecnologia (resultados)', I.situacao, I.detalhe || ''],
     ['Portal da Transparência: pagamentos do FNDCT', 'Dinheiro pago pelo fundo, dia a dia', Te.situacao, (Te.detalhe || '') + (Te.ultimo_dia ? ' · Série até ' + dataBR(Te.ultimo_dia) : '')]
   ].map(([a, b, s, d]) => `<tr><td><b>${a}</b></td><td class="hm">${b}</td><td>${chip(s)}</td><td class="mu">${esc(d)}</td></tr>`).join('') +
-  `<tr><td colspan="4" class="mu">Última verificação: ${dataBR(f.verificado_em)} · Próxima: ${dataBR(f.proxima_verificacao)} (segunda-feira, 6h). Versão exploratória: bases da Finep de ${dataBR(R.versao_bases_finep)} (${R.tipo}).</td></tr>`;
+  `<tr><td colspan="4" class="mu">Última verificação: ${dataBR(f.verificado_em)} · Próxima: ${dataBR(f.proxima_verificacao)} (6h). Versão exploratória: bases da Finep de ${dataBR(R.versao_bases_finep)} (${R.tipo}).</td></tr>`;
   const ex = (HI && HI.execucoes || []).slice().reverse().slice(0, 12);
   $('#tab-exec tbody').innerHTML = ex.length ? ex.map(e => `<tr><td>${dataBR(e.data)}</td><td>${chip(e.finep)}</td><td>${chip(e.inpi)}</td><td>${chip(e.tesouro)}</td></tr>`).join('') : '<tr><td colspan="4" class="mu">Nenhuma execução ainda.</td></tr>';
   $('#tab-rev tbody').innerHTML = R.revisoes.map(x => `<tr><td>${x.base}</td><td class="n">${br(x.novas, 0)}</td><td class="n">${br(x.sumiram, 0)}</td><td class="n">${br(x.alteradas_pct, 2)}%</td></tr>`).join('');
@@ -639,7 +639,7 @@ async function idioma() {
   segmento('f-ins', v => { fIns = v; forest(); }); segmento('f-fr', v => { fFr = v; custo(); });
   const alvo = location.hash.split('/')[1]; if (alvo) abre(alvo);
   let lw = innerWidth; addEventListener('resize', () => { if ((lw < 640) !== (innerWidth < 640)) { lw = innerWidth; forest(); curva(); dinheiro(); } });
-  $('#rodape').insertAdjacentHTML('beforeend', ` Versão exploratória com as bases da Finep de ${dataBR(R.versao_bases_finep)}; página atualizada automaticamente pela coleta semanal.`);
+  $('#rodape').insertAdjacentHTML('beforeend', ` Versão exploratória com as bases da Finep de ${dataBR(R.versao_bases_finep)}; página atualizada automaticamente pela coleta diária.`);
 })();
 </script>
 </body>

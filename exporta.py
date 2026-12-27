@@ -1,4 +1,4 @@
-"""Monta a pasta dados/ (CSV abertos) a partir dos arquivos que o site usa. Roda toda semana, depois da coleta. Só números agregados.
+"""Monta a pasta dados/ (CSV abertos) a partir dos arquivos que o site usa. Roda todo dia, depois da coleta. Só números agregados.
 
 Formato: UTF-8, vírgula como separador e ponto decimal. O significado de cada coluna está em dados/dicionario.csv.
 """
