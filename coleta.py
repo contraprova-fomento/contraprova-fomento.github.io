@@ -17,7 +17,8 @@ AQUI = pathlib.Path(__file__).resolve().parent
 ST, HI, BASES = AQUI / 'status.json', AQUI / 'historico.json', AQUI / '_bases'  # _bases é temporária, nunca publicada
 UA = {'User-Agent': 'contraprova-fomento-coleta/1.0 (pesquisa academica; dados abertos)'}
 HOJE = dt.date.today()
-FINEP_PAGINAS = ['https://legacy.finep.gov.br/transparencia-finep/dados-abertos-finep',
+FINEP_PAGINAS = ['https://www.finep.gov.br/transparencia-finep/paineis-e-downloads/central-de-downloads',  # endereço novo (dez/2026)
+                 'https://legacy.finep.gov.br/transparencia-finep/dados-abertos-finep',
                  'http://www.finep.gov.br/transparencia-finep/dados-abertos-finep']
 FINEP_ARQ = {'contratacao': re.compile(r'contrata', re.I), 'liberacao': re.compile(r'libera', re.I),
              'nao_aprovados': re.compile(r'n[aã]o[_\s-]*aprovad', re.I)}
@@ -67,7 +68,7 @@ def finep(ant):
             fora = dict(situacao='indisponivel', detalhe='Site de transparência da Finep em manutenção', pagina=final)
             continue
         links = {}
-        for href in re.findall(r'href="([^"]+\.xlsx[^"]*)"', txt, re.I):
+        for href in re.findall(r'href="([^"]+[.-]xlsx[^"]*)"', txt, re.I):
             href = urllib.parse.unquote(href.replace('&amp;', '&'))
             url = urllib.parse.quote(urllib.parse.urljoin(final, href), safe=":/?&=%#+")
             for nome, pad in FINEP_ARQ.items():

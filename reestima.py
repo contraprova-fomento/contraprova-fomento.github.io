@@ -56,6 +56,18 @@ def resumo(ap, na):
     return dict(conteudo=h.hexdigest(), aprovadas=len(ap), rejeitadas=len(na))
 
 
+def posicao(xlsx):
+    """Data de posição escrita no cabeçalho da planilha (a mais antiga entre as abas de projetos), ou None se não achar."""
+    import openpyxl
+    wb = openpyxl.load_workbook(xlsx, read_only=True); ds = []
+    for a in wb.sheetnames:
+        if a in ('Projetos_Subvenção_Direta', 'Projetos_Crédito_Direto', 'Projetos Não Aprovados'):
+            for lin in wb[a].iter_rows(max_row=12, values_only=True):
+                ds += [dt.datetime.strptime(m[1], '%d/%m/%Y').date().isoformat() for c in lin if isinstance(c, str) and (m := re.match(r'Posição: (\d{2}/\d{2}/\d{4})', c.strip()))]
+    wb.close()
+    return min(ds) if ds else None
+
+
 def main(forcar=False, fontes=None, versao=None, reps=999):
     from contraprova.avalia import avalia
     from contraprova.dados import FormatoMudou, fim, le_finep, le_inpi
@@ -84,7 +96,7 @@ def main(forcar=False, fontes=None, versao=None, reps=999):
                 raise FormatoMudou(f'a BADEPI {versao} parece incompleta em {u}')
             r = avalia(ap, na, ev, versao, reps=reps)
             sens = r.pop('sensibilidade_entrada'); quando = hoje.strftime('%Y-%m-%d %H:%M')
-            hist.append(dict(feito_em=quando, tipo='confirmatório', base=base, **r))
+            hist.append(dict(feito_em=quando, tipo='confirmatório', posicoes={n: posicao(BASES / f'{n}.xlsx') for n in ('contratacao', 'nao_aprovados')}, base=base, **r))
             SAIDA.write_text(json.dumps(hist[-60:], ensure_ascii=False, indent=1), encoding='utf-8')
             SENS.write_text('versao,desfecho,instr,k,beta,kj,cov\n' + ''.join(f'{quando},' + ','.join(map(str, l)) + '\n' for l in sens), encoding='utf-8')
             F.update(reestimar=False, reestimacao=f'Resultados refeitos em {hoje:%d/%m/%Y} com a BADEPI {versao}')
