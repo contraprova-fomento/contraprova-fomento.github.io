@@ -1,9 +1,31 @@
 {
- "verificado_em": "2026-12-24 14:06",
+ "verificado_em": "2026-12-27 19:55",
  "finep": {
-  "situacao": "indisponivel",
-  "detalhe": "Site de transparência da Finep em manutenção",
-  "pagina": "https://legacy.finep.gov.br/transparencia-finep/dados-abertos-finep"
+  "situacao": "nova_versao",
+  "pagina": "https://www.finep.gov.br/transparencia-finep/paineis-e-downloads/central-de-downloads",
+  "arquivos": {
+   "contratacao": {
+    "url": "https://www.finep.gov.br/documents/d/guest/contratacao-xlsx",
+    "sha256": "0c707e3adf962b0bfead29f47c90b552be8d9590e71e44c7f41a48622fc5a8f5",
+    "bytes": 7847518,
+    "situacao": "nova versão"
+   },
+   "liberacao": {
+    "url": "https://www.finep.gov.br/documents/d/guest/liberacao-xlsx",
+    "sha256": "868f5a52a24c35cb7fef66627c47a33b021de5df3315ec1e8abdf51abc68f63b",
+    "bytes": 32029448,
+    "situacao": "nova versão"
+   },
+   "nao_aprovados": {
+    "url": "https://www.finep.gov.br/documents/d/guest/nao_aprovados-xlsx",
+    "sha256": "0474079b2f5929b80fd492b3f2d34617276c644f672ee7ba368ceab5a914e25b",
+    "bytes": 3408171,
+    "situacao": "nova versão"
+   }
+  },
+  "detalhe": "Planilhas verificadas",
+  "reestimar": false,
+  "reestimacao": "Resultados refeitos em 27/12/2026 com a BADEPI 12"
  },
  "inpi": {
   "situacao": "sem_mudanca",
@@ -18,7 +40,7 @@
   "falhas": 0,
   "ultimo_dia": "2026-12-16",
   "dias_na_serie": 52,
-  "detalhe": "0 dia(s) novo(s) processado(s); 0 falha(s); 6 dia(s) ainda sem arquivo"
+  "detalhe": "0 dia(s) novo(s) processado(s); 0 falha(s); 9 dia(s) ainda sem arquivo"
  },
  "proxima_verificacao": "2026-12-28"
 }

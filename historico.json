@@ -59,6 +59,12 @@
    "finep": "indisponivel",
    "inpi": "sem_mudanca",
    "tesouro": "sem_mudanca"
+  },
+  {
+   "data": "2026-12-27 19:55",
+   "finep": "nova_versao",
+   "inpi": "sem_mudanca",
+   "tesouro": "sem_mudanca"
   }
  ],
  "tesouro_dias": {

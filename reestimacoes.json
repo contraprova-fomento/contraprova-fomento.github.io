@@ -1,1 +1,1591 @@
-[]
+[
+ {
+  "feito_em": "2026-12-27 19:56",
+  "tipo": "confirmatório",
+  "posicoes": {
+   "contratacao": "2026-11-20",
+   "nao_aprovados": "2026-10-23"
+  },
+  "base": {
+   "conteudo": "622a3e0a9a2ff25897f9c29c6e71fbad0cdadb9815fc3cc91e12dfdcf02e9ea6",
+   "aprovadas": 3736,
+   "rejeitadas": 22686
+  },
+  "celulas": [
+   {
+    "desfecho": "pat",
+    "nome": "Patentes (algum depósito)",
+    "instr": "Subvencao",
+    "instr_nome": "Subvenção",
+    "unidade": "p.p.",
+    "n_trat": 1031,
+    "n_ctrl": 5376,
+    "taxa_base": 4.181,
+    "taxa_base_tratadas": 9.776,
+    "p_coorte": 0.346,
+    "efeito": 0.868,
+    "se": 1.022,
+    "p_wild": 0.406,
+    "placebo": 0.916,
+    "placebo_se": 0.975,
+    "evento": [
+     {
+      "k": -5,
+      "att": -0.343,
+      "lb": -2.849,
+      "ub": 2.163
+     },
+     {
+      "k": -4,
+      "att": -1.617,
+      "lb": -3.895,
+      "ub": 0.662
+     },
+     {
+      "k": -3,
+      "att": -1.138,
+      "lb": -3.436,
+      "ub": 1.159
+     },
+     {
+      "k": -2,
+      "att": -0.752,
+      "lb": -2.852,
+      "ub": 1.348
+     },
+     {
+      "k": 0,
+      "att": -1.019,
+      "lb": -3.195,
+      "ub": 1.158
+     },
+     {
+      "k": 1,
+      "att": 1.384,
+      "lb": -1.183,
+      "ub": 3.951
+     },
+     {
+      "k": 2,
+      "att": 1.434,
+      "lb": -1.406,
+      "ub": 4.273
+     },
+     {
+      "k": 3,
+      "att": 1.672,
+      "lb": -1.155,
+      "ub": 4.498
+     },
+     {
+      "k": 4,
+      "att": 0.473,
+      "lb": -2.38,
+      "ub": 3.325
+     }
+    ],
+    "p_holm": 1.0,
+    "q_bh": 0.572,
+    "placebo_ok": false,
+    "leitura_tratadas": "inconclusivo",
+    "leitura": "inconclusivo",
+    "leitura10": "inconclusivo",
+    "leitura30": "inconclusivo",
+    "sesoi15": 0.627,
+    "ic95": [
+     -1.135,
+     2.871
+    ],
+    "ic90": [
+     -0.813,
+     2.549
+    ],
+    "positivas": 6,
+    "placebo_ic95": [
+     -0.995,
+     2.827
+    ],
+    "sensibilidade": {
+     "mbar": 0.5,
+     "ic95": [
+      -3.826,
+      5.381
+     ],
+     "resiste": false
+    }
+   },
+   {
+    "desfecho": "pat",
+    "nome": "Patentes (algum depósito)",
+    "instr": "Credito",
+    "instr_nome": "Crédito",
+    "unidade": "p.p.",
+    "n_trat": 949,
+    "n_ctrl": 1351,
+    "taxa_base": 7.231,
+    "taxa_base_tratadas": 12.173,
+    "p_coorte": 0.213,
+    "efeito": 1.082,
+    "se": 1.161,
+    "p_wild": 0.364,
+    "placebo": 0.591,
+    "placebo_se": 1.1,
+    "evento": [
+     {
+      "k": -5,
+      "att": 0.596,
+      "lb": -2.258,
+      "ub": 3.45
+     },
+     {
+      "k": -4,
+      "att": -2.637,
+      "lb": -5.315,
+      "ub": 0.042
+     },
+     {
+      "k": -3,
+      "att": -1.395,
+      "lb": -3.985,
+      "ub": 1.195
+     },
+     {
+      "k": -2,
+      "att": -1.31,
+      "lb": -3.928,
+      "ub": 1.308
+     },
+     {
+      "k": 0,
+      "att": 0.107,
+      "lb": -2.58,
+      "ub": 2.795
+     },
+     {
+      "k": 1,
+      "att": 3.23,
+      "lb": 0.308,
+      "ub": 6.152
+     },
+     {
+      "k": 2,
+      "att": 1.324,
+      "lb": -1.638,
+      "ub": 4.286
+     },
+     {
+      "k": 3,
+      "att": -0.333,
+      "lb": -3.18,
+      "ub": 2.514
+     },
+     {
+      "k": 4,
+      "att": 0.994,
+      "lb": -2.205,
+      "ub": 4.192
+     }
+    ],
+    "p_holm": 1.0,
+    "q_bh": 0.572,
+    "placebo_ok": false,
+    "leitura_tratadas": "inconclusivo",
+    "leitura": "inconclusivo",
+    "leitura10": "inconclusivo",
+    "leitura30": "inconclusivo",
+    "sesoi15": 1.085,
+    "ic95": [
+     -1.194,
+     3.358
+    ],
+    "ic90": [
+     -0.828,
+     2.992
+    ],
+    "positivas": 6,
+    "placebo_ic95": [
+     -1.565,
+     2.748
+    ],
+    "sensibilidade": {
+     "mbar": 0.5,
+     "ic95": [
+      -6.347,
+      8.532
+     ],
+     "resiste": false
+    }
+   },
+   {
+    "desfecho": "pat_n",
+    "nome": "Patentes (nº de pedidos)",
+    "instr": "Subvencao",
+    "instr_nome": "Subvenção",
+    "unidade": "pedidos",
+    "n_trat": 1031,
+    "n_ctrl": 5376,
+    "taxa_base": 0.137,
+    "taxa_base_tratadas": 0.387,
+    "p_coorte": 0.913,
+    "efeito": -0.009,
+    "se": 0.07,
+    "p_wild": 0.903,
+    "placebo": 0.026,
+    "placebo_se": 0.033,
+    "evento": [
+     {
+      "k": -5,
+      "att": 0.035,
+      "lb": -0.062,
+      "ub": 0.133
+     },
+     {
+      "k": -4,
+      "att": 0.002,
+      "lb": -0.095,
+      "ub": 0.098
+     },
+     {
+      "k": -3,
+      "att": -0.016,
+      "lb": -0.094,
+      "ub": 0.061
+     },
+     {
+      "k": -2,
+      "att": -0.003,
+      "lb": -0.059,
+      "ub": 0.053
+     },
+     {
+      "k": 0,
+      "att": -0.107,
+      "lb": -0.318,
+      "ub": 0.103
+     },
+     {
+      "k": 1,
+      "att": 0.058,
+      "lb": -0.067,
+      "ub": 0.183
+     },
+     {
+      "k": 2,
+      "att": -0.002,
+      "lb": -0.131,
+      "ub": 0.128
+     },
+     {
+      "k": 3,
+      "att": 0.016,
+      "lb": -0.147,
+      "ub": 0.179
+     },
+     {
+      "k": 4,
+      "att": 0.015,
+      "lb": -0.351,
+      "ub": 0.381
+     }
+    ],
+    "p_holm": 1.0,
+    "q_bh": 0.903,
+    "placebo_ok": false,
+    "leitura_tratadas": "inconclusivo",
+    "leitura": "inconclusivo",
+    "leitura10": "inconclusivo",
+    "leitura30": "inconclusivo",
+    "sesoi15": 0.021,
+    "ic95": [
+     -0.147,
+     0.129
+    ],
+    "ic90": [
+     -0.124,
+     0.107
+    ],
+    "positivas": 3,
+    "placebo_ic95": [
+     -0.039,
+     0.092
+    ],
+    "sensibilidade": {
+     "mbar": 0.5,
+     "ic95": [
+      -0.212,
+      0.176
+     ],
+     "resiste": false
+    }
+   },
+   {
+    "desfecho": "pat_n",
+    "nome": "Patentes (nº de pedidos)",
+    "instr": "Credito",
+    "instr_nome": "Crédito",
+    "unidade": "pedidos",
+    "n_trat": 949,
+    "n_ctrl": 1351,
+    "taxa_base": 0.187,
+    "taxa_base_tratadas": 0.464,
+    "p_coorte": 0.574,
+    "efeito": 0.046,
+    "se": 0.055,
+    "p_wild": 0.438,
+    "placebo": 0.09,
+    "placebo_se": 0.039,
+    "evento": [
+     {
+      "k": -5,
+      "att": 0.004,
+      "lb": -0.111,
+      "ub": 0.119
+     },
+     {
+      "k": -4,
+      "att": -0.055,
+      "lb": -0.162,
+      "ub": 0.051
+     },
+     {
+      "k": -3,
+      "att": -0.057,
+      "lb": -0.155,
+      "ub": 0.04
+     },
+     {
+      "k": -2,
+      "att": -0.014,
+      "lb": -0.09,
+      "ub": 0.063
+     },
+     {
+      "k": 0,
+      "att": 0.022,
+      "lb": -0.077,
+      "ub": 0.121
+     },
+     {
+      "k": 1,
+      "att": 0.112,
+      "lb": -0.017,
+      "ub": 0.241
+     },
+     {
+      "k": 2,
+      "att": 0.05,
+      "lb": -0.102,
+      "ub": 0.202
+     },
+     {
+      "k": 3,
+      "att": 0.0,
+      "lb": -0.152,
+      "ub": 0.153
+     },
+     {
+      "k": 4,
+      "att": 0.024,
+      "lb": -0.157,
+      "ub": 0.204
+     }
+    ],
+    "p_holm": 1.0,
+    "q_bh": 0.572,
+    "placebo_ok": false,
+    "leitura_tratadas": "inconclusivo",
+    "leitura": "inconclusivo",
+    "leitura10": "inconclusivo",
+    "leitura30": "inconclusivo",
+    "sesoi15": 0.028,
+    "ic95": [
+     -0.062,
+     0.154
+    ],
+    "ic90": [
+     -0.045,
+     0.137
+    ],
+    "positivas": 4,
+    "placebo_ic95": [
+     0.012,
+     0.167
+    ],
+    "sensibilidade": {
+     "mbar": 0.5,
+     "ic95": [
+      -0.171,
+      0.239
+     ],
+     "resiste": false
+    }
+   },
+   {
+    "desfecho": "sw",
+    "nome": "Programas de computador",
+    "instr": "Subvencao",
+    "instr_nome": "Subvenção",
+    "unidade": "p.p.",
+    "n_trat": 1144,
+    "n_ctrl": 5423,
+    "taxa_base": 1.835,
+    "taxa_base_tratadas": 2.388,
+    "p_coorte": 0.376,
+    "efeito": 0.391,
+    "se": 0.58,
+    "p_wild": 0.515,
+    "placebo": -0.635,
+    "placebo_se": 0.595,
+    "evento": [
+     {
+      "k": -5,
+      "att": -0.938,
+      "lb": -2.145,
+      "ub": 0.269
+     },
+     {
+      "k": -4,
+      "att": -0.581,
+      "lb": -1.934,
+      "ub": 0.772
+     },
+     {
+      "k": -3,
+      "att": 0.593,
+      "lb": -0.854,
+      "ub": 2.04
+     },
+     {
+      "k": -2,
+      "att": -0.085,
+      "lb": -1.421,
+      "ub": 1.251
+     },
+     {
+      "k": 0,
+      "att": 0.44,
+      "lb": -1.044,
+      "ub": 1.923
+     },
+     {
+      "k": 1,
+      "att": 0.399,
+      "lb": -0.946,
+      "ub": 1.744
+     },
+     {
+      "k": 2,
+      "att": 0.129,
+      "lb": -1.347,
+      "ub": 1.605
+     },
+     {
+      "k": 3,
+      "att": 0.598,
+      "lb": -0.944,
+      "ub": 2.14
+     },
+     {
+      "k": 4,
+      "att": -0.506,
+      "lb": -2.245,
+      "ub": 1.233
+     }
+    ],
+    "p_holm": 1.0,
+    "q_bh": 0.572,
+    "placebo_ok": false,
+    "leitura_tratadas": "inconclusivo",
+    "leitura": "inconclusivo",
+    "leitura10": "inconclusivo",
+    "leitura30": "inconclusivo",
+    "sesoi15": 0.275,
+    "ic95": [
+     -0.746,
+     1.529
+    ],
+    "ic90": [
+     -0.563,
+     1.346
+    ],
+    "positivas": 6,
+    "placebo_ic95": [
+     -1.801,
+     0.53
+    ],
+    "sensibilidade": {
+     "mbar": 0.5,
+     "ic95": [
+      -2.661,
+      3.521
+     ],
+     "resiste": false
+    }
+   },
+   {
+    "desfecho": "sw",
+    "nome": "Programas de computador",
+    "instr": "Credito",
+    "instr_nome": "Crédito",
+    "unidade": "p.p.",
+    "n_trat": 994,
+    "n_ctrl": 1403,
+    "taxa_base": 1.854,
+    "taxa_base_tratadas": 2.113,
+    "p_coorte": 0.379,
+    "efeito": 0.473,
+    "se": 0.494,
+    "p_wild": 0.372,
+    "placebo": -0.192,
+    "placebo_se": 0.526,
+    "evento": [
+     {
+      "k": -5,
+      "att": -0.519,
+      "lb": -1.628,
+      "ub": 0.591
+     },
+     {
+      "k": -4,
+      "att": 0.127,
+      "lb": -0.986,
+      "ub": 1.239
+     },
+     {
+      "k": -3,
+      "att": 0.569,
+      "lb": -0.725,
+      "ub": 1.863
+     },
+     {
+      "k": -2,
+      "att": 0.824,
+      "lb": -0.297,
+      "ub": 1.945
+     },
+     {
+      "k": 0,
+      "att": 0.892,
+      "lb": -0.382,
+      "ub": 2.165
+     },
+     {
+      "k": 1,
+      "att": 0.266,
+      "lb": -1.061,
+      "ub": 1.594
+     },
+     {
+      "k": 2,
+      "att": -0.339,
+      "lb": -1.495,
+      "ub": 0.817
+     },
+     {
+      "k": 3,
+      "att": 1.072,
+      "lb": -0.299,
+      "ub": 2.443
+     },
+     {
+      "k": 4,
+      "att": 1.358,
+      "lb": -0.289,
+      "ub": 3.005
+     }
+    ],
+    "p_holm": 1.0,
+    "q_bh": 0.572,
+    "placebo_ok": false,
+    "leitura_tratadas": "inconclusivo",
+    "leitura": "inconclusivo",
+    "leitura10": "inconclusivo",
+    "leitura30": "inconclusivo",
+    "sesoi15": 0.278,
+    "ic95": [
+     -0.496,
+     1.441
+    ],
+    "ic90": [
+     -0.34,
+     1.285
+    ],
+    "positivas": 6,
+    "placebo_ic95": [
+     -1.224,
+     0.84
+    ],
+    "sensibilidade": {
+     "mbar": 0.5,
+     "ic95": [
+      -1.553,
+      3.274
+     ],
+     "resiste": false
+    }
+   },
+   {
+    "desfecho": "mrc",
+    "nome": "Marcas",
+    "instr": "Subvencao",
+    "instr_nome": "Subvenção",
+    "unidade": "p.p.",
+    "n_trat": 1144,
+    "n_ctrl": 5423,
+    "taxa_base": 16.374,
+    "taxa_base_tratadas": 19.925,
+    "p_coorte": 0.133,
+    "efeito": 2.91,
+    "se": 1.467,
+    "p_wild": 0.045,
+    "placebo": -1.74,
+    "placebo_se": 1.589,
+    "evento": [
+     {
+      "k": -5,
+      "att": 0.897,
+      "lb": -2.668,
+      "ub": 4.463
+     },
+     {
+      "k": -4,
+      "att": 4.111,
+      "lb": 0.565,
+      "ub": 7.656
+     },
+     {
+      "k": -3,
+      "att": 2.61,
+      "lb": -0.963,
+      "ub": 6.184
+     },
+     {
+      "k": -2,
+      "att": 1.74,
+      "lb": -1.753,
+      "ub": 5.234
+     },
+     {
+      "k": 0,
+      "att": 1.919,
+      "lb": -1.489,
+      "ub": 5.326
+     },
+     {
+      "k": 1,
+      "att": 2.868,
+      "lb": -0.706,
+      "ub": 6.443
+     },
+     {
+      "k": 2,
+      "att": 4.24,
+      "lb": 0.697,
+      "ub": 7.784
+     },
+     {
+      "k": 3,
+      "att": 2.612,
+      "lb": -1.001,
+      "ub": 6.225
+     },
+     {
+      "k": 4,
+      "att": 4.231,
+      "lb": 0.475,
+      "ub": 7.987
+     }
+    ],
+    "p_holm": 0.45,
+    "q_bh": 0.343,
+    "placebo_ok": true,
+    "leitura_tratadas": "inconclusivo",
+    "leitura": "inconclusivo",
+    "leitura10": "inconclusivo",
+    "leitura30": "inconclusivo",
+    "sesoi15": 2.456,
+    "ic95": [
+     0.035,
+     5.785
+    ],
+    "ic90": [
+     0.497,
+     5.323
+    ],
+    "positivas": 6,
+    "placebo_ic95": [
+     -4.855,
+     1.375
+    ],
+    "sensibilidade": {
+     "mbar": 0.5,
+     "ic95": [
+      -5.433,
+      11.542
+     ],
+     "resiste": false
+    }
+   },
+   {
+    "desfecho": "mrc",
+    "nome": "Marcas",
+    "instr": "Credito",
+    "instr_nome": "Crédito",
+    "unidade": "p.p.",
+    "n_trat": 994,
+    "n_ctrl": 1403,
+    "taxa_base": 25.464,
+    "taxa_base_tratadas": 35.111,
+    "p_coorte": 0.101,
+    "efeito": 2.976,
+    "se": 1.844,
+    "p_wild": 0.103,
+    "placebo": -2.927,
+    "placebo_se": 1.972,
+    "evento": [
+     {
+      "k": -5,
+      "att": 3.332,
+      "lb": -1.443,
+      "ub": 8.107
+     },
+     {
+      "k": -4,
+      "att": 1.621,
+      "lb": -3.056,
+      "ub": 6.298
+     },
+     {
+      "k": -3,
+      "att": 2.931,
+      "lb": -1.587,
+      "ub": 7.449
+     },
+     {
+      "k": -2,
+      "att": 0.495,
+      "lb": -3.759,
+      "ub": 4.75
+     },
+     {
+      "k": 0,
+      "att": 1.199,
+      "lb": -3.063,
+      "ub": 5.46
+     },
+     {
+      "k": 1,
+      "att": 5.901,
+      "lb": 1.298,
+      "ub": 10.503
+     },
+     {
+      "k": 2,
+      "att": 4.326,
+      "lb": -0.228,
+      "ub": 8.879
+     },
+     {
+      "k": 3,
+      "att": 0.479,
+      "lb": -3.946,
+      "ub": 4.904
+     },
+     {
+      "k": 4,
+      "att": 1.392,
+      "lb": -3.095,
+      "ub": 5.878
+     }
+    ],
+    "p_holm": 0.824,
+    "q_bh": 0.343,
+    "placebo_ok": true,
+    "leitura_tratadas": "inconclusivo",
+    "leitura": "inconclusivo",
+    "leitura10": "inconclusivo",
+    "leitura30": "sem efeito relevante",
+    "sesoi15": 3.82,
+    "ic95": [
+     -0.639,
+     6.591
+    ],
+    "ic90": [
+     -0.058,
+     6.01
+    ],
+    "positivas": 6,
+    "placebo_ic95": [
+     -6.792,
+     0.938
+    ],
+    "sensibilidade": {
+     "mbar": 0.5,
+     "ic95": [
+      -5.354,
+      11.483
+     ],
+     "resiste": false
+    }
+   },
+   {
+    "desfecho": "ctt",
+    "nome": "Contratos de tecnologia",
+    "instr": "Subvencao",
+    "instr_nome": "Subvenção",
+    "unidade": "p.p.",
+    "n_trat": 1144,
+    "n_ctrl": 5423,
+    "taxa_base": 0.463,
+    "taxa_base_tratadas": 1.716,
+    "p_coorte": 0.25,
+    "efeito": -0.961,
+    "se": 0.578,
+    "p_wild": 0.088,
+    "placebo": -0.056,
+    "placebo_se": 0.29,
+    "evento": [
+     {
+      "k": -5,
+      "att": 1.166,
+      "lb": 0.23,
+      "ub": 2.102
+     },
+     {
+      "k": -4,
+      "att": -0.239,
+      "lb": -1.035,
+      "ub": 0.556
+     },
+     {
+      "k": -3,
+      "att": -0.04,
+      "lb": -0.785,
+      "ub": 0.705
+     },
+     {
+      "k": -2,
+      "att": -0.192,
+      "lb": -1.02,
+      "ub": 0.636
+     },
+     {
+      "k": 0,
+      "att": -0.782,
+      "lb": -2.069,
+      "ub": 0.505
+     },
+     {
+      "k": 1,
+      "att": -0.532,
+      "lb": -1.721,
+      "ub": 0.656
+     },
+     {
+      "k": 2,
+      "att": -1.316,
+      "lb": -2.663,
+      "ub": 0.031
+     },
+     {
+      "k": 3,
+      "att": -1.214,
+      "lb": -2.634,
+      "ub": 0.207
+     },
+     {
+      "k": 4,
+      "att": -1.122,
+      "lb": -2.771,
+      "ub": 0.526
+     }
+    ],
+    "p_holm": 0.792,
+    "q_bh": 0.343,
+    "placebo_ok": true,
+    "leitura_tratadas": "inconclusivo",
+    "leitura": "inconclusivo",
+    "leitura10": "inconclusivo",
+    "leitura30": "inconclusivo",
+    "sesoi15": 0.069,
+    "ic95": [
+     -2.093,
+     0.171
+    ],
+    "ic90": [
+     -1.911,
+     -0.011
+    ],
+    "positivas": 0,
+    "placebo_ic95": [
+     -0.625,
+     0.513
+    ],
+    "sensibilidade": {
+     "mbar": 0.5,
+     "ic95": [
+      -4.106,
+      2.14
+     ],
+     "resiste": false
+    }
+   },
+   {
+    "desfecho": "ctt",
+    "nome": "Contratos de tecnologia",
+    "instr": "Credito",
+    "instr_nome": "Crédito",
+    "unidade": "p.p.",
+    "n_trat": 994,
+    "n_ctrl": 1403,
+    "taxa_base": 2.658,
+    "taxa_base_tratadas": 4.024,
+    "p_coorte": 0.485,
+    "efeito": -0.52,
+    "se": 0.687,
+    "p_wild": 0.459,
+    "placebo": -0.684,
+    "placebo_se": 0.798,
+    "evento": [
+     {
+      "k": -5,
+      "att": -0.15,
+      "lb": -1.661,
+      "ub": 1.361
+     },
+     {
+      "k": -4,
+      "att": -0.117,
+      "lb": -1.682,
+      "ub": 1.449
+     },
+     {
+      "k": -3,
+      "att": 0.325,
+      "lb": -1.422,
+      "ub": 2.072
+     },
+     {
+      "k": -2,
+      "att": -0.417,
+      "lb": -1.935,
+      "ub": 1.102
+     },
+     {
+      "k": 0,
+      "att": 0.135,
+      "lb": -1.391,
+      "ub": 1.662
+     },
+     {
+      "k": 1,
+      "att": -0.904,
+      "lb": -2.655,
+      "ub": 0.847
+     },
+     {
+      "k": 2,
+      "att": -0.022,
+      "lb": -1.805,
+      "ub": 1.762
+     },
+     {
+      "k": 3,
+      "att": -1.291,
+      "lb": -3.051,
+      "ub": 0.469
+     },
+     {
+      "k": 4,
+      "att": -1.625,
+      "lb": -3.425,
+      "ub": 0.174
+     }
+    ],
+    "p_holm": 1.0,
+    "q_bh": 0.572,
+    "placebo_ok": false,
+    "leitura_tratadas": "inconclusivo",
+    "leitura": "inconclusivo",
+    "leitura10": "inconclusivo",
+    "leitura30": "inconclusivo",
+    "sesoi15": 0.399,
+    "ic95": [
+     -1.867,
+     0.827
+    ],
+    "ic90": [
+     -1.651,
+     0.61
+    ],
+    "positivas": 0,
+    "placebo_ic95": [
+     -2.248,
+     0.879
+    ],
+    "sensibilidade": {
+     "mbar": 0.5,
+     "ic95": [
+      -3.563,
+      2.518
+     ],
+     "resiste": false
+    }
+   }
+  ],
+  "curva": [
+   {
+    "desfecho": "pat",
+    "instr": "Subvencao",
+    "variante": "base",
+    "efeito": 0.868,
+    "lb": -1.135,
+    "ub": 2.871,
+    "rel": 20.8
+   },
+   {
+    "desfecho": "pat",
+    "instr": "Credito",
+    "variante": "base",
+    "efeito": 1.082,
+    "lb": -1.194,
+    "ub": 3.358,
+    "rel": 15.0
+   },
+   {
+    "desfecho": "pat_n",
+    "instr": "Subvencao",
+    "variante": "base",
+    "efeito": -0.009,
+    "lb": -0.147,
+    "ub": 0.129,
+    "rel": -6.5
+   },
+   {
+    "desfecho": "pat_n",
+    "instr": "Credito",
+    "variante": "base",
+    "efeito": 0.046,
+    "lb": -0.062,
+    "ub": 0.154,
+    "rel": 24.7
+   },
+   {
+    "desfecho": "sw",
+    "instr": "Subvencao",
+    "variante": "base",
+    "efeito": 0.391,
+    "lb": -0.746,
+    "ub": 1.529,
+    "rel": 21.3
+   },
+   {
+    "desfecho": "sw",
+    "instr": "Credito",
+    "variante": "base",
+    "efeito": 0.473,
+    "lb": -0.496,
+    "ub": 1.441,
+    "rel": 25.5
+   },
+   {
+    "desfecho": "mrc",
+    "instr": "Subvencao",
+    "variante": "base",
+    "efeito": 2.91,
+    "lb": 0.035,
+    "ub": 5.785,
+    "rel": 17.8
+   },
+   {
+    "desfecho": "mrc",
+    "instr": "Credito",
+    "variante": "base",
+    "efeito": 2.976,
+    "lb": -0.639,
+    "ub": 6.591,
+    "rel": 11.7
+   },
+   {
+    "desfecho": "ctt",
+    "instr": "Subvencao",
+    "variante": "base",
+    "efeito": -0.961,
+    "lb": -2.093,
+    "ub": 0.171,
+    "rel": -207.6
+   },
+   {
+    "desfecho": "ctt",
+    "instr": "Credito",
+    "variante": "base",
+    "efeito": -0.52,
+    "lb": -1.867,
+    "ub": 0.827,
+    "rel": -19.6
+   },
+   {
+    "desfecho": "pat",
+    "instr": "Subvencao",
+    "variante": "limpa",
+    "efeito": 1.152,
+    "lb": -0.855,
+    "ub": 3.159,
+    "rel": 30.2
+   },
+   {
+    "desfecho": "pat",
+    "instr": "Credito",
+    "variante": "limpa",
+    "efeito": 0.964,
+    "lb": -1.325,
+    "ub": 3.252,
+    "rel": 14.7
+   },
+   {
+    "desfecho": "pat_n",
+    "instr": "Subvencao",
+    "variante": "limpa",
+    "efeito": -0.003,
+    "lb": -0.143,
+    "ub": 0.137,
+    "rel": -2.7
+   },
+   {
+    "desfecho": "pat_n",
+    "instr": "Credito",
+    "variante": "limpa",
+    "efeito": 0.041,
+    "lb": -0.067,
+    "ub": 0.15,
+    "rel": 24.1
+   },
+   {
+    "desfecho": "sw",
+    "instr": "Subvencao",
+    "variante": "limpa",
+    "efeito": 0.474,
+    "lb": -0.669,
+    "ub": 1.617,
+    "rel": 25.3
+   },
+   {
+    "desfecho": "sw",
+    "instr": "Credito",
+    "variante": "limpa",
+    "efeito": 0.363,
+    "lb": -0.604,
+    "ub": 1.331,
+    "rel": 22.5
+   },
+   {
+    "desfecho": "mrc",
+    "instr": "Subvencao",
+    "variante": "limpa",
+    "efeito": 3.11,
+    "lb": 0.194,
+    "ub": 6.027,
+    "rel": 20.1
+   },
+   {
+    "desfecho": "mrc",
+    "instr": "Credito",
+    "variante": "limpa",
+    "efeito": 3.26,
+    "lb": -0.466,
+    "ub": 6.986,
+    "rel": 12.9
+   },
+   {
+    "desfecho": "ctt",
+    "instr": "Subvencao",
+    "variante": "limpa",
+    "efeito": -1.003,
+    "lb": -2.166,
+    "ub": 0.159,
+    "rel": -355.8
+   },
+   {
+    "desfecho": "ctt",
+    "instr": "Credito",
+    "variante": "limpa",
+    "efeito": -0.444,
+    "lb": -1.812,
+    "ub": 0.925,
+    "rel": -16.9
+   },
+   {
+    "desfecho": "pat",
+    "instr": "Subvencao",
+    "variante": "nunca",
+    "efeito": 1.335,
+    "lb": -0.675,
+    "ub": 3.344,
+    "rel": 40.1
+   },
+   {
+    "desfecho": "pat",
+    "instr": "Credito",
+    "variante": "nunca",
+    "efeito": 0.94,
+    "lb": -1.342,
+    "ub": 3.222,
+    "rel": 14.9
+   },
+   {
+    "desfecho": "pat_n",
+    "instr": "Subvencao",
+    "variante": "nunca",
+    "efeito": -0.001,
+    "lb": -0.145,
+    "ub": 0.142,
+    "rel": -1.0
+   },
+   {
+    "desfecho": "pat_n",
+    "instr": "Credito",
+    "variante": "nunca",
+    "efeito": 0.032,
+    "lb": -0.077,
+    "ub": 0.14,
+    "rel": 20.4
+   },
+   {
+    "desfecho": "sw",
+    "instr": "Subvencao",
+    "variante": "nunca",
+    "efeito": 0.547,
+    "lb": -0.613,
+    "ub": 1.708,
+    "rel": 29.0
+   },
+   {
+    "desfecho": "sw",
+    "instr": "Credito",
+    "variante": "nunca",
+    "efeito": 0.279,
+    "lb": -0.692,
+    "ub": 1.251,
+    "rel": 19.1
+   },
+   {
+    "desfecho": "mrc",
+    "instr": "Subvencao",
+    "variante": "nunca",
+    "efeito": 3.552,
+    "lb": 0.631,
+    "ub": 6.472,
+    "rel": 23.3
+   },
+   {
+    "desfecho": "mrc",
+    "instr": "Credito",
+    "variante": "nunca",
+    "efeito": 3.182,
+    "lb": -0.542,
+    "ub": 6.906,
+    "rel": 13.1
+   },
+   {
+    "desfecho": "ctt",
+    "instr": "Subvencao",
+    "variante": "nunca",
+    "efeito": -0.989,
+    "lb": -2.144,
+    "ub": 0.166,
+    "rel": -422.6
+   },
+   {
+    "desfecho": "ctt",
+    "instr": "Credito",
+    "variante": "nunca",
+    "efeito": -0.594,
+    "lb": -1.905,
+    "ub": 0.717,
+    "rel": -31.2
+   },
+   {
+    "desfecho": "pat",
+    "instr": "Subvencao",
+    "variante": "balanceada",
+    "efeito": 0.707,
+    "lb": -1.939,
+    "ub": 3.353,
+    "rel": 19.1
+   },
+   {
+    "desfecho": "pat",
+    "instr": "Credito",
+    "variante": "balanceada",
+    "efeito": 1.401,
+    "lb": -1.141,
+    "ub": 3.943,
+    "rel": 20.3
+   },
+   {
+    "desfecho": "pat_n",
+    "instr": "Subvencao",
+    "variante": "balanceada",
+    "efeito": 0.052,
+    "lb": -0.096,
+    "ub": 0.2,
+    "rel": 51.6
+   },
+   {
+    "desfecho": "pat_n",
+    "instr": "Credito",
+    "variante": "balanceada",
+    "efeito": -0.006,
+    "lb": -0.115,
+    "ub": 0.103,
+    "rel": -3.5
+   },
+   {
+    "desfecho": "sw",
+    "instr": "Subvencao",
+    "variante": "balanceada",
+    "efeito": 0.594,
+    "lb": -0.756,
+    "ub": 1.944,
+    "rel": 35.4
+   },
+   {
+    "desfecho": "sw",
+    "instr": "Credito",
+    "variante": "balanceada",
+    "efeito": 0.995,
+    "lb": -0.231,
+    "ub": 2.222,
+    "rel": 54.4
+   },
+   {
+    "desfecho": "mrc",
+    "instr": "Subvencao",
+    "variante": "balanceada",
+    "efeito": 0.562,
+    "lb": -3.567,
+    "ub": 4.692,
+    "rel": 3.8
+   },
+   {
+    "desfecho": "mrc",
+    "instr": "Credito",
+    "variante": "balanceada",
+    "efeito": 2.66,
+    "lb": -1.286,
+    "ub": 6.606,
+    "rel": 11.5
+   },
+   {
+    "desfecho": "ctt",
+    "instr": "Subvencao",
+    "variante": "balanceada",
+    "efeito": -1.394,
+    "lb": -3.258,
+    "ub": 0.471,
+    "rel": -300.6
+   },
+   {
+    "desfecho": "ctt",
+    "instr": "Credito",
+    "variante": "balanceada",
+    "efeito": -0.026,
+    "lb": -1.724,
+    "ub": 1.673,
+    "rel": -0.8
+   },
+   {
+    "desfecho": "pat",
+    "instr": "Subvencao",
+    "variante": "nuncabal",
+    "efeito": 1.37,
+    "lb": -1.314,
+    "ub": 4.055,
+    "rel": 49.3
+   },
+   {
+    "desfecho": "pat",
+    "instr": "Credito",
+    "variante": "nuncabal",
+    "efeito": 1.135,
+    "lb": -1.389,
+    "ub": 3.66,
+    "rel": 20.0
+   },
+   {
+    "desfecho": "pat_n",
+    "instr": "Subvencao",
+    "variante": "nuncabal",
+    "efeito": 0.064,
+    "lb": -0.084,
+    "ub": 0.212,
+    "rel": 71.3
+   },
+   {
+    "desfecho": "pat_n",
+    "instr": "Credito",
+    "variante": "nuncabal",
+    "efeito": -0.026,
+    "lb": -0.135,
+    "ub": 0.083,
+    "rel": -20.8
+   },
+   {
+    "desfecho": "sw",
+    "instr": "Subvencao",
+    "variante": "nuncabal",
+    "efeito": 0.638,
+    "lb": -0.76,
+    "ub": 2.036,
+    "rel": 38.1
+   },
+   {
+    "desfecho": "sw",
+    "instr": "Credito",
+    "variante": "nuncabal",
+    "efeito": 0.702,
+    "lb": -0.532,
+    "ub": 1.936,
+    "rel": 50.4
+   },
+   {
+    "desfecho": "mrc",
+    "instr": "Subvencao",
+    "variante": "nuncabal",
+    "efeito": 1.482,
+    "lb": -2.759,
+    "ub": 5.724,
+    "rel": 10.7
+   },
+   {
+    "desfecho": "mrc",
+    "instr": "Credito",
+    "variante": "nuncabal",
+    "efeito": 2.648,
+    "lb": -1.333,
+    "ub": 6.629,
+    "rel": 11.9
+   },
+   {
+    "desfecho": "ctt",
+    "instr": "Subvencao",
+    "variante": "nuncabal",
+    "efeito": -1.434,
+    "lb": -3.348,
+    "ub": 0.48,
+    "rel": -876.8
+   },
+   {
+    "desfecho": "ctt",
+    "instr": "Credito",
+    "variante": "nuncabal",
+    "efeito": -0.169,
+    "lb": -1.816,
+    "ub": 1.478,
+    "rel": -7.6
+   },
+   {
+    "desfecho": "pat",
+    "instr": "Subvencao",
+    "variante": "desloc",
+    "efeito": 1.29,
+    "lb": -1.191,
+    "ub": 3.77,
+    "rel": 30.8
+   },
+   {
+    "desfecho": "pat",
+    "instr": "Credito",
+    "variante": "desloc",
+    "efeito": 2.977,
+    "lb": 0.976,
+    "ub": 4.977,
+    "rel": 41.2
+   },
+   {
+    "desfecho": "pat_n",
+    "instr": "Subvencao",
+    "variante": "desloc",
+    "efeito": 0.01,
+    "lb": -0.094,
+    "ub": 0.114,
+    "rel": 7.1
+   },
+   {
+    "desfecho": "pat_n",
+    "instr": "Credito",
+    "variante": "desloc",
+    "efeito": 0.066,
+    "lb": -0.021,
+    "ub": 0.153,
+    "rel": 35.2
+   },
+   {
+    "desfecho": "sw",
+    "instr": "Subvencao",
+    "variante": "desloc",
+    "efeito": 0.356,
+    "lb": -0.762,
+    "ub": 1.475,
+    "rel": 19.4
+   },
+   {
+    "desfecho": "sw",
+    "instr": "Credito",
+    "variante": "desloc",
+    "efeito": 0.573,
+    "lb": -0.258,
+    "ub": 1.404,
+    "rel": 30.9
+   },
+   {
+    "desfecho": "mrc",
+    "instr": "Subvencao",
+    "variante": "desloc",
+    "efeito": 1.413,
+    "lb": -1.355,
+    "ub": 4.182,
+    "rel": 8.6
+   },
+   {
+    "desfecho": "mrc",
+    "instr": "Credito",
+    "variante": "desloc",
+    "efeito": 4.822,
+    "lb": 1.811,
+    "ub": 7.833,
+    "rel": 18.9
+   },
+   {
+    "desfecho": "ctt",
+    "instr": "Subvencao",
+    "variante": "desloc",
+    "efeito": -0.411,
+    "lb": -1.001,
+    "ub": 0.179,
+    "rel": -88.8
+   },
+   {
+    "desfecho": "ctt",
+    "instr": "Credito",
+    "variante": "desloc",
+    "efeito": -0.299,
+    "lb": -1.521,
+    "ub": 0.924,
+    "rel": -11.2
+   }
+  ],
+  "n_specs": 60,
+  "positivas": 43,
+  "exclui_zero": 5,
+  "badepi": 12,
+  "fim": {
+   "pat": 2023,
+   "pat_n": 2023,
+   "sw": 2025,
+   "mrc": 2025,
+   "ctt": 2024
+  },
+  "reps": 999
+ }
+]
