@@ -118,7 +118,7 @@ const EN = {T: {
 "O Portal publica cada dia com cerca de 10 dias de atraso. A série começa na primeira coleta automática e cresce a cada semana.": "The Portal publishes each day about 10 days late. The series starts at the first automatic collection and grows every week.",
 "Dá para seguir o dinheiro até o contrato?": "Can the money be traced to the contract?",
 "Para 2025, casamos cada pagamento direto do Tesouro com um contrato da Finep:": "For 2025, we matched each direct Treasury payment to a Finep contract:",
-"O que sobra (cerca de 5%) tem causa identificada: o favorecido é outro (executor, interveniente ou fundação) ou o pagamento veio sem número de contrato.": "What is left (about 5%) has an identified cause: the payee is someone else (executing body, intervening party or foundation) or the payment came without a contract number.",
+"O que sobra (0,6%) são 17 pagamentos: 11 sem número de contrato, 5 com contrato que não aparece nas planilhas da Finep e 1 com outro favorecido.": "What is left (0.6%) is 17 payments: 11 without a contract number, 5 with a contract that does not appear in the Finep spreadsheets and 1 with a different payee.",
 "O robô roda toda segunda-feira às 6h (Brasília) no GitHub. Aqui está o que ele encontrou, base por base. Nenhum dado bruto é republicado: guardamos só datas, tamanhos, impressões digitais dos arquivos e números agregados.": "The robot runs every Monday at 6 a.m. (Brasília time) on GitHub. This is what it found, database by database. No raw data is republished: we keep only dates, sizes, file fingerprints and aggregate numbers.",
 "Base": "Database",
 "Para que serve": "What it is for",
