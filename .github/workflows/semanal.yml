@@ -1,8 +1,8 @@
-name: Coleta semanal das bases
+name: Coleta diária das bases
 
 on:
   schedule:
-    - cron: '0 9 * * 1'   # toda segunda-feira, 06:00 em Brasília
+    - cron: '0 9 * * *'   # todo dia, 06:00 em Brasília
   workflow_dispatch:       # botão "Run workflow" para rodar à mão
 
 permissions:
@@ -25,7 +25,7 @@ jobs:
         run: python coleta.py
       - name: Reestimar os resultados (só quando a Finep publica versão nova)
         id: reestima
-        continue-on-error: true   # se falhar, o site mostra o motivo e tenta de novo na semana seguinte
+        continue-on-error: true   # se falhar, o site mostra o motivo e tenta de novo no dia seguinte
         run: |
           if grep -q '"reestimar": true' status.json; then
             pip install --quiet -r requirements.txt
@@ -57,12 +57,12 @@ jobs:
       - name: Publicar o resultado no site
         if: always()
         run: |
-          git config user.name "coleta-semanal"
+          git config user.name "coleta-diaria"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add status.json historico.json dados
           [ -f reestimacoes.json ] && git add reestimacoes.json
           git add -A -- sensibilidade_entrada.csv 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "Coleta semanal $(date -u +%Y-%m-%d)"
+          git diff --cached --quiet || git commit -m "Coleta diaria $(date -u +%Y-%m-%d)"
           git pull --rebase --quiet && git push
       - name: Avisar por e-mail se a reestimacao ou a checagem falhou
         if: always()
