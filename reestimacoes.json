@@ -1018,7 +1018,7 @@
      -1.651,
      0.61
     ],
-    "positivas": 0,
+    "positivas": 1,
     "placebo_ic95": [
      -2.248,
      0.879
@@ -1488,95 +1488,95 @@
     "desfecho": "pat",
     "instr": "Subvencao",
     "variante": "desloc",
-    "efeito": 1.29,
-    "lb": -1.191,
-    "ub": 3.77,
-    "rel": 30.8
+    "efeito": 1.907,
+    "lb": -1.26,
+    "ub": 5.074,
+    "rel": 49.0
    },
    {
     "desfecho": "pat",
     "instr": "Credito",
     "variante": "desloc",
-    "efeito": 2.977,
-    "lb": 0.976,
-    "ub": 4.977,
-    "rel": 41.2
+    "efeito": 2.78,
+    "lb": 0.527,
+    "ub": 5.033,
+    "rel": 39.8
    },
    {
     "desfecho": "pat_n",
     "instr": "Subvencao",
     "variante": "desloc",
-    "efeito": 0.01,
-    "lb": -0.094,
-    "ub": 0.114,
-    "rel": 7.1
+    "efeito": 0.003,
+    "lb": -0.117,
+    "ub": 0.123,
+    "rel": 2.3
    },
    {
     "desfecho": "pat_n",
     "instr": "Credito",
     "variante": "desloc",
-    "efeito": 0.066,
-    "lb": -0.021,
-    "ub": 0.153,
-    "rel": 35.2
+    "efeito": 0.049,
+    "lb": -0.047,
+    "ub": 0.145,
+    "rel": 28.2
    },
    {
     "desfecho": "sw",
     "instr": "Subvencao",
     "variante": "desloc",
-    "efeito": 0.356,
-    "lb": -0.762,
-    "ub": 1.475,
-    "rel": 19.4
+    "efeito": 0.298,
+    "lb": -0.953,
+    "ub": 1.55,
+    "rel": 16.3
    },
    {
     "desfecho": "sw",
     "instr": "Credito",
     "variante": "desloc",
-    "efeito": 0.573,
-    "lb": -0.258,
-    "ub": 1.404,
-    "rel": 30.9
+    "efeito": 0.514,
+    "lb": -0.522,
+    "ub": 1.55,
+    "rel": 29.2
    },
    {
     "desfecho": "mrc",
     "instr": "Subvencao",
     "variante": "desloc",
-    "efeito": 1.413,
-    "lb": -1.355,
-    "ub": 4.182,
-    "rel": 8.6
+    "efeito": 0.977,
+    "lb": -2.429,
+    "ub": 4.382,
+    "rel": 6.0
    },
    {
     "desfecho": "mrc",
     "instr": "Credito",
     "variante": "desloc",
-    "efeito": 4.822,
-    "lb": 1.811,
-    "ub": 7.833,
-    "rel": 18.9
+    "efeito": 4.761,
+    "lb": 1.011,
+    "ub": 8.511,
+    "rel": 19.0
    },
    {
     "desfecho": "ctt",
     "instr": "Subvencao",
     "variante": "desloc",
-    "efeito": -0.411,
-    "lb": -1.001,
-    "ub": 0.179,
-    "rel": -88.8
+    "efeito": -0.381,
+    "lb": -1.083,
+    "ub": 0.321,
+    "rel": -96.3
    },
    {
     "desfecho": "ctt",
     "instr": "Credito",
     "variante": "desloc",
-    "efeito": -0.299,
-    "lb": -1.521,
-    "ub": 0.924,
-    "rel": -11.2
+    "efeito": 0.13,
+    "lb": -1.025,
+    "ub": 1.286,
+    "rel": 5.9
    }
   ],
   "n_specs": 60,
-  "positivas": 43,
+  "positivas": 44,
   "exclui_zero": 5,
   "badepi": 12,
   "fim": {

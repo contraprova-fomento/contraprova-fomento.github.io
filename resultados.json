@@ -1018,7 +1018,7 @@
  ],
  "robustez": {
   "n_specs": 60,
-  "positivas": 40,
+  "positivas": 38,
   "exclui_zero": 3,
   "dentro_15": 0,
   "variantes": [
@@ -1056,7 +1056,7 @@
     "variante": "Datação deslocada",
     "celulas": 10,
     "exclui_zero": 2,
-    "positivas": 9
+    "positivas": 7
    }
   ],
   "curva": [
@@ -1115,9 +1115,9 @@
     "desfecho": "ctt",
     "instr": "Subvencao",
     "variante": "Datação deslocada",
-    "rel": -91.7,
-    "lb": -227.1,
-    "ub": 45.8,
+    "rel": -85.4,
+    "lb": -243.8,
+    "ub": 75.0,
     "exclui_zero": false
    },
    {
@@ -1138,6 +1138,16 @@
     "rel": -20.8,
     "lb": -72.1,
     "ub": 30.8,
+    "exclui_zero": false
+   },
+   {
+    "celula": "Programas de computador · Crédito",
+    "desfecho": "sw",
+    "instr": "Credito",
+    "variante": "Datação deslocada",
+    "rel": -18.1,
+    "lb": -75.5,
+    "ub": 39.7,
     "exclui_zero": false
    },
    {
@@ -1241,6 +1251,16 @@
     "exclui_zero": false
    },
    {
+    "celula": "Patentes (nº de pedidos) · Crédito",
+    "desfecho": "pat_n",
+    "instr": "Credito",
+    "variante": "Datação deslocada",
+    "rel": -4.2,
+    "lb": -66.7,
+    "ub": 54.2,
+    "exclui_zero": false
+   },
+   {
     "celula": "Contratos de tecnologia · Crédito",
     "desfecho": "ctt",
     "instr": "Credito",
@@ -1261,16 +1281,6 @@
     "exclui_zero": false
    },
    {
-    "celula": "Programas de computador · Crédito",
-    "desfecho": "sw",
-    "instr": "Credito",
-    "variante": "Datação deslocada",
-    "rel": 1.0,
-    "lb": -50.5,
-    "ub": 52.4,
-    "exclui_zero": false
-   },
-   {
     "celula": "Marcas · Subvenção",
     "desfecho": "mrc",
     "instr": "Subvencao",
@@ -1281,13 +1291,13 @@
     "exclui_zero": false
    },
    {
-    "celula": "Patentes (nº de pedidos) · Crédito",
-    "desfecho": "pat_n",
-    "instr": "Credito",
+    "celula": "Marcas · Subvenção",
+    "desfecho": "mrc",
+    "instr": "Subvencao",
     "variante": "Datação deslocada",
-    "rel": 4.2,
-    "lb": -45.8,
-    "ub": 54.2,
+    "rel": 4.1,
+    "lb": -17.8,
+    "ub": 26.0,
     "exclui_zero": false
    },
    {
@@ -1304,16 +1314,6 @@
     "celula": "Marcas · Subvenção",
     "desfecho": "mrc",
     "instr": "Subvencao",
-    "variante": "Datação deslocada",
-    "rel": 7.0,
-    "lb": -11.3,
-    "ub": 25.4,
-    "exclui_zero": false
-   },
-   {
-    "celula": "Marcas · Subvenção",
-    "desfecho": "mrc",
-    "instr": "Subvencao",
     "variante": "Nunca apoiados + balanceada",
     "rel": 8.2,
     "lb": -17.7,
@@ -1321,13 +1321,13 @@
     "exclui_zero": false
    },
    {
-    "celula": "Contratos de tecnologia · Crédito",
-    "desfecho": "ctt",
-    "instr": "Credito",
+    "celula": "Programas de computador · Subvenção",
+    "desfecho": "sw",
+    "instr": "Subvencao",
     "variante": "Datação deslocada",
-    "rel": 9.6,
-    "lb": -35.9,
-    "ub": 55.5,
+    "rel": 8.7,
+    "lb": -60.9,
+    "ub": 78.3,
     "exclui_zero": false
    },
    {
@@ -1358,16 +1358,6 @@
     "rel": 10.4,
     "lb": -8.0,
     "ub": 28.9,
-    "exclui_zero": false
-   },
-   {
-    "celula": "Programas de computador · Subvenção",
-    "desfecho": "sw",
-    "instr": "Subvencao",
-    "variante": "Datação deslocada",
-    "rel": 11.4,
-    "lb": -51.6,
-    "ub": 74.5,
     "exclui_zero": false
    },
    {
@@ -1435,9 +1425,9 @@
     "desfecho": "mrc",
     "instr": "Credito",
     "variante": "Datação deslocada",
-    "rel": 17.8,
-    "lb": 3.8,
-    "ub": 31.7,
+    "rel": 18.5,
+    "lb": 2.0,
+    "ub": 35.0,
     "exclui_zero": true
    },
    {
@@ -1481,13 +1471,13 @@
     "exclui_zero": false
    },
    {
-    "celula": "Patentes (nº de pedidos) · Subvenção",
-    "desfecho": "pat_n",
-    "instr": "Subvencao",
+    "celula": "Contratos de tecnologia · Crédito",
+    "desfecho": "ctt",
+    "instr": "Credito",
     "variante": "Datação deslocada",
-    "rel": 23.1,
-    "lb": -53.8,
-    "ub": 107.7,
+    "rel": 23.7,
+    "lb": -30.4,
+    "ub": 78.2,
     "exclui_zero": false
    },
    {
@@ -1538,6 +1528,16 @@
     "rel": 28.9,
     "lb": -21.1,
     "ub": 78.9,
+    "exclui_zero": false
+   },
+   {
+    "celula": "Patentes (nº de pedidos) · Subvenção",
+    "desfecho": "pat_n",
+    "instr": "Subvencao",
+    "variante": "Datação deslocada",
+    "rel": 30.8,
+    "lb": -53.8,
+    "ub": 107.7,
     "exclui_zero": false
    },
    {
@@ -1615,20 +1615,10 @@
     "desfecho": "pat",
     "instr": "Credito",
     "variante": "Datação deslocada",
-    "rel": 39.7,
-    "lb": 7.6,
-    "ub": 71.8,
+    "rel": 40.5,
+    "lb": 4.9,
+    "ub": 76.1,
     "exclui_zero": true
-   },
-   {
-    "celula": "Patentes (algum depósito) · Subvenção",
-    "desfecho": "pat",
-    "instr": "Subvencao",
-    "variante": "Datação deslocada",
-    "rel": 43.5,
-    "lb": -22.5,
-    "ub": 109.8,
-    "exclui_zero": false
    },
    {
     "celula": "Patentes (nº de pedidos) · Subvenção",
@@ -1648,6 +1638,16 @@
     "rel": 55.9,
     "lb": -14.7,
     "ub": 127.0,
+    "exclui_zero": false
+   },
+   {
+    "celula": "Patentes (algum depósito) · Subvenção",
+    "desfecho": "pat",
+    "instr": "Subvencao",
+    "variante": "Datação deslocada",
+    "rel": 61.0,
+    "lb": -21.3,
+    "ub": 143.1,
     "exclui_zero": false
    },
    {
