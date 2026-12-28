@@ -117,7 +117,7 @@ def empilha(ap, na, ev, variante="base", ano_ini=2004, ano_fim=2025):
         rej = na[na.instr == instr][["c8", "ano"]].dropna().drop_duplicates()
         for c in pilhas:
             trat = a1[a1 == c + (variante == "desloc")].index
-            ctrl = [f for f in rej[rej.ano == c].c8.unique() if not d1.get(f, 9999) <= c]
+            ctrl = [f for f in rej[rej.ano == c].c8.unique() if not d1.get(f, 9999) <= c + (variante == "desloc")]  # uma empresa aprovada nesta pilha nunca e tambem controle dela
             if variante in ("limpa", "nunca", "nuncabal"):
                 ctrl = [f for f in ctrl if d2.get(f, 9999) > c + 4]
             if variante in ("nunca", "nuncabal"):
