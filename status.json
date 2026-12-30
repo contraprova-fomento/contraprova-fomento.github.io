@@ -1,5 +1,5 @@
 {
- "verificado_em": "2026-12-29 14:02",
+ "verificado_em": "2026-12-30 17:06",
  "finep": {
   "arquivos": {
    "contratacao": {
@@ -40,7 +40,7 @@
   "falhas": 0,
   "ultimo_dia": "2026-12-16",
   "dias_na_serie": 52,
-  "detalhe": "0 dia(s) novo(s) processado(s); 0 falha(s); 11 dia(s) ainda sem arquivo"
+  "detalhe": "0 dia(s) novo(s) processado(s); 0 falha(s); 12 dia(s) ainda sem arquivo"
  },
- "proxima_verificacao": "2026-12-30"
+ "proxima_verificacao": "2026-12-31"
 }
