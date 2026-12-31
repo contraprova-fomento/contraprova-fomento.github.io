@@ -1,5 +1,5 @@
 {
- "verificado_em": "2026-12-30 17:06",
+ "verificado_em": "2026-12-31 14:03",
  "finep": {
   "arquivos": {
    "contratacao": {
@@ -35,12 +35,12 @@
   "detalhe": "Mesma lista de arquivos da última verificação"
  },
  "tesouro": {
-  "situacao": "sem_mudanca",
-  "dias_novos": 0,
+  "situacao": "atualizado",
+  "dias_novos": 10,
   "falhas": 0,
-  "ultimo_dia": "2026-12-16",
-  "dias_na_serie": 52,
-  "detalhe": "0 dia(s) novo(s) processado(s); 0 falha(s); 12 dia(s) ainda sem arquivo"
+  "ultimo_dia": "2026-12-27",
+  "dias_na_serie": 62,
+  "detalhe": "10 dia(s) novo(s) processado(s); 0 falha(s); 3 dia(s) ainda sem arquivo"
  },
- "proxima_verificacao": "2026-12-31"
+ "proxima_verificacao": "2027-01-01"
 }
