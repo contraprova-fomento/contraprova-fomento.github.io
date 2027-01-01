@@ -1,11 +1,11 @@
 """Reestimação automática (GitHub Actions). Só roda quando a coleta encontra versão nova das planilhas da Finep.
 
 1. lê as planilhas novas (pasta _bases, gravada pela coleta; se faltar, baixa de novo);
-2. confere formato e tamanho e compara o CONTEÚDO com a última versão analisada (arquivo regravado sem mudança não conta);
+2. confere formato, tamanho e memória (a base não pode esquecer empresas que já tinha) e compara o CONTEÚDO com a última versão analisada (arquivo regravado sem mudança não conta);
 3. baixa a BADEPI em vigor no INPI, refaz os 10 resultados e as 60 especificações, exatamente como no plano registrado;
 4. acrescenta o resultado em reestimacoes.json, que o site lê sozinho. Só números agregados são gravados.
 Se algo mudou de formato, nada é publicado: o motivo aparece no site e a pendência continua.
-Uso: python reestima.py [--forcar]
+Uso: python reestima.py [--forcar]   (--forcar: uma pessoa conferiu a base; refaz a conta mesmo se empresas sumiram)
 """
 import datetime as dt, hashlib, json, os, pathlib, re, sys, time, urllib.request
 os.environ.setdefault('OMP_NUM_THREADS', '2')
@@ -13,6 +13,7 @@ os.environ.setdefault('OMP_NUM_THREADS', '2')
 AQUI = pathlib.Path(__file__).resolve().parent
 BASES, SAIDA, ST, REF = AQUI / '_bases', AQUI / 'reestimacoes.json', AQUI / 'status.json', AQUI / 'referencia.json'
 SENS = AQUI / 'sensibilidade_entrada.csv'  # fila da checagem HonestDiD (sensibilidade.R); some quando ela termina
+ESQUECE = .01  # parte máxima das empresas da versão anterior que pode sumir sem conferência humana
 UA = {'User-Agent': 'contraprova-fomento-coleta/1.0 (pesquisa academica; dados abertos)'}
 INPI = 'https://www.gov.br/inpi/pt-br/inpi-data/dados-e-series-temporais/badepi'
 ROT = dict(ptn=r'Patentes', prg=r'Programas? de Computador', mrc=r'Marcas', ctt=r'Contratos')
@@ -49,11 +50,12 @@ def badepi():
 
 
 def resumo(ap, na):
-    """Impressão digital do conteúdo que entra na conta e número de linhas."""
+    """Impressão digital do conteúdo que entra na conta, número de linhas e contagem de empresas."""
+    from contraprova.dados import contagem
     h = hashlib.sha256()
     for d in (ap, na):
         h.update('\n'.join(sorted(d.astype(str).agg('|'.join, axis=1))).encode())
-    return dict(conteudo=h.hexdigest(), aprovadas=len(ap), rejeitadas=len(na))
+    return dict(conteudo=h.hexdigest(), aprovadas=len(ap), rejeitadas=len(na), contagem=contagem(ap, na))
 
 
 def posicao(xlsx):
@@ -70,7 +72,7 @@ def posicao(xlsx):
 
 def main(forcar=False, fontes=None, versao=None, reps=999):
     from contraprova.avalia import avalia
-    from contraprova.dados import FormatoMudou, fim, le_finep, le_inpi
+    from contraprova.dados import FormatoMudou, fim, le_finep, le_inpi, sumiu
     st = json.loads(ST.read_text(encoding='utf-8')); F = st.get('finep', {})
     if not (F.get('reestimar') or forcar):
         print('nada a reestimar'); return 0
@@ -85,6 +87,9 @@ def main(forcar=False, fontes=None, versao=None, reps=999):
         for q in ('aprovadas', 'rejeitadas'):
             if base[q] < .9 * ref[q]:
                 raise FormatoMudou(f'a planilha de {q} encolheu de {ref[q]} para {base[q]} linhas')
+        perda = sumiu(ref.get('contagem', {}), base['contagem'])
+        if perda > ESQUECE and not forcar:
+            raise FormatoMudou(f'{100 * perda:.1f}% das empresas da versão anterior sumiram da planilha nova; aguarda conferência humana'.replace('.', ',', 1))
         if base['conteudo'] == ref['conteudo']:
             F.update(reestimar=False, reestimacao='Arquivo novo, mas com o mesmo conteúdo usado na conta: resultados mantidos')
         else:

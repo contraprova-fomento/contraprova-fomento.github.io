@@ -12,7 +12,7 @@ Site: https://contraprova-fomento.github.io/ (in English: https://contraprova-fo
 3. `exporta.py` refaz os arquivos abertos da pasta `dados/`.
 4. O site lê `status.json`, `historico.json` e `reestimacoes.json` e se atualiza.
 
-Se uma base sai do ar, a última versão vista é preservada. Se o formato muda ou a planilha encolhe, nada é publicado e o motivo aparece no site.
+Se uma base sai do ar, a última versão vista é preservada. Se o formato muda, a planilha encolhe ou mais de 1% das empresas que já estavam na base somem, nada é publicado e o motivo aparece no site, até uma pessoa conferir.
 
 ## Usar o código
 Python 3.12 ou mais novo:
