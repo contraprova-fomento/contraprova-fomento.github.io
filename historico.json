@@ -89,6 +89,12 @@
    "finep": "sem_mudanca",
    "inpi": "sem_mudanca",
    "tesouro": "atualizado"
+  },
+  {
+   "data": "2027-01-01 14:14",
+   "finep": "sem_mudanca",
+   "inpi": "sem_mudanca",
+   "tesouro": "atualizado"
   }
  ],
  "tesouro_dias": {
@@ -459,6 +465,30 @@
    "valor_finep": 0.0
   },
   "2026-12-27": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-25": {
+   "n": 0,
+   "valor": 0.0,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-28": {
+   "n": 4,
+   "valor": 810833000.0,
+   "n_finep": 2,
+   "valor_finep": 800000000.0
+  },
+  "2026-12-29": {
+   "n": 1,
+   "valor": 12037253.62,
+   "n_finep": 0,
+   "valor_finep": 0.0
+  },
+  "2026-12-30": {
    "n": 0,
    "valor": 0.0,
    "n_finep": 0,
