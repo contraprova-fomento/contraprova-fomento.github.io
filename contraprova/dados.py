@@ -26,9 +26,41 @@ class FormatoMudou(Exception):
     """A base pública mudou de formato: é preciso conferir antes de estimar."""
 
 
+def _confere(s, *pesos):
+    """Confere os dígitos verificadores (regra do módulo 11, comum ao CPF e ao CNPJ)."""
+    n = [int(c) for c in s]
+    return all(n[len(p)] == (0 if (r := sum(a * b for a, b in zip(n, p)) % 11) < 2 else 11 - r) for p in pesos)
+
+
+def _cnpj_valido(s):
+    p = [5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2]
+    return _confere(s, p, [6] + p)
+
+
+def _cpf_valido(s):
+    return _confere(s, range(10, 1, -1), range(11, 1, -1))
+
+
 def basico(s):
+    """Raiz de 8 dígitos do CNPJ. Com menos de 12 dígitos, só aceita se for CNPJ válido sem os zeros da frente e não puder ser CPF."""
     s = re.sub(r"\D", "", str(s)) if pd.notna(s) else ""
+    if 7 <= len(s) < 12 and _cnpj_valido(s.zfill(14)) and not _cpf_valido(s.zfill(11)):
+        return s.zfill(14)[:8]
     return s.zfill(14)[:8] if len(s) >= 12 else None
+
+
+def contagem(ap, na):
+    """Empresas distintas por lista, instrumento e ano. É só agregado: nenhum CNPJ é guardado."""
+    saida = {}
+    for lista, d in (("aprovadas", ap), ("rejeitadas", na)):
+        g = d.dropna(subset=["c8", "ano"]).groupby(["instr", "ano"]).c8.nunique()
+        saida.update({f"{lista}|{i}|{int(a)}": int(n) for (i, a), n in g.items()})
+    return saida
+
+
+def sumiu(antes, agora):
+    """Parte das empresas da versão anterior que desapareceu. A base é cumulativa: pode crescer, não pode esquecer."""
+    return sum(max(0, n - agora.get(k, 0)) for k, n in antes.items()) / max(1, sum(antes.values()))
 
 
 def _aba(xlsx, aba, colunas):
