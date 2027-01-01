@@ -24,6 +24,14 @@ assert [round(float(x), 6) for x in bh([.01, .04, .03])] == [.03, .04, .04]
 d = simula(n=3000, efeito=0.08); a, b = (estima(d, "inovou", reps=499, grupo=g, sorteio=q) for g, q in (("firma", "rademacher"), ("pilha", "webb"))); assert a["efeito"] == b["efeito"] and b["p_wild"] < .1 and a["cov"].shape[0] == len(a["trajetoria"]), b["p_wild"]
 assert classe(1.04, 1.097, 4.18) == "inconclusivo" and classe(1, 1, 0).startswith("não classificável")
 assert math.isclose(mde(1.0), 2.8015852, rel_tol=1e-6) and 20 < vezes_mais_dados(1.097, 4.18) < 30
+# identificadores (CNPJ do Banco do Brasil, público, e CPF fictício) e memória da base
+from contraprova.dados import basico, contagem, sumiu
+assert basico("00.000.000/0001-91") == "00000000" and basico(11444777000161) == "11444777" and basico("529.982.247-25") is None and basico(52998224725) is None
+assert basico("00.394.460/0001-41") == basico(394460000141) == "00394460" and basico(None) is None
+import pandas as pd
+A = pd.DataFrame(dict(instr="Credito", c8=[f"{i:08d}" for i in range(200)], ano=[2010 + i % 10 for i in range(200)])); m = contagem(A, A)
+assert sumiu(m, m) == 0 and sumiu(m, contagem(pd.concat([A, A]), A)) == 0 and sumiu({}, m) == 0
+assert sumiu(m, contagem(A, A.iloc[:-10])) == 10 / 400 and sumiu(m, contagem(A, A.assign(ano=A.ano + 1))) > .01
 R = json.loads((RAIZ / "resultados.json").read_text(encoding="utf-8")); assert len(R["celulas"]) == 10 and len(R["robustez"]["curva"]) == 60
 if (RAIZ / "dados" / "resultados.csv").exists():
     L = list(csv.DictReader(open(RAIZ / "dados" / "resultados.csv", encoding="utf-8"))); assert [float(x["efeito"]) for x in L[:10]] == [c["efeito"] for c in R["celulas"]]
