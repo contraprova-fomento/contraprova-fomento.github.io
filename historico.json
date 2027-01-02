@@ -95,6 +95,12 @@
    "finep": "sem_mudanca",
    "inpi": "sem_mudanca",
    "tesouro": "atualizado"
+  },
+  {
+   "data": "2027-01-02 13:04",
+   "finep": "sem_mudanca",
+   "inpi": "sem_mudanca",
+   "tesouro": "sem_mudanca"
   }
  ],
  "tesouro_dias": {
